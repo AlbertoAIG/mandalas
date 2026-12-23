@@ -302,7 +302,7 @@ class Drawing:
                     l *= (1.5 if z[j][1] == z[i][1] else 1)*(3 if z[j][2] == z[i][2] else 1)
                     if best is None or l > best[0]: best = (l, j)
                 if not best: continue
-                j = best[1]; u = unary_union([z[i][0].buffer(.06, join_style=2), z[j][0].buffer(.06, join_style=2)]).buffer(-.06, join_style=2)
+                j = best[1]; u = une([z[i][0].buffer(.06, join_style=2), z[j][0].buffer(.06, join_style=2)]).buffer(-.06, join_style=2)
                 u = polys(make_valid(set_precision(make_valid(u), .1)))
                 if not u: continue
                 z[j][0] = max(u, key=lambda q: q.area); z[i] = None; touched |= {i, j}; nuevas.append(j)
