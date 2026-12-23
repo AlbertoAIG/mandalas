@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Colorines</title>
+<meta name="description" content="Más de 5000 dibujos para colorear por números, también sin conexión.">
+<meta name="theme-color" content="#f3f1ec">
+<meta name="color-scheme" content="light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Colorines">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="galeria">
+  <header class="cab"><button id="atras" hidden aria-label="Volver al inicio"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h1 id="titulo">Colorines</h1><p id="offline" role="status"></p></header>
+  <aside id="instalar" hidden>
+    <p><strong>Ponla en la pantalla de inicio</strong> antes de empezar: toca el botón Compartir de Safari y elige «Añadir a pantalla de inicio». Así funciona sin internet y se guarda lo coloreado.</p>
+    <button id="cerrarInstalar">Entendido</button>
+  </aside>
+  <div id="vista"></div>
+</main>
+
+<section id="lienzo" hidden aria-label="Dibujo">
+  <canvas id="c"></canvas>
+  <button id="volver" class="flot" aria-label="Volver a mis dibujos"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div id="faltan" role="status"></div>
+  <div id="der">
+    <button id="pista" class="flot"><svg viewBox="0 0 24 24"><path class="luz" d="M12 3a6.5 6.5 0 0 0-4 11.6c.8.7 1 1.4 1 2.4h6c0-1 .2-1.7 1-2.400A6.5 6.5 0 0 0 12 3z"/><path d="M9.5 20h5"/></svg><span>Pista</span></button>
+    <button id="ajustes" class="flot" aria-label="Ajustes"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg></button>
+  </div>
+  <button id="entero" class="flot" aria-label="Ver el dibujo entero"><svg viewBox="0 0 24 24"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg></button>
+  <div id="aviso" role="status"></div>
+  <nav id="paleta" aria-label="Colores"></nav>
+  <canvas id="fiesta" hidden></canvas>
+  <div id="fin" hidden>
+    <h2>¡Dibujo terminado!</h2>
+    <div class="fila"><button id="guardar" class="lleno">Guardar imagen</button><button id="otro">Elegir otro</button></div>
+  </div>
+</section>
+
+<dialog id="menu">
+  <h2 id="menuNombre"></h2>
+  <label><input type="checkbox" id="oResaltar"><span>Marcar en gris las zonas del color elegido</span></label>
+  <label><input type="checkbox" id="oArrastrar"><span>Colorear también al arrastrar el lápiz</span></label>
+  <button id="imagen">Guardar imagen</button>
+  <button id="reiniciar" class="peligro">Empezar de nuevo</button>
+  <button id="cerrarMenu" class="lleno">Seguir coloreando</button>
+</dialog>
+<dialog id="confirmar">
+  <h2>¿Empezar de nuevo?</h2>
+  <p>Se borrará todo lo coloreado en este dibujo.</p>
+  <div class="fila"><button id="noBorrar">No, dejarlo</button><button id="siBorrar" class="peligro">Sí, borrar</button></div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
