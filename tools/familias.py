@@ -14,7 +14,7 @@ def f_mandala(*a):
         else: [d.add(circ(x, y, 240-i*34), K[1+i % 4]+'123'[i % 3]) for i in range(7)]
     d.add(circ(c, c, 490), R.choice(['o', K[1]+'2', 'k'])); r = 474; i = 0
     while r > 70:
-        g = R.choice([54, 72, 92, 112, 130]) if d.q else R.choice([84, 104, 130]); g = min(g, r-40); k, o = K[i % 5], K[(i+R.choice([1, 2, 3])) % 5]; i += 1; t = R.randrange(8); N = n*(2 if r > 300 and g < 100 else 1); st = 360/N; d.add(circ(c, c, r), k+R.choice('13')); ri = r-g; W = 6.283*(r-g*.4)/N; al = R.choice([0, st/2])
+        g = R.choice([54, 72, 92, 112, 130]) if d.q else R.choice([84, 104, 130]); g = min(g*max(.5, E.FINA**1.4 if E.FINA < 1 else 1), r-40); k, o = K[i % 5], K[(i+R.choice([1, 2, 3])) % 5]; i += 1; t = R.randrange(8); N = n*(2 if r > 300 and g < 100 else 1); st = 360/N; d.add(circ(c, c, r), k+R.choice('13')); ri = r-g; W = 6.283*(r-g*.4)/N; al = R.choice([0, st/2])
         if t in (0, 1, 2):
             if t: [d.leaf(c, c, al+st*(j+.5), r-ri*0-3, W*1.02, o+'1', o+'2', 2.6 if r > 200 else 1.7, .75) for j in range(N)]
             for j in range(N):
@@ -465,8 +465,24 @@ def f_navidad(*a):
         d.papel(); X, Y = 500, 600; r = 330
         for q, L in ((1, 150), (0, 130), (2, 110)): n = d.n(26, 34, 42); [d.leaf(*polar(X, Y, r+(q-1)*42, i*360/n+q*3), i*360/n+(65 if (i+q) % 2 else 20)+(180 if q == 0 else 0), L, 44, *d.el(('v1', 'v2'), ('v2', 'v3'), ('v1', 'v3')), .8, .8) for i in range(n)]
         n = R.choice([7, 8, 9, 10]); t = R.randrange(9); [bola(d, *polar(X, Y, r+d.u(-20, 20), i*360/n), d.u(44, 58)) if i % 2 else d.flor(*polar(X, Y, r, i*360/n), 70, 'a', t) for i in range(n)]; [d.add(circ(*polar(X, Y, r+d.u(-70, 70), d.u(0, 360)), 14), 'a2') for _ in range(d.n(14, 22, 34))]
-        for z in (-1, 1): d.leaf(X, Y+r, 90-z*32, 280, 74, 'a1', 'a2', 1.2, .4); d.add(petal(X, Y+r, 90-z*100, 200, 120, 1.3, .6), 'a2'); d.add(petal(X, Y+r, 90-z*100, 130, 56, 1.3, .6), 'a3')
-        d.add(circ(X, Y+r, 38), 'o'); d.star(X, Y, 150, 'o', 'o2', 8, .4); [d.star(d.u(60, 940), d.el(d.u(40, 130), d.u(1090, 1210)), 26, 'o2', 'k') for _ in range(8)]
+        d.corona = True; lz = R.choice(['a', 'a', 'v', 'b', 'c', 'd']); lz = lz if lz != 'v' else 'a'; by = R.choice([Y+r, Y+r, Y-r]); c = R.randrange(7)
+        for t in range(0, 360, 30) if d.si(.35) else (): d.add(tube([polar(X, Y, r-95, t), polar(X, Y, r, t+9), polar(X, Y, r+95, t+18)], 11), lz+'2'); d.add(tube([polar(X, Y, r-90, t+1), polar(X, Y, r, t+10), polar(X, Y, r+90, t+19)], 4), lz+'3')
+        if d.si(.85):
+            q = d.u(.75, 1.1); [d.leaf(X, by, 90-z*d.u(18, 40), 280*q, 74*q, lz+'1', lz+'2', 1.2, .4) for z in (-1, 1)]
+            for z in (-1, 1): d.add(petal(X, by, 90-z*100, 200*q, 120*q, 1.3, .6), lz+'2'); d.add(petal(X, by, 90-z*100, 130*q, 56*q, 1.3, .6), lz+'3')
+            d.add(circ(X, by, 38*q), 'o')
+        if c == 0: d.star(X, Y, 150, 'o', 'o2', R.choice([5, 6, 8, 12]), d.u(.35, .55))
+        elif c == 1: d.pajaro(X, Y+110, 210, d.si()); d.rama(X-150, Y+125, 0, 280, 'v', 'a2')
+        elif c == 2: d.casa(X-95, Y+120, 190, 150, None, None, R.choice(['pico', 'teja']), nieve=True); d.arbol(X-120, Y+125, 150, 2); d.arbol(X+125, Y+125, 130, 2)
+        elif c == 3: # campanas
+            for z in (-1, 1):
+                with d.en(X+z*52, Y-70, 1.25, z*-14): d.add(circ(0, 118, 15), 'o3'); d.add(blob([(0, 0), (30, 14), (42, 66), (66, 108), (0, 118), (-66, 108), (-42, 66), (-30, 14)]), 'o'); d.add(box(-46, 62, 46, 76), 'a2'); d.star(0, 38, 17, 'o2', 'k')
+        elif c == 4: # velas
+            for z, h in ((-75, 130), (75, 130), (0, 210)): d.add(box(X+z-30, Y+120-h, X+z+30, Y+120), 'k' if z else 'a2'); d.add(petal(X+z, Y+125-h, -90, 82, 42, .7, .8), 'o3'); d.add(petal(X+z, Y+123-h, -90, 48, 22, .7, .8), 'o2')
+            d.hojas(X, Y+125, 12, 170, 50, -200, 20); [d.add(circ(X+z*24, Y+125-abs(z)*6, 16), 'a2') for z in (-1, 0, 1)]
+        elif c == 5: bola(d, X, Y+15, 135)
+        else: d.hojas(X, Y, 12, 185, 58); d.flor(X, Y, 120, R.choice(['a', d.rampa()]), R.choice([0, 1, 2, 5]))
+        [d.star(d.u(60, 940), d.el(d.u(40, 130), d.u(1090, 1210)), 26, 'o2', 'k') for _ in range(8)]
     elif m == 2: # estante con velas, bolas y casitas de jengibre
         d.papel(); d.add(box(0, 760, 1000, 800), 'm3:mad'); d.add(box(0, 796, 1000, 1250), 'g3:ladr')
         for i in range(d.n(18, 26, 32)): u = i/d.n(17, 25, 31); x = u*1000; y = 100+90*abs(math.sin(u*math.pi*3)); d.leaf(x, y, d.u(0, 180), 100, 40, 'v1', 'v3'); d.leaf(x, y, d.u(0, 180), 90, 36, 'v2', 'v4')

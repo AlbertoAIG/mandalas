@@ -17,7 +17,7 @@ def revisar(j):
     if abs(a-j['w']*j['h']) > .012*j['w']*j['h']: raise RuntimeError(f'cubre {a:.0f}')
     if set(r[0] for r in j['regions']) != set(range(len(j['colors']))): raise RuntimeError('colores sin zonas')
 def calcular(fam, i):
-    q = nivel(i); lo, hi = META[q]; lo = 1400 if fam == 'mandala' and q == 2 else lo; mejor = None; fallo = None
+    q = nivel(i); lo, hi = META[q]; lo = 1550 if fam == 'mandala' and q == 2 else lo; mejor = None; fallo = None
     for sem in (i, i+1000, i+2000):
         E.FINA = INICIO.get(fam, (1, 1, 1))[q]
         for _ in range(4):
