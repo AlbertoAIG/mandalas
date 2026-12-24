@@ -21,6 +21,7 @@ h1{font-size:42px;font-weight:800;letter-spacing:-.02em;color:var(--granate)}
 .cab{align-items:center}.cab h1{margin-right:auto}
 #atras{width:56px;min-height:56px;padding:0;border-radius:50%;display:grid;place-items:center}#atras svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 section+section,.descarga{margin-top:44px}#vista h2{margin-bottom:16px}#vista section>button{margin-top:22px}
+.nota{margin:-6px 0 18px;font-size:17px;opacity:.8}
 .tarjetas{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:24px 18px;align-items:start}
 .tarjetas.pocas{grid-template-columns:repeat(auto-fill,minmax(172px,1fr))}
 .tarjeta{padding:0;border:0;background:none;text-align:left;border-radius:14px;display:block;min-width:0}

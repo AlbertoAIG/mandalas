@@ -62,13 +62,36 @@ async function cargar(id) {
     for (let k = 0; k < n; k++) { x += z(); y += z(); if (k) p.lineTo(x / 5, y / 5); else { p.moveTo(x / 5, y / 5); X = x; Y = y; } if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
     return [x0 / 5, y0 / 5, x1 / 5, y1 / 5];
   };
+  const lee2 = d => { // Obras de arte: las fronteras se guardan una sola vez y cada zona encadena las suyas
+    const n = u(), C = Array.from({ length: n }, u); let x = 0, y = 0;
+    for (const c of C) { x += z(); y += z(); d.zonas.push({ c, x: x / 5, y: y / 5, r: u() / 5 }); }
+    const A = []; let m = 0; for (let k = u(); k--;) { m += z(); const t = u(), o = m - (t >> 2); A.push({ i: t & 2 ? m : o, d: t & 2 ? o : m, g: t & 1 }); }
+    for (const a of A) a.p = new Int32Array(2 * u());
+    let X = 0, Y = 0; const S = d.zonas.map(() => new Map()), pon = (q, k, v) => { if (q >= 0) { const l = S[q].get(k); if (l) l.push(v); else S[q].set(k, [v]); } };
+    A.forEach((a, e) => { const p = a.p; let q = X, w = Y; for (let k = 0; k < p.length; k += 2) { p[k] = q += z(); p[k + 1] = w += z(); } [X, Y] = p; const s = X * 1e5 + Y, f = q * 1e5 + w; pon(a.i, s, [e, f]); pon(a.d, f, [-e - 1, s]); });
+    d.zonas.forEach((o, q) => {
+      const s = S[q], P = new Path2D(), b = [1e9, 1e9, -1e9, -1e9];
+      for (const [k0, l0] of s) while (l0.length) {
+        let k = k0, l, ini = true;
+        while ((l = s.get(k)) && l.length) {
+          const [e, sig] = l.pop(), p = A[e < 0 ? -e - 1 : e].p, N = p.length; k = sig;
+          for (let h = ini ? 0 : 2; h < N; h += 2) { const h2 = e < 0 ? N - 2 - h : h, x = p[h2] / 5, y = p[h2 + 1] / 5; if (ini) { P.moveTo(x, y); ini = false; } else P.lineTo(x, y); if (x < b[0]) b[0] = x; if (x > b[2]) b[2] = x; if (y < b[1]) b[1] = y; if (y > b[3]) b[3] = y; }
+        }
+        P.closePath();
+      }
+      o.p = P; o.b = b;
+    });
+    for (const a of A) if (a.g) { const p = new Path2D(), b = [1e9, 1e9, -1e9, -1e9]; for (let h = 0; h < a.p.length; h += 2) { const x = a.p[h] / 5, y = a.p[h + 1] / 5; if (h) p.lineTo(x, y); else p.moveTo(x, y); b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); } d.tinta.push({ w: 1.7, p, b }); }
+  };
   const n = u(), j = JSON.parse(new TextDecoder().decode(b.subarray(i, i + n))); i += n;
   if (j.id !== id) throw new Error('lote equivocado');
   const d = { id, nombre: j.name, w: j.w, h: j.h, v: j.v, colores: j.colors, zonas: [], gruesas: [], tinta: [] };
-  let c = 0, x = 0, y = 0;
-  for (let k = u(); k--;) { c += z(); x += z(); y += z(); const r = u() / 5, p = new Path2D(); let caja; for (let a = u(), q = 0; q < a; q++) { const e = trazo(p, x, y); p.closePath(); caja ??= e; } d.zonas.push({ c, x: x / 5, y: y / 5, r, p, b: caja }); }
-  X = Y = 0; for (let k = u(); k--;) { const p = new Path2D(), e = trazo(p, X, Y); p.closePath(); d.gruesas.push({ p, b: e }); }
-  X = Y = 0; for (let k = u(); k--;) { const w = u() / 5, p = new Path2D(); d.tinta.push({ w, p, b: trazo(p, X, Y) }); }
+  if (j.t === 2) lee2(d); else {
+    let c = 0, x = 0, y = 0;
+    for (let k = u(); k--;) { c += z(); x += z(); y += z(); const r = u() / 5, p = new Path2D(); let caja; for (let a = u(), q = 0; q < a; q++) { const e = trazo(p, x, y); p.closePath(); caja ??= e; } d.zonas.push({ c, x: x / 5, y: y / 5, r, p, b: caja }); }
+    X = Y = 0; for (let k = u(); k--;) { const p = new Path2D(), e = trazo(p, X, Y); p.closePath(); d.gruesas.push({ p, b: e }); }
+    X = Y = 0; for (let k = u(); k--;) { const w = u() / 5, p = new Path2D(); d.tinta.push({ w, p, b: trazo(p, X, Y) }); }
+  }
   d.zonas.forEach(repetir);
   d.hechas = new Uint8Array(d.zonas.length);
   const g = leer('p:' + id, null);
@@ -199,12 +222,12 @@ const seccion = (h, ...n) => { const s = nuevo('section'); if (h) s.append(nuevo
 const boton = (x, f, c) => { const b = nuevo('button', c, x); b.onclick = f; return b; };
 async function inicio() {
   const t = ++turno, p = conProgreso(), curso = p.filter(q => !q.fin), fin = p.filter(q => q.fin), T1 = curso.slice(0, 4).map(q => tarjeta(q.m)), T2 = especiales.ids.map(id => tarjeta(buscar(id)));
-  const cols = nuevo('div', 'tarjetas pocas'); familias.forEach((c, i) => {
-    const b = nuevo('button', 'tarjeta'), f = nuevo('span', 'foto'), h = fin.filter(q => q.m.col === c).length, n = c.lotes.reduce((a, l) => a + l.n.length, 0); recorte(f, 'portadas.webp', i, 6, Math.ceil(familias.length / 6));
+  const cubiertas = (L, hoja) => { const cols = nuevo('div', 'tarjetas pocas'); L.forEach((c, i) => {
+    const b = nuevo('button', 'tarjeta'), f = nuevo('span', 'foto'), h = fin.filter(q => q.m.col === c).length, n = c.lotes.reduce((a, l) => a + l.n.length, 0); recorte(f, hoja, i, 6, Math.ceil(L.length / 6));
     b.append(f, nuevo('b', '', c.nombre), nuevo('small', '', h ? `${num(h)} de ${num(n)} terminados` : `${num(n)} dibujos`)); b.onclick = () => { location.hash = `c/${c.id}`; }; cols.append(b);
-  });
+  }); return cols; }, arte = familias.filter(c => c.arte), otras = familias.filter(c => !c.arte);
   mostrar('', curso.length > 0 && seccion('Sigue coloreando', rejilla(T1, 'pocas'), curso.length > 4 && boton(`Ver los ${num(curso.length)} empezados`, () => { location.hash = 'e/empezados'; })),
-    seccion('Los más especiales', rejilla(T2, 'pocas')), seccion('Colecciones', cols),
+    arte.length > 0 && seccion('Obras de arte', nuevo('p', 'nota', 'Cuadros, estampas y telas de verdad, de las colecciones abiertas del Metropolitan Museum de Nueva York.'), cubiertas(arte, 'portadas-arte.webp')), seccion('Los más especiales', rejilla(T2, 'pocas')), seccion('Más colecciones', cubiertas(otras, 'portadas.webp')),
     fin.length > 0 && seccion('', boton(fin.length > 1 ? `Ver mis ${num(fin.length)} terminados` : 'Ver mi dibujo terminado', () => { location.hash = 'e/terminados'; })), descarga(familias, 'Guardar todos los dibujos en el iPad'));
   fotos([...T1, ...T2], t);
 }

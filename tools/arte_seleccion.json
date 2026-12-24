@@ -1,0 +1,13130 @@
+[
+{
+"id": "arteflores",
+"nombre": "Flores y plantas",
+"uno": "Flores",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+385045,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+73561,
+"Utagawa Hiroshige"
+],
+[
+435882,
+"Paul Cézanne, hacia 1890"
+],
+[
+40354,
+"Ogata Kenzan, 1741"
+],
+[
+57048,
+"Utagawa Kuniyoshi, hacia 1797"
+],
+[
+437379,
+"Odilon Redon, hacia 1900"
+],
+[
+56958,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+55366,
+"Mizuno Toshikata, hacia 1906"
+],
+[
+356056,
+"hacia 1857"
+],
+[
+55423,
+"Utagawa Yoshikazu, hacia 1862"
+],
+[
+436528,
+"Vincent van Gogh, 1890"
+],
+[
+437315,
+"Camille Pissarro, hacia 1878"
+],
+[
+39648,
+"Utagawa Hiroshige, hacia 1847"
+],
+[
+36718,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+53423,
+"Sakai Hōitsu, hacia 1805"
+],
+[
+436305,
+"Georg Flegel, hacia 1625"
+],
+[
+45020,
+"Kitagawa Utamaro, hacia 1794"
+],
+[
+55909,
+"Utagawa Hiroshige"
+],
+[
+55912,
+"Utagawa Hiroshige"
+],
+[
+436294,
+"Henri Fantin-Latour, 1874"
+],
+[
+54788,
+"Ryūryūkyo Shinsai"
+],
+[
+408598,
+"Allen & Ginter, 1888"
+],
+[
+41057,
+"Suzuki Harunobu 鈴木春信, hacia 1766"
+],
+[
+437317,
+"Camille Pissarro, 1872"
+],
+[
+55898,
+"Utagawa Hiroshige"
+],
+[
+436963,
+"Edouard Manet, hacia 1882"
+],
+[
+39936,
+"Emperor Huizong"
+],
+[
+54400,
+"Totoya Hokkei"
+],
+[
+39551,
+"Lü Ji"
+],
+[
+36161,
+"Zhao Zhiqian, 1862"
+],
+[
+54182,
+"Totoya Hokkei, hacia 1825"
+],
+[
+54440,
+"1816"
+],
+[
+64972,
+"Lin Liang"
+],
+[
+55386,
+"Kajita Hanko, 1901"
+],
+[
+337713,
+"Paul de Longpré"
+],
+[
+36984,
+"Kuwagata Keisai, 1789"
+],
+[
+49165,
+"Yun Shouping"
+],
+[
+435884,
+"Paul Cézanne, hacia 1877"
+],
+[
+437996,
+"Henri Fantin-Latour, 1888"
+],
+[
+334887,
+"Hans Hoffmann, 1584"
+],
+[
+679686,
+"Fernand Khnopff, 1884"
+],
+[
+624829,
+"hacia 1825"
+],
+[
+647579,
+"Gustav Kalhammer, 1907"
+],
+[
+54872,
+"Kitagawa Utamaro, hacia 1798"
+],
+[
+75157,
+"Shibata Zeshin"
+],
+[
+49457,
+"Zhang Xiong"
+],
+[
+54973,
+"Kubo Shunman"
+],
+[
+54303,
+"Katsushika Hokusai, hacia 1799"
+],
+[
+37305,
+"Kitagawa Utamaro, 1801"
+],
+[
+55897,
+"Utagawa Hiroshige"
+],
+[
+45655,
+"Lü Jingfu"
+],
+[
+54357,
+"Kosetsu, hacia 1820"
+],
+[
+384812,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+54585,
+"Isoda Koryūsai, hacia 1770"
+],
+[
+40351,
+"Ogata Kenzan"
+],
+[
+49166,
+"Yun Shouping"
+],
+[
+54773,
+"Ikeda Koson"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+36735,
+"Utagawa Hiroshige, hacia 1842"
+],
+[
+437848,
+"Wilhelm Trübner, 1910"
+],
+[
+355642,
+""
+],
+[
+437999,
+"Paul Gauguin, 1896"
+],
+[
+73522,
+"Utagawa Yoshiiku, 1861"
+],
+[
+78612,
+"Utagawa Hiroshige 歌川広重, 1849"
+],
+[
+437984,
+"Vincent van Gogh, 1889"
+],
+[
+45028,
+"Katsushika Hokusai, hacia 1816"
+],
+[
+436450,
+"Paul Gauguin"
+],
+[
+44958,
+""
+],
+[
+56930,
+"Utagawa Hiroshige, 1852"
+],
+[
+73626,
+"Tsukioka Yoshitoshi, 1880"
+],
+[
+45729,
+"Kano Chikanobu"
+],
+[
+56925,
+"Utagawa Hiroshige, hacia 1830"
+],
+[
+671051,
+"Reizei Tamechika"
+],
+[
+56939,
+"Utagawa Hiroshige, 1854"
+],
+[
+438012,
+"Auguste Renoir, 1881"
+],
+[
+435866,
+"Paul Cézanne, hacia 1878"
+],
+[
+55254,
+"Yōshū Chikanobu, 1887"
+],
+[
+435814,
+"Jan Brueghel the Younger"
+],
+[
+334302,
+"Zacharie Astruc, hacia 1884"
+],
+[
+55583,
+"Utagawa Hiroshige, hacia 1850"
+],
+[
+395244,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+53241,
+""
+],
+[
+36710,
+"Utagawa Hiroshige"
+],
+[
+44858,
+"Kano Sansetsu, 1646"
+],
+[
+437148,
+"Adolphe Monticelli, hacia 1879"
+],
+[
+11097,
+"John William Hill, 1876"
+],
+[
+436530,
+"Vincent van Gogh, 1888"
+],
+[
+337500,
+"Dante Gabriel Rossetti, 1867"
+],
+[
+56703,
+"Utagawa Hiroshige"
+],
+[
+54393,
+"Yashima Gakutei, hacia 1830"
+],
+[
+55852,
+"Yōshū Chikanobu, 1895"
+],
+[
+57203,
+"Shibata Zeshin"
+],
+[
+45744,
+""
+],
+[
+36459,
+"Bian Lu"
+],
+[
+670901,
+"Miyagawa Chōshun"
+],
+[
+350836,
+"Eugène Charpentier"
+],
+[
+48923,
+"Tawaraya Sōtatsu"
+],
+[
+54971,
+"Ryūryūkyo Shinsai"
+],
+[
+436290,
+"Peter Faes, 1786"
+],
+[
+55032,
+""
+],
+[
+40456,
+"Li Kan, 1318"
+],
+[
+55818,
+"Kitagawa Utamaro, hacia 1805"
+],
+[
+36608,
+"Torii Kiyonaga, hacia 1784"
+],
+[
+435639,
+"Michel Bruno Bellengé"
+],
+[
+436534,
+"Vincent van Gogh, 1890"
+],
+[
+56094,
+"Ichirakutei Eisui"
+],
+[
+11757,
+"Enoch Wood Perry, 1876"
+],
+[
+436671,
+"Melchior d' Hondecoeter, 1683"
+],
+[
+56051,
+"Utagawa Toyokuni I"
+],
+[
+44894,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+45076,
+"Ogata Kenzan, 1732"
+],
+[
+334301,
+"Zacharie Astruc, hacia 1884"
+],
+[
+72742,
+""
+],
+[
+54883,
+"Utagawa Toyohiro, hacia 1805"
+],
+[
+385749,
+"Sydenham Teak Edwards, 1799"
+],
+[
+55615,
+"Torii Kiyonaga, hacia 1784"
+],
+[
+78751,
+"Umemaru Yūzen 梅丸友染"
+],
+[
+387356,
+"Eugène Cicéri, hacia 1830"
+],
+[
+55004,
+""
+],
+[
+341442,
+"Attilio Simonetti, hacia 1863"
+],
+[
+57043,
+"Utagawa Hiroshige, hacia 1797"
+],
+[
+56699,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+55580,
+"Kashosai Shunsen, hacia 1810"
+],
+[
+339651,
+"Jacques André Portail"
+],
+[
+78617,
+"Utagawa Hiroshige II, 1862"
+],
+[
+51408,
+""
+],
+[
+55090,
+"Yanagawa Shigemasa"
+],
+[
+57193,
+"Shibata Zeshin, 1882"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+73397,
+"Utagawa Sadahide, 1860"
+],
+[
+58260,
+"Utagawa Kuniteru, 1853"
+],
+[
+436524,
+"Vincent van Gogh, 1887"
+],
+[
+58261,
+"Utagawa Kuniteru, 1853"
+],
+[
+58203,
+"Utagawa Kunisada"
+],
+[
+48982,
+"Suzuki Kiitsu"
+],
+[
+58213,
+"Utagawa Kunisada"
+],
+[
+384894,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+37089,
+"Utagawa Hiroshige, 1858"
+],
+[
+58222,
+"Utagawa Kunisada"
+],
+[
+58224,
+"Utagawa Kunisada"
+],
+[
+73425,
+"Utagawa Hiroshige II, 1860"
+],
+[
+39664,
+"Ogata Kōrin, 1709"
+],
+[
+384991,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+73455,
+"Utagawa Yoshikazu, 1861"
+],
+[
+58067,
+"Utagawa Kunisada"
+],
+[
+58208,
+"Utagawa Kunisada"
+],
+[
+11096,
+"John William Hill, 1870"
+],
+[
+55549,
+"Utagawa Fusatane, 1877"
+],
+[
+406657,
+"Allen & Ginter, 1888"
+],
+[
+58214,
+"Utagawa Kunisada"
+],
+[
+343735,
+"Paul Cézanne, hacia 1900"
+],
+[
+395428,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+156426,
+"hacia 1740"
+],
+[
+54376,
+"Yanagawa Shigenobu, 1830"
+],
+[
+55556,
+"Utagawa Hiroshige III, 1880"
+],
+[
+55408,
+"Yōshū Chikanobu, 1887"
+],
+[
+58257,
+"Toyohara Sadatora"
+],
+[
+15988,
+"Ellen Robbins, 1875"
+],
+[
+57651,
+"Utagawa Hiroshige 歌川広重, hacia 1856"
+],
+[
+355641,
+""
+],
+[
+73398,
+"Utagawa Sadahide, 1860"
+],
+[
+406622,
+"Allen & Ginter, 1888"
+],
+[
+366513,
+"Currier & Ives, hacia 1868"
+],
+[
+406620,
+"Allen & Ginter, 1888"
+],
+[
+156611,
+""
+],
+[
+49255,
+""
+],
+[
+436525,
+"Vincent van Gogh, 1890"
+],
+[
+437989,
+"Paul Cézanne, hacia 1876"
+],
+[
+72585,
+"Kano Mitsunobu"
+],
+[
+156574,
+""
+],
+[
+435881,
+"Paul Cézanne, hacia 1893"
+],
+[
+61941,
+"Konoe Nobuhiro"
+],
+[
+78664,
+"Utagawa Kunisada 歌川国貞, hacia 1850"
+],
+[
+55786,
+"Nishimura Shigenaga"
+],
+[
+436121,
+"Edgar Degas, 1865"
+],
+[
+407959,
+"Allen & Ginter, 1889"
+],
+[
+156270,
+""
+],
+[
+384994,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+436175,
+"Eugène Delacroix, hacia 1848"
+],
+[
+11376,
+"John La Farge, 1887"
+],
+[
+53430,
+""
+],
+[
+247008,
+""
+],
+[
+382608,
+"Joris Hoefnagel, 1589"
+],
+[
+441104,
+"Auguste Renoir, hacia 1885"
+],
+[
+55504,
+"Yōshū Chikanobu, 1887"
+],
+[
+437381,
+"Odilon Redon, hacia 1900"
+],
+[
+436533,
+"Vincent van Gogh, 1888"
+],
+[
+156570,
+"hacia 1855"
+],
+[
+395536,
+"John Jessop Hardwick, 1866"
+],
+[
+388308,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+56758,
+"Torii Kiyonaga, hacia 1786"
+],
+[
+45258,
+"Tosa Mitsunobu"
+],
+[
+55622,
+"Katsukawa Shunchō, hacia 1790"
+],
+[
+437985,
+"Henri Fantin-Latour, 1903"
+],
+[
+386008,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+55829,
+"Yōshū Chikanobu, 1895"
+],
+[
+382450,
+""
+],
+[
+56034,
+"Torii Kiyonaga"
+],
+[
+56794,
+"Kitagawa Utamaro"
+],
+[
+57086,
+"Katsukawa Shunchō, hacia 1780"
+],
+[
+54661,
+"Torii Kiyonaga, hacia 1781"
+],
+[
+58001,
+"Utagawa Kunisada, 1819"
+],
+[
+671456,
+"Gustave Caillebotte, 1893"
+],
+[
+37280,
+"Kitagawa Utamaro, hacia 1802"
+],
+[
+56775,
+"Isoda Koryūsai, hacia 1770"
+],
+[
+355339,
+""
+],
+[
+56798,
+"Kitagawa Utamaro, 1802"
+],
+[
+54949,
+"Yashima Gakutei"
+],
+[
+194950,
+"Antoine Watteau"
+],
+[
+45494,
+"Katsushika Hokusai, hacia 1796"
+],
+[
+56095,
+"Ichirakutei Eisui"
+],
+[
+45217,
+"Kano Chikanobu"
+],
+[
+390394,
+"hacia 1800"
+],
+[
+359457,
+"baron François Gérard, hacia 1805"
+],
+[
+57085,
+"Katsukawa Shunchō, hacia 1780"
+]
+]
+}
+]
+},
+{
+"id": "artepajaros",
+"nombre": "Pájaros",
+"uno": "Pájaro",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+53659,
+"Utagawa Hiroshige, 1856"
+],
+[
+37042,
+"Utagawa Hiroshige, hacia 1853"
+],
+[
+73467,
+"Utagawa Yoshitora, 1860"
+],
+[
+54951,
+"Keisai Eisen, hacia 1838"
+],
+[
+407924,
+"Allen & Ginter, 1889"
+],
+[
+406734,
+"Allen & Ginter, 1889"
+],
+[
+406839,
+"Allen & Ginter, 1889"
+],
+[
+36501,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+73553,
+"Kawanabe Kyōsai 河鍋暁斎, 1860"
+],
+[
+407934,
+"Allen & Ginter, 1889"
+],
+[
+406650,
+"Allen & Ginter, 1888"
+],
+[
+55733,
+"Utagawa Hiroshige, 1856"
+],
+[
+409703,
+"George S. Harris & Sons, 1890"
+],
+[
+406726,
+"Allen & Ginter, 1889"
+],
+[
+406716,
+"Allen & Ginter, 1889"
+],
+[
+73422,
+"Utagawa Hiroshige II, 1859"
+],
+[
+406664,
+"Allen & Ginter, 1888"
+],
+[
+58217,
+"Utagawa Kunisada"
+],
+[
+409674,
+"George S. Harris & Sons, 1890"
+],
+[
+406632,
+"Allen & Ginter, 1888"
+],
+[
+45293,
+"Utagawa Hiroshige, hacia 1831"
+],
+[
+406662,
+"Allen & Ginter, 1888"
+],
+[
+409675,
+"George S. Harris & Sons, 1890"
+],
+[
+406733,
+"Allen & Ginter, 1889"
+],
+[
+406842,
+"Allen & Ginter, 1889"
+],
+[
+410045,
+"Allen & Ginter, 1888"
+],
+[
+406644,
+"Allen & Ginter, 1888"
+],
+[
+406727,
+"Allen & Ginter, 1889"
+],
+[
+406721,
+"Allen & Ginter, 1889"
+],
+[
+409690,
+"George S. Harris & Sons, 1890"
+],
+[
+73529,
+"Utagawa Yoshimori, 1860"
+],
+[
+436836,
+"Laurent de La Hyre, 1649"
+],
+[
+406684,
+"Allen & Ginter, 1888"
+],
+[
+406735,
+"Allen & Ginter, 1889"
+],
+[
+406661,
+"Allen & Ginter, 1888"
+],
+[
+409681,
+"George S. Harris & Sons, 1890"
+],
+[
+406722,
+"Allen & Ginter, 1889"
+],
+[
+409666,
+"George S. Harris & Sons, 1890"
+],
+[
+76113,
+""
+],
+[
+406791,
+"Allen & Ginter, 1889"
+],
+[
+406851,
+"Allen & Ginter, 1889"
+],
+[
+49929,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+409680,
+"George S. Harris & Sons, 1890"
+],
+[
+409668,
+"George S. Harris & Sons, 1890"
+],
+[
+437532,
+"Peter Paul Rubens, hacia 1635"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+648474,
+"Moriz Jung, 1911"
+],
+[
+407980,
+"George S. Harris & Sons, 1889"
+],
+[
+406846,
+"Allen & Ginter, 1889"
+],
+[
+343065,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+407971,
+"George S. Harris & Sons, 1889"
+],
+[
+406686,
+"Allen & Ginter, 1888"
+],
+[
+406649,
+"Allen & Ginter, 1888"
+],
+[
+406682,
+"Allen & Ginter, 1888"
+],
+[
+407969,
+"Allen & Ginter, 1889"
+],
+[
+406633,
+"Allen & Ginter, 1888"
+],
+[
+55503,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+407956,
+"Allen & Ginter, 1889"
+],
+[
+406651,
+"Allen & Ginter, 1888"
+],
+[
+57059,
+"Utagawa Hiroshige, hacia 1797"
+],
+[
+406715,
+"Allen & Ginter, 1889"
+],
+[
+407966,
+"Allen & Ginter, 1889"
+],
+[
+406656,
+"Allen & Ginter, 1888"
+],
+[
+406853,
+"Allen & Ginter, 1889"
+],
+[
+406737,
+"Allen & Ginter, 1889"
+],
+[
+407939,
+"Allen & Ginter, 1889"
+],
+[
+406659,
+"Allen & Ginter, 1888"
+],
+[
+407943,
+"Allen & Ginter, 1889"
+],
+[
+406720,
+"Allen & Ginter, 1889"
+],
+[
+409636,
+"Allen & Ginter, 1890"
+],
+[
+406736,
+"Allen & Ginter, 1889"
+],
+[
+156106,
+"hacia 1730"
+],
+[
+407925,
+"Allen & Ginter, 1889"
+],
+[
+406688,
+"Allen & Ginter, 1888"
+],
+[
+406714,
+"Allen & Ginter, 1889"
+],
+[
+406793,
+"Allen & Ginter, 1889"
+],
+[
+436935,
+"Alessandro Magnasco, hacia 1707"
+],
+[
+406790,
+"Allen & Ginter, 1889"
+],
+[
+406660,
+"Allen & Ginter, 1888"
+],
+[
+386003,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+409662,
+"George S. Harris & Sons, 1890"
+],
+[
+406731,
+"Allen & Ginter, 1889"
+],
+[
+409671,
+"George S. Harris & Sons, 1890"
+],
+[
+406685,
+"Allen & Ginter, 1888"
+],
+[
+44523,
+""
+],
+[
+384758,
+"Claude Fayolle"
+],
+[
+409667,
+"George S. Harris & Sons, 1890"
+],
+[
+409656,
+"Allen & Ginter, 1890"
+],
+[
+409840,
+"George S. Harris & Sons, 1888"
+],
+[
+406841,
+"Allen & Ginter, 1889"
+],
+[
+409710,
+"George S. Harris & Sons, 1890"
+],
+[
+406629,
+"Allen & Ginter, 1888"
+],
+[
+406789,
+"Allen & Ginter, 1889"
+],
+[
+406725,
+"Allen & Ginter, 1889"
+],
+[
+25111,
+""
+],
+[
+406655,
+"Allen & Ginter, 1888"
+],
+[
+409693,
+"George S. Harris & Sons, 1890"
+],
+[
+409692,
+"George S. Harris & Sons, 1890"
+],
+[
+406717,
+"Allen & Ginter, 1889"
+],
+[
+409705,
+"George S. Harris & Sons, 1890"
+],
+[
+406738,
+"Allen & Ginter, 1889"
+],
+[
+409659,
+"Allen & Ginter, 1890"
+],
+[
+371039,
+"Currier & Ives, hacia 1868"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+58233,
+"Utagawa Kunisada"
+],
+[
+406639,
+"Allen & Ginter, 1888"
+],
+[
+406687,
+"Allen & Ginter, 1888"
+],
+[
+407941,
+"Allen & Ginter, 1889"
+],
+[
+406683,
+"Allen & Ginter, 1888"
+],
+[
+406621,
+"Allen & Ginter, 1888"
+],
+[
+406712,
+"Allen & Ginter, 1889"
+],
+[
+406848,
+"Allen & Ginter, 1889"
+],
+[
+406635,
+"Allen & Ginter, 1888"
+],
+[
+54367,
+"Yashima Gakutei, hacia 1820"
+],
+[
+407953,
+"Allen & Ginter, 1889"
+],
+[
+406645,
+"Allen & Ginter, 1888"
+],
+[
+406624,
+"Allen & Ginter, 1888"
+],
+[
+406627,
+"Allen & Ginter, 1888"
+],
+[
+406847,
+"Allen & Ginter, 1889"
+],
+[
+407955,
+"Allen & Ginter, 1889"
+],
+[
+73535,
+"Ichiryūsai Yoshitoyo, 1860"
+],
+[
+406681,
+"Allen & Ginter, 1888"
+],
+[
+407928,
+"Allen & Ginter, 1889"
+],
+[
+406628,
+"Allen & Ginter, 1888"
+],
+[
+407916,
+"Allen & Ginter, 1889"
+],
+[
+406680,
+"Allen & Ginter, 1888"
+],
+[
+75372,
+"Kano Einō"
+],
+[
+55441,
+"Yashima Gakutei, 1838"
+],
+[
+406640,
+"Allen & Ginter, 1888"
+],
+[
+407920,
+"Allen & Ginter, 1889"
+],
+[
+407937,
+"Allen & Ginter, 1889"
+],
+[
+407918,
+"Allen & Ginter, 1889"
+],
+[
+406713,
+"Allen & Ginter, 1889"
+],
+[
+407982,
+"George S. Harris & Sons, 1889"
+],
+[
+407913,
+"Allen & Ginter, 1889"
+],
+[
+406626,
+"Allen & Ginter, 1888"
+],
+[
+406663,
+"Allen & Ginter, 1888"
+],
+[
+385010,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+406623,
+"Allen & Ginter, 1888"
+],
+[
+407972,
+"George S. Harris & Sons, 1889"
+],
+[
+409706,
+"George S. Harris & Sons, 1890"
+],
+[
+407936,
+"Allen & Ginter, 1889"
+],
+[
+407973,
+"George S. Harris & Sons, 1889"
+],
+[
+407929,
+"Allen & Ginter, 1889"
+],
+[
+406689,
+"Allen & Ginter, 1888"
+],
+[
+73554,
+"Utagawa Hirokage, 1860"
+],
+[
+406719,
+"Allen & Ginter, 1889"
+],
+[
+409635,
+"Allen & Ginter, 1890"
+],
+[
+407967,
+"Allen & Ginter, 1889"
+],
+[
+407923,
+"Allen & Ginter, 1889"
+],
+[
+406638,
+"Allen & Ginter, 1888"
+],
+[
+407975,
+"George S. Harris & Sons, 1889"
+],
+[
+406634,
+"Allen & Ginter, 1888"
+],
+[
+385272,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+407921,
+"Allen & Ginter, 1889"
+],
+[
+407915,
+"Allen & Ginter, 1889"
+],
+[
+407922,
+"Allen & Ginter, 1889"
+],
+[
+406641,
+"Allen & Ginter, 1888"
+],
+[
+409663,
+"George S. Harris & Sons, 1890"
+],
+[
+335373,
+"Mariano Fortuny Marsal, 1868"
+],
+[
+409709,
+"George S. Harris & Sons, 1890"
+],
+[
+409704,
+"George S. Harris & Sons, 1890"
+],
+[
+406653,
+"Allen & Ginter, 1888"
+],
+[
+345222,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+406740,
+"Allen & Ginter, 1889"
+],
+[
+55748,
+"Chōkōsai Eishō, hacia 1800"
+],
+[
+409677,
+"George S. Harris & Sons, 1890"
+],
+[
+471831,
+"hacia 1129"
+],
+[
+385018,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+406711,
+"Allen & Ginter, 1889"
+],
+[
+359471,
+"Johann Heinrich Wilhelm Tischbein"
+],
+[
+54433,
+"Katsushika Hokusai, hacia 1820"
+]
+]
+}
+]
+},
+{
+"id": "arteanimales",
+"nombre": "Animales",
+"uno": "Animal",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+55129,
+"Utagawa Yoshiiku, 1860"
+],
+[
+11114,
+"Winslow Homer, 1904"
+],
+[
+55396,
+"Utagawa Sadahide, 1860"
+],
+[
+73434,
+"Utagawa Hiroshige II, 1861"
+],
+[
+37028,
+"Utagawa Hiroshige, hacia 1842"
+],
+[
+73547,
+"Tsukioka Yoshitoshi, 1866"
+],
+[
+649439,
+"Moriz Jung, 1912"
+],
+[
+37233,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+73472,
+"Utagawa Yoshitora, 1861"
+],
+[
+36927,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+459109,
+"Auguste Renoir, 1890"
+],
+[
+73469,
+"Utagawa Yoshitora, 1860"
+],
+[
+37217,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+36494,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+55255,
+"Inoue Yasuji, 1888"
+],
+[
+73428,
+"Utagawa Hiroshige II, 1860"
+],
+[
+459091,
+"Jean Jacques Hauer, hacia 1789"
+],
+[
+55692,
+"Utagawa Hiroshige"
+],
+[
+58218,
+"Utagawa Kunisada"
+],
+[
+437896,
+"Jean-Georges Vibert, hacia 1883"
+],
+[
+37229,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+386452,
+"hacia 1840"
+],
+[
+460417,
+""
+],
+[
+437660,
+"James Seymour"
+],
+[
+55660,
+"Utagawa Hiroshige"
+],
+[
+649435,
+"Moriz Jung, 1912"
+],
+[
+55406,
+"Ichiryūsai Yoshitoyo, 1863"
+],
+[
+436761,
+""
+],
+[
+55676,
+"Utagawa Hiroshige"
+],
+[
+73503,
+"Utagawa Yoshitora, 1863"
+],
+[
+73493,
+"Utagawa Yoshitora, 1861"
+],
+[
+438617,
+"Johann Heinrich Wilhelm Tischbein, 1803"
+],
+[
+73620,
+"hacia 1870"
+],
+[
+36962,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+37061,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+73617,
+"hacia 1870"
+],
+[
+55517,
+"Totoya Hokkei"
+],
+[
+409185,
+"Allen & Ginter, 1890"
+],
+[
+36572,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+436321,
+"Jean Honoré Fragonard, hacia 1760"
+],
+[
+409161,
+"Allen & Ginter, 1890"
+],
+[
+409132,
+"Allen & Ginter, 1890"
+],
+[
+436269,
+"Charles Dominique Joseph Eisen"
+],
+[
+407070,
+"Allen & Ginter, 1889"
+],
+[
+437097,
+"Jean-François Millet, hacia 1874"
+],
+[
+73460,
+"Utagawa Yoshikazu, 1861"
+],
+[
+73541,
+"Ichiryūsai Yoshitoyo, 1863"
+],
+[
+36520,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+37214,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+55679,
+"Utagawa Hiroshige"
+],
+[
+438820,
+"Gustave Courbet, hacia 1851"
+],
+[
+436322,
+"Jean Honoré Fragonard"
+],
+[
+422247,
+"Allen & Ginter, 1887"
+],
+[
+409178,
+"Allen & Ginter, 1890"
+],
+[
+409899,
+"Allen & Ginter, 1888"
+],
+[
+39665,
+"Tosa Mitsuyoshi"
+],
+[
+36959,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+409121,
+"Allen & Ginter, 1890"
+],
+[
+409162,
+"Allen & Ginter, 1890"
+],
+[
+409898,
+"Allen & Ginter, 1888"
+],
+[
+56932,
+"Utagawa Hiroshige, 1856"
+],
+[
+55158,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+435702,
+"Rosa Bonheur, hacia 1852"
+],
+[
+73403,
+"Utagawa Sadahide, 1860"
+],
+[
+438822,
+"Henri Rousseau, hacia 1907"
+],
+[
+436323,
+"Jean Honoré Fragonard, hacia 1769"
+],
+[
+40081,
+"Qian Xuan, hacia 1295"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+73492,
+"Utagawa Yoshitora, 1861"
+],
+[
+54889,
+"Katsushika Hokusai, hacia 1839"
+],
+[
+37023,
+"Utagawa Hiroshige, hacia 1842"
+],
+[
+50924,
+"Katsushika Hokusai, hacia 1827"
+],
+[
+36699,
+"Utagawa Kunisada, hacia 1840"
+],
+[
+73495,
+"Utagawa Yoshitora, 1862"
+],
+[
+409152,
+"Allen & Ginter, 1890"
+],
+[
+55422,
+"Utagawa Yoshitora, 1861"
+],
+[
+55682,
+"Utagawa Hiroshige"
+],
+[
+36539,
+"Utagawa Hiroshige, 1857"
+],
+[
+437788,
+"Giovanni Battista Tiepolo, 1729"
+],
+[
+37201,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+56727,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+73399,
+"Utagawa Sadahide, 1860"
+],
+[
+53345,
+"Taguchi Yoshimori, 1863"
+],
+[
+73439,
+"Utagawa Yoshikazu, 1860"
+],
+[
+56196,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+45316,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+409135,
+"Allen & Ginter, 1890"
+],
+[
+73464,
+"Utagawa Yoshikazu, 1864"
+],
+[
+56390,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+343064,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+36487,
+"Katsushika Hokusai, hacia 1839"
+],
+[
+438815,
+"Auguste Renoir, 1878"
+],
+[
+409850,
+"Allen & Ginter, 1888"
+],
+[
+54158,
+"Yashima Gakutei"
+],
+[
+56138,
+"Katsushika Hokusai, hacia 1833"
+],
+[
+55956,
+"Utagawa Kuniyoshi"
+],
+[
+409124,
+"Allen & Ginter, 1890"
+],
+[
+44854,
+"Ukita Ikkei, hacia 1858"
+],
+[
+459038,
+"Maestro delle Storie del Pane, 1494"
+],
+[
+73429,
+"Utagawa Hiroshige II, 1860"
+],
+[
+73421,
+"Utagawa Sadahide, hacia 1870"
+],
+[
+409167,
+"Allen & Ginter, 1890"
+],
+[
+409852,
+"Allen & Ginter, 1888"
+],
+[
+420032,
+"Allen & Ginter, 1888"
+],
+[
+409139,
+"Allen & Ginter, 1890"
+],
+[
+437257,
+"Jean-Baptiste Joseph Pater, hacia 1733"
+],
+[
+409123,
+"Allen & Ginter, 1890"
+],
+[
+55474,
+"Utagawa Yoshikazu"
+],
+[
+406613,
+"Allen & Ginter, 1887"
+],
+[
+439631,
+"Eugène Delacroix, 1862"
+],
+[
+409168,
+"Allen & Ginter, 1890"
+],
+[
+55914,
+"Utagawa Kunisada, 1858"
+],
+[
+409184,
+"Allen & Ginter, 1890"
+],
+[
+420026,
+"Allen & Ginter, 1888"
+],
+[
+409175,
+"Allen & Ginter, 1890"
+],
+[
+420311,
+"Allen & Ginter, 1888"
+],
+[
+437888,
+"Horace Vernet, 1820"
+],
+[
+73619,
+"hacia 1870"
+],
+[
+435623,
+"Pompeo Batoni, hacia 1760"
+],
+[
+411303,
+"Allen & Ginter, 1888"
+],
+[
+12152,
+"John Singer Sargent, hacia 1910"
+],
+[
+435703,
+"Rosa Bonheur, 1879"
+],
+[
+738912,
+"Thomas Rowlandson, 1794"
+],
+[
+12847,
+"hacia 1815"
+],
+[
+409833,
+"George S. Harris & Sons, 1888"
+],
+[
+436208,
+"Dosso Dossi, hacia 1515"
+],
+[
+57012,
+"Keisai Eisen, hacia 1790"
+],
+[
+409853,
+"Allen & Ginter, 1888"
+],
+[
+407059,
+"Allen & Ginter, 1889"
+],
+[
+55125,
+"Tsukioka Yoshitoshi, hacia 1865"
+],
+[
+409836,
+"George S. Harris & Sons, 1888"
+],
+[
+409122,
+"Allen & Ginter, 1890"
+],
+[
+436205,
+"Domenichino, hacia 1610"
+],
+[
+411222,
+"Allen & Ginter, 1888"
+],
+[
+407113,
+"Allen & Ginter, 1889"
+],
+[
+407063,
+"Allen & Ginter, 1889"
+],
+[
+73537,
+"Ichiryūsai Yoshitoyo, 1860"
+],
+[
+409861,
+"Allen & Ginter, 1888"
+],
+[
+436951,
+"Edouard Manet, hacia 1862"
+],
+[
+409881,
+"Allen & Ginter, 1888"
+],
+[
+409863,
+"Allen & Ginter, 1888"
+],
+[
+58005,
+"Utagawa Kunisada"
+],
+[
+73560,
+"Utagawa Kuniyoshi, hacia 1843"
+],
+[
+739821,
+"Thomas Rowlandson, 1799"
+],
+[
+65417,
+""
+],
+[
+409848,
+"Allen & Ginter, 1888"
+],
+[
+156286,
+"hacia 1745"
+],
+[
+407069,
+"Allen & Ginter, 1889"
+],
+[
+65013,
+"Nardunbu, 1662"
+],
+[
+471906,
+"hacia 1129"
+],
+[
+56091,
+"Rekisentei Eiri"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+45005,
+"Utagawa Kuniyoshi"
+],
+[
+73517,
+"Utagawa Yoshiiku, 1861"
+],
+[
+55455,
+"Utagawa Kuniteru, 1871"
+],
+[
+36069,
+""
+],
+[
+56142,
+"Katsushika Hokusai, hacia 1832"
+],
+[
+73634,
+"Unsen"
+],
+[
+649437,
+"Moriz Jung, 1912"
+],
+[
+73521,
+"Utagawa Yoshiiku, 1861"
+],
+[
+55290,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+73563,
+"Utagawa Hiroshige III, 1870"
+],
+[
+73450,
+"Utagawa Yoshikazu, 1861"
+],
+[
+55482,
+"Ichiryūsai Yoshitoyo, 1860"
+],
+[
+349133,
+"Emrik and Binger, hacia 1875"
+],
+[
+55347,
+"Yōshū Chikanobu, 1885"
+],
+[
+73623,
+"Tsukioka Yoshitoshi, 1886"
+],
+[
+459128,
+"Narcisse-Virgile Diaz de la Peña, 1852"
+],
+[
+409163,
+"Allen & Ginter, 1890"
+],
+[
+56357,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+420489,
+"Allen & Ginter, 1889"
+],
+[
+73415,
+"Utagawa Sadahide, 1861"
+],
+[
+53698,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+435665,
+"Biagio d'Antonio"
+],
+[
+436973,
+"Marco del Buono Giamberti"
+],
+[
+55291,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+438465,
+"Jan Brueghel the Elder, hacia 1607"
+],
+[
+55515,
+"Utagawa Hiroshige III, 1870"
+],
+[
+45264,
+"Hanabusa Itchō"
+],
+[
+73532,
+"Utagawa Yoshimori, 1860"
+],
+[
+73414,
+"Utagawa Sadahide, 1861"
+],
+[
+436451,
+"Paul Gauguin, 1892"
+],
+[
+45281,
+"Utagawa Kuniyoshi, 1853"
+],
+[
+55222,
+"Keisai Eisen, hacia 1843"
+],
+[
+58029,
+"Utagawa Yoshikazu, hacia 1847"
+],
+[
+409171,
+"Allen & Ginter, 1890"
+],
+[
+73582,
+"Utagawa Masanobu, 1886"
+],
+[
+649436,
+"Moriz Jung, 1912"
+],
+[
+409179,
+"Allen & Ginter, 1890"
+],
+[
+45361,
+""
+],
+[
+409164,
+"Allen & Ginter, 1890"
+],
+[
+409165,
+"Allen & Ginter, 1890"
+],
+[
+55201,
+"Utagawa Kunimasa V, 1889"
+],
+[
+679844,
+"Joachim Beuckelaer, 1568"
+],
+[
+435666,
+"Biagio d'Antonio"
+],
+[
+409180,
+"Allen & Ginter, 1890"
+],
+[
+73392,
+"Utagawa Sadahide, 1860"
+],
+[
+409181,
+"Allen & Ginter, 1890"
+],
+[
+156580,
+"hacia 1855"
+],
+[
+409891,
+"Allen & Ginter, 1888"
+],
+[
+420501,
+"Allen & Ginter, 1889"
+],
+[
+76115,
+""
+],
+[
+55252,
+"Yōshū Chikanobu, 1886"
+],
+[
+406609,
+"Allen & Ginter, 1887"
+],
+[
+409133,
+"Allen & Ginter, 1890"
+],
+[
+57073,
+"Utagawa Toyokuni I"
+],
+[
+420029,
+"Allen & Ginter, 1888"
+],
+[
+644664,
+""
+],
+[
+409155,
+"Allen & Ginter, 1890"
+],
+[
+409834,
+"George S. Harris & Sons, 1888"
+],
+[
+409879,
+"Allen & Ginter, 1888"
+],
+[
+12036,
+"John Singer Sargent, 1918"
+],
+[
+409173,
+"Allen & Ginter, 1890"
+],
+[
+409859,
+"Allen & Ginter, 1888"
+],
+[
+409176,
+"Allen & Ginter, 1890"
+],
+[
+409858,
+"Allen & Ginter, 1888"
+],
+[
+58003,
+"Utagawa Kunisada, 1819"
+],
+[
+36665,
+"Rekisentei Eiri, hacia 1797"
+],
+[
+10875,
+"Harry Fenn"
+],
+[
+407058,
+"Allen & Ginter, 1889"
+],
+[
+409170,
+"Allen & Ginter, 1890"
+],
+[
+156612,
+""
+],
+[
+409895,
+"Allen & Ginter, 1888"
+],
+[
+45180,
+"Kano Mitsunobu"
+],
+[
+409887,
+"Allen & Ginter, 1888"
+],
+[
+156515,
+"hacia 1860"
+],
+[
+409862,
+"Allen & Ginter, 1888"
+],
+[
+435810,
+"Jan Brueghel the Elder, 1607"
+],
+[
+409169,
+"Allen & Ginter, 1890"
+],
+[
+736756,
+"Thomas Rowlandson, 1802"
+],
+[
+45509,
+""
+],
+[
+437170,
+"Mihály Munkácsy, 1878"
+],
+[
+37195,
+"Utagawa Hiroshige, hacia 1848"
+],
+[
+667353,
+""
+],
+[
+437658,
+"Georges Seurat, 1884"
+],
+[
+51585,
+"1641"
+],
+[
+437300,
+"Camille Pissarro, 1874"
+],
+[
+650332,
+"Moriz Jung, 1912"
+],
+[
+55264,
+"Yōshū Chikanobu, 1889"
+],
+[
+36107,
+"1627"
+],
+[
+65576,
+""
+],
+[
+36109,
+"1649"
+],
+[
+209524,
+"Marta Palomba, hacia 1700"
+],
+[
+54820,
+"Aoigaoka Keisei, 1832"
+],
+[
+437780,
+"David Teniers the Younger"
+],
+[
+49102,
+""
+],
+[
+362264,
+"J. Buttfield"
+],
+[
+51136,
+"Utagawa Toyokuni I, hacia 1785"
+],
+[
+647669,
+"Moriz Jung, 1907"
+],
+[
+437245,
+"Giovanni Paolo Panini, 1757"
+],
+[
+55185,
+"Yōshū Chikanobu, 1889"
+],
+[
+64085,
+"1676"
+],
+[
+55148,
+"Ippitsusai Bunchō, hacia 1770"
+]
+]
+}
+]
+},
+{
+"id": "artemar",
+"nombre": "Barcos, ríos y mar",
+"uno": "Agua",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+11128,
+"Winslow Homer, 1899"
+],
+[
+459730,
+"Henri-Edmond Cross, 1903"
+],
+[
+437973,
+"François Marius Granet, hacia 1810"
+],
+[
+10983,
+"James Hamilton, hacia 1865"
+],
+[
+459032,
+"Luca Carlevaris, hacia 1709"
+],
+[
+437548,
+"Jacob van Ruisdael"
+],
+[
+406118,
+"James Duffield Harding, 1832"
+],
+[
+459029,
+"Luca Carlevaris, hacia 1709"
+],
+[
+436025,
+"Gustave Courbet"
+],
+[
+359049,
+"Eugène Cicéri, hacia 1830"
+],
+[
+39725,
+"Torii Kiyonaga"
+],
+[
+436596,
+"Francesco Guardi, hacia 1765"
+],
+[
+436827,
+"Barend Cornelis Koekkoek, 1853"
+],
+[
+435647,
+"Bernardo Bellotto, 1744"
+],
+[
+10140,
+"William James Bennett, 1833"
+],
+[
+373907,
+"John Varley, hacia 1800"
+],
+[
+436601,
+"Francesco Guardi"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+380481,
+"Currier & Ives, 1866"
+],
+[
+436947,
+"Edouard Manet, 1874"
+],
+[
+380480,
+"Currier & Ives, 1866"
+],
+[
+53439,
+""
+],
+[
+11139,
+"Winslow Homer, 1899"
+],
+[
+341751,
+"A. Major, 1883"
+],
+[
+436455,
+"Théodore Géricault, 1818"
+],
+[
+436012,
+"Gustave Courbet, 1865"
+],
+[
+459731,
+"Henri-Edmond Cross, 1903"
+],
+[
+10141,
+"William James Bennett, hacia 1827"
+],
+[
+355390,
+"Edward Lear, hacia 1850"
+],
+[
+341752,
+"Currier & Ives, 1883"
+],
+[
+73352,
+""
+],
+[
+11897,
+"William Trost Richards, 1874"
+],
+[
+435989,
+"Camille Corot, hacia 1865"
+],
+[
+36026,
+"Wang Wenzhi"
+],
+[
+459034,
+"Francesco Guardi"
+],
+[
+42347,
+""
+],
+[
+436817,
+"Kerstiaen de Keuninck, hacia 1600"
+],
+[
+12458,
+"John Singer Sargent, hacia 1905"
+],
+[
+339860,
+"Félix-François-Georges-Philibert Ziem"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+437680,
+"Alfred Sisley, 1872"
+],
+[
+383286,
+"Williams & Stevens, 1850"
+],
+[
+407470,
+"Allen & Ginter, 1888"
+],
+[
+437460,
+"Martín Rico y Ortega, 1879"
+],
+[
+459111,
+"Auguste Renoir, hacia 1885"
+],
+[
+12967,
+"hacia 1800"
+],
+[
+437302,
+"Camille Pissarro, 1876"
+],
+[
+72600,
+""
+],
+[
+437659,
+"Georges Seurat, hacia 1882"
+],
+[
+341666,
+"James Holland, 1867"
+],
+[
+53242,
+"Tosa Mitsuyoshi"
+],
+[
+459734,
+"Henri-Edmond Cross, 1909"
+],
+[
+438136,
+"Paul Cézanne, hacia 1875"
+],
+[
+688517,
+""
+],
+[
+406561,
+"Allen & Ginter, 1887"
+],
+[
+157071,
+"hacia 1840"
+],
+[
+662253,
+"Nathaniel Currier, 1852"
+],
+[
+12139,
+"John Singer Sargent, hacia 1910"
+],
+[
+11374,
+"John La Farge, 1891"
+],
+[
+12610,
+"James David Smillie, 1869"
+],
+[
+480553,
+"George Bellows, 1908"
+],
+[
+12055,
+"John Singer Sargent, 1916"
+],
+[
+438015,
+"Georges Seurat, hacia 1886"
+],
+[
+459121,
+"Alfred Sisley, 1878"
+],
+[
+337516,
+"Jean Jacques Lagrenée, 1780"
+],
+[
+48922,
+""
+]
+]
+}
+]
+},
+{
+"id": "artepaisajes",
+"nombre": "Paisajes",
+"uno": "Paisaje",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+12098,
+"John Singer Sargent, hacia 1910"
+],
+[
+395780,
+"Martinus Rørbye, 1833"
+],
+[
+459114,
+"Théodore Rousseau, 1839"
+],
+[
+356060,
+"Virginia Ferrari"
+],
+[
+437426,
+"Auguste Renoir, 1880"
+],
+[
+55803,
+"Utagawa Hiroshige, hacia 1841"
+],
+[
+435962,
+"Camille Corot, 1835"
+],
+[
+437521,
+"Théodore Rousseau"
+],
+[
+435909,
+"Claude Lorrain, hacia 1648"
+],
+[
+435986,
+"Camille Corot"
+],
+[
+45388,
+"Tawaraya Sōtatsu"
+],
+[
+12181,
+"John Singer Sargent, hacia 1913"
+],
+[
+12953,
+"John William Hill, hacia 1870"
+],
+[
+437517,
+"Théodore Rousseau, 1861"
+],
+[
+459968,
+"Auguste Renoir, 1889"
+],
+[
+437299,
+"Camille Pissarro, 1867"
+],
+[
+12306,
+"John Singer Sargent, 1917"
+],
+[
+435646,
+"Bernardo Bellotto, hacia 1755"
+],
+[
+44673,
+"Kano Motonobu 狩野元信"
+],
+[
+394482,
+"Thomas Ender"
+],
+[
+12441,
+"John Singer Sargent, hacia 1909"
+],
+[
+11892,
+"William Trost Richards, 1878"
+],
+[
+11016,
+"William Stanley Haseltine, hacia 1885"
+],
+[
+54037,
+"Katsushika Isai"
+],
+[
+430831,
+"George Sand, 1865"
+],
+[
+459969,
+"Auguste Renoir"
+],
+[
+358706,
+"Eugène Cicéri, hacia 1830"
+],
+[
+359456,
+"Johann Heinrich Wilhelm Tischbein"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+435874,
+"Paul Cézanne, hacia 1892"
+],
+[
+459104,
+"Henri-Joseph Harpignies, 1854"
+],
+[
+64372,
+"Tosa School"
+],
+[
+435970,
+"Camille Corot, 1832"
+],
+[
+11404,
+"John Hazelhurst Boneval Latrobe, 1832"
+],
+[
+393554,
+"Rudolf von Alt, 1831"
+],
+[
+12150,
+"John Singer Sargent, hacia 1913"
+],
+[
+435985,
+"Camille Corot, 1843"
+],
+[
+12097,
+"John Singer Sargent, hacia 1905"
+],
+[
+437682,
+"Alfred Sisley, 1876"
+],
+[
+53013,
+""
+],
+[
+11121,
+"Winslow Homer, 1899"
+],
+[
+435809,
+"Pieter Bruegel the Elder, 1565"
+],
+[
+12345,
+"John Singer Sargent, hacia 1905"
+],
+[
+39658,
+"Nagasawa Rosetsu, hacia 1795"
+],
+[
+10348,
+"Charles W. Burton, 1824"
+],
+[
+438738,
+"Camille Pissarro, 1899"
+],
+[
+11017,
+"William Stanley Haseltine, 1894"
+],
+[
+437093,
+"Francisque Millet"
+],
+[
+12304,
+"John Singer Sargent, 1903"
+],
+[
+10188,
+"Robert Frederick Blum"
+],
+[
+364095,
+"Auguste Renoir, hacia 1886"
+],
+[
+671023,
+"Yosa Buson, hacia 1765"
+],
+[
+438887,
+"James Tissot, hacia 1881"
+],
+[
+11023,
+"William Stanley Haseltine"
+],
+[
+53181,
+""
+],
+[
+459036,
+"Francesco Guardi"
+],
+[
+45525,
+""
+],
+[
+49175,
+"Shitao, 1699"
+],
+[
+335407,
+"Antoine-Claude Fleury"
+],
+[
+384947,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+436536,
+"Vincent van Gogh, 1889"
+],
+[
+333776,
+"Alexandre-Gabriel Decamps, hacia 1840"
+],
+[
+73650,
+"Zhang Hong, 1638"
+],
+[
+421660,
+"Joshua Cristall, 1818"
+],
+[
+681991,
+"Rudolph Ackermann, London, hacia 1821"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+16577,
+"Henry Farrer, 1869"
+],
+[
+45283,
+"Utagawa Hiroshige, hacia 1845"
+],
+[
+334129,
+"Henri-Edmond Cross, hacia 1904"
+],
+[
+459729,
+"Henri-Edmond Cross, hacia 1900"
+],
+[
+334278,
+"Henri-Edmond Cross"
+],
+[
+435879,
+"Paul Cézanne, hacia 1885"
+],
+[
+437656,
+"Georges Seurat, hacia 1882"
+],
+[
+437980,
+"Vincent van Gogh, 1889"
+],
+[
+459092,
+"Paul Cézanne, hacia 1885"
+],
+[
+438010,
+"Auguste Renoir, 1876"
+],
+[
+438449,
+"Richard Parkes Bonington, hacia 1825"
+],
+[
+459095,
+"Henri-Edmond Cross, 1896"
+],
+[
+459094,
+"Henri-Edmond Cross, 1909"
+],
+[
+436090,
+"Charles-François Daubigny, hacia 1877"
+],
+[
+12119,
+"John Singer Sargent, hacia 1906"
+],
+[
+437998,
+"Vincent van Gogh, 1889"
+],
+[
+12106,
+"John Singer Sargent, 1912"
+],
+[
+437305,
+"Camille Pissarro, 1893"
+],
+[
+12135,
+"John Singer Sargent, 1918"
+],
+[
+440729,
+"James Tissot, hacia 1875"
+],
+[
+76462,
+""
+],
+[
+339649,
+"Camille Pissarro, 1888"
+],
+[
+437096,
+"Jean-François Millet, 1854"
+],
+[
+436535,
+"Vincent van Gogh, 1889"
+],
+[
+436527,
+"Vincent van Gogh, 1888"
+],
+[
+437431,
+"Auguste Renoir, 1883"
+],
+[
+12053,
+"John Singer Sargent, hacia 1907"
+],
+[
+437433,
+"Auguste Renoir, hacia 1908"
+],
+[
+53429,
+""
+],
+[
+12123,
+"John Singer Sargent, 1917"
+],
+[
+12169,
+"John Singer Sargent, hacia 1904"
+],
+[
+12054,
+"John Singer Sargent, 1918"
+],
+[
+399141,
+"William Havell, hacia 1826"
+],
+[
+75747,
+""
+],
+[
+334350,
+"Paul Cézanne, hacia 1878"
+],
+[
+437316,
+"Camille Pissarro, 1878"
+],
+[
+436526,
+"Vincent van Gogh, 1890"
+],
+[
+437307,
+"Camille Pissarro, 1895"
+],
+[
+341740,
+"Lieutenant-Captain Cheleyev, 1801"
+],
+[
+339645,
+"Camille Pissarro"
+],
+[
+437655,
+"Georges Seurat, 1881"
+],
+[
+12758,
+"Pavel Petrovich Svinin, hacia 1811"
+],
+[
+340713,
+"John Linnell, 1812"
+]
+]
+}
+]
+},
+{
+"id": "artejaponpaisaje",
+"nombre": "Paisajes de Japón",
+"uno": "Paisaje japonés",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+53449,
+"Utagawa Hiroshige, 1857"
+],
+[
+55612,
+"Katsushika Hokusai, 1921"
+],
+[
+53784,
+"Utagawa Hiroshige, hacia 1853"
+],
+[
+56589,
+"Utagawa Hiroshige"
+],
+[
+37041,
+"Utagawa Hiroshige, 1853"
+],
+[
+44980,
+"Utagawa Hiroshige, hacia 1832"
+],
+[
+55739,
+"Katsushika Hokusai, hacia 1832"
+],
+[
+36490,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+37211,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+37220,
+"Utagawa Hiroshige, hacia 1848"
+],
+[
+73527,
+"Utagawa Yoshitomi, 1861"
+],
+[
+55655,
+"Utagawa Hiroshige"
+],
+[
+57066,
+"Utagawa Hiroshige, hacia 1797"
+],
+[
+58253,
+"Toyohara Kunichika, 1861"
+],
+[
+36931,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+73408,
+"Utagawa Sadahide, 1861"
+],
+[
+36925,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+56904,
+"Utagawa Hiroshige, 1834"
+],
+[
+37197,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+37088,
+"Utagawa Hiroshige, 1855"
+],
+[
+56411,
+"Utagawa Hiroshige, 1857"
+],
+[
+55533,
+"Utagawa Yoshikazu, 1861"
+],
+[
+37219,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+56171,
+"Katsushika Hokusai, hacia 1760"
+],
+[
+37247,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+36509,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+37244,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+37027,
+"Utagawa Hiroshige, hacia 1842"
+],
+[
+56903,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+37021,
+"Utagawa Hiroshige, hacia 1842"
+],
+[
+56696,
+"Utagawa Hiroshige"
+],
+[
+37212,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+36548,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+36527,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+55084,
+"Utagawa Hiroshige, 1857"
+],
+[
+36949,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+36923,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+55116,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+37243,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+55670,
+"Utagawa Hiroshige"
+],
+[
+55433,
+"Utagawa Hiroshige, 1857"
+],
+[
+37218,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+36924,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+56935,
+"Utagawa Hiroshige, 1857"
+],
+[
+37225,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+36499,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+57068,
+"Utagawa Hiroshige, 1857"
+],
+[
+36928,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+36498,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+53596,
+"Utagawa Yoshikazu, 1861"
+],
+[
+55634,
+"Keisai Eisen"
+],
+[
+55686,
+"Utagawa Hiroshige"
+],
+[
+37222,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+36942,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+36546,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+36932,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+55740,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+55741,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+36564,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+55637,
+"Utagawa Hiroshige"
+],
+[
+56917,
+"Utagawa Hiroshige, hacia 1842"
+],
+[
+55449,
+"Utagawa Kuniyoshi, 1840"
+],
+[
+36497,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+37080,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+36517,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+36953,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+55417,
+"Hasegawa Sadanobu"
+],
+[
+49926,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+56893,
+"Utagawa Hiroshige, hacia 1832"
+],
+[
+37072,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+37241,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+36534,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+36929,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+53781,
+"Utagawa Hiroshige, hacia 1853"
+],
+[
+55288,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+36547,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+56996,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+37202,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+56928,
+"Utagawa Hiroshige, hacia 1858"
+],
+[
+37238,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+55156,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+73510,
+"Utagawa Yoshitora, 1865"
+],
+[
+73583,
+"Yōshū Chikanobu 楊洲周延"
+],
+[
+36561,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+49927,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+36560,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+56214,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+36960,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+37025,
+"Utagawa Hiroshige, hacia 1842"
+],
+[
+55226,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+36952,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+37096,
+"Utagawa Hiroshige, hacia 1857"
+],
+[
+55689,
+"Utagawa Hiroshige"
+],
+[
+56934,
+"Utagawa Hiroshige, 1857"
+],
+[
+56175,
+"Katsushika Hokusai, hacia 1760"
+],
+[
+39799,
+"Katsushika Hokusai, hacia 1830"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+37049,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+56806,
+"Katsushika Hokusai, 1839"
+],
+[
+56521,
+"Utagawa Hiroshige"
+],
+[
+37040,
+"Utagawa Hiroshige, hacia 1853"
+],
+[
+37044,
+"Utagawa Hiroshige, hacia 1853"
+],
+[
+57039,
+"Utagawa Hiroshige"
+],
+[
+37068,
+"Utagawa Hiroshige, 1830"
+],
+[
+73395,
+"Utagawa Sadahide, 1860"
+],
+[
+37203,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+73474,
+"Utagawa Yoshitora, 1861"
+],
+[
+45307,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+56147,
+"Katsushika Hokusai, hacia 1760"
+],
+[
+55454,
+"Katsushika Hokusai, 1839"
+],
+[
+50916,
+"Katsushika Hokusai, hacia 1827"
+],
+[
+37092,
+"Utagawa Hiroshige, 1868"
+],
+[
+37045,
+"Utagawa Hiroshige, hacia 1853"
+],
+[
+36697,
+"Utagawa Toyoshige, hacia 1830"
+],
+[
+56241,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+36941,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+37074,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+36537,
+"Utagawa Hiroshige, 1858"
+],
+[
+36511,
+"Utagawa Hiroshige, hacia 1836"
+],
+[
+73447,
+"Utagawa Yoshikazu, 1861"
+],
+[
+56149,
+"Katsushika Hokusai, hacia 1760"
+],
+[
+55223,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+37077,
+"Utagawa Hiroshige, 1853"
+],
+[
+55514,
+"Utagawa Kuniyoshi, hacia 1845"
+],
+[
+73567,
+"Utagawa Sadahide, hacia 1862"
+],
+[
+36939,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+56901,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+73443,
+"Utagawa Yoshikazu, 1860"
+],
+[
+37230,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+45299,
+"Utagawa Hiroshige, 1831"
+],
+[
+36558,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+37030,
+"Utagawa Hiroshige, hacia 1842"
+],
+[
+45284,
+"Utagawa Kuniyoshi, hacia 1835"
+],
+[
+45308,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+56684,
+"Utagawa Kuniyoshi, hacia 1844"
+],
+[
+45318,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+73432,
+"Utagawa Hiroshige II, 1861"
+],
+[
+45306,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+56141,
+"Katsushika Hokusai, hacia 1832"
+],
+[
+53192,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+73476,
+"Utagawa Yoshitora, 1861"
+],
+[
+56184,
+"Utagawa Hiroshige"
+],
+[
+58221,
+"Utagawa Kunisada"
+],
+[
+73499,
+"Utagawa Yoshitora, 1862"
+],
+[
+45303,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+36926,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+36581,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+56216,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+37075,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+36589,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+36551,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+56973,
+"Katsushika Hokusai, 1839"
+],
+[
+37063,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+44900,
+"Katsushika Hokusai, hacia 1832"
+],
+[
+36541,
+"Utagawa Hiroshige, 1857"
+],
+[
+54226,
+"Totoya Hokkei, 1831"
+],
+[
+55564,
+"Utagawa Sadahide, 1861"
+],
+[
+55463,
+"Katsushika Hokusai, hacia 1833"
+],
+[
+36945,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+55050,
+"Utagawa Kuniyoshi, hacia 1850"
+],
+[
+36516,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+73440,
+"Utagawa Yoshikazu, 1861"
+],
+[
+55267,
+"Toyohara Kuniteru III, 1890"
+],
+[
+55051,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+73478,
+"Utagawa Yoshitora, 1861"
+],
+[
+55657,
+"Utagawa Hiroshige"
+],
+[
+55126,
+"Utagawa Hiroshige, 1855"
+],
+[
+39798,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+56933,
+"Utagawa Hiroshige, 1857"
+],
+[
+58262,
+"Utagawa Hiroshige, 1854"
+],
+[
+55227,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+53792,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+37031,
+"Utagawa Hiroshige, hacia 1841"
+],
+[
+55130,
+"Utagawa Hiroshige, 1855"
+],
+[
+56516,
+"Utagawa Hiroshige"
+],
+[
+55282,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+55672,
+"Utagawa Hiroshige"
+],
+[
+37029,
+"Utagawa Hiroshige, hacia 1842"
+],
+[
+55040,
+"Utagawa Kuniyoshi, 1840"
+],
+[
+45298,
+"Utagawa Hiroshige, 1831"
+],
+[
+55571,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+36489,
+"Katsushika Hokusai, hacia 1827"
+],
+[
+55199,
+"Utagawa Kunisada III, 1887"
+],
+[
+58207,
+"Utagawa Kunisada"
+],
+[
+73501,
+"Utagawa Yoshitora, 1862"
+],
+[
+55165,
+"Torii Kiyonaga, hacia 1783"
+],
+[
+36508,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+45295,
+"Utagawa Hiroshige, hacia 1831"
+],
+[
+55048,
+"Utagawa Hiroshige II"
+],
+[
+37082,
+"Utagawa Hiroshige, hacia 1844"
+],
+[
+37053,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+45310,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+37073,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+55275,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+44981,
+"Katsushika Hokusai, hacia 1833"
+],
+[
+73533,
+"Utagawa Yoshimori, 1872"
+],
+[
+55920,
+"Yōshū Chikanobu, 1890"
+],
+[
+37200,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+36958,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+53191,
+"Katsushika Hokusai, hacia 1760"
+],
+[
+55278,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+36588,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+37246,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+36965,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+37199,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+37221,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+44978,
+"Totoya Hokkei, hacia 1820"
+],
+[
+37240,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+55648,
+"Utagawa Hiroshige"
+],
+[
+55836,
+"Yōshū Chikanobu, 1895"
+],
+[
+36580,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+55281,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+36698,
+"Utagawa Toyoharu, hacia 1780"
+],
+[
+55445,
+"Utagawa Toyoharu, hacia 1805"
+],
+[
+36562,
+"Utagawa Hiroshige, hacia 1838"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+58215,
+"Utagawa Kunisada"
+],
+[
+58206,
+"Utagawa Kunisada"
+],
+[
+73551,
+"Tsukioka Yoshitoshi, 1872"
+],
+[
+45026,
+"Katsushika Hokusai, hacia 1834"
+],
+[
+55505,
+"Katsushika Hokusai, hacia 1827"
+],
+[
+55075,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+45287,
+"Utagawa Kuniyoshi, hacia 1835"
+],
+[
+73419,
+"Utagawa Sadahide, 1862"
+],
+[
+55509,
+"Hasegawa Sadanobu, 1867"
+],
+[
+73458,
+"Utagawa Yoshikazu, 1861"
+],
+[
+73691,
+"Utagawa Yoshitora, 1860"
+],
+[
+55711,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+53783,
+"Utagawa Hiroshige, hacia 1853"
+],
+[
+53681,
+"Utagawa Hiroshige, 1857"
+],
+[
+56140,
+"Katsushika Hokusai, hacia 1833"
+],
+[
+36515,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+56139,
+"Katsushika Hokusai, hacia 1832"
+],
+[
+55053,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+45294,
+"Utagawa Hiroshige"
+],
+[
+58259,
+"Utagawa Hiroshige II"
+],
+[
+55478,
+"Utagawa Yoshitora, 1861"
+],
+[
+45286,
+"Utagawa Kuniyoshi, hacia 1835"
+],
+[
+55078,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+73393,
+"Utagawa Sadahide, 1860"
+],
+[
+55181,
+"Utagawa Yoshiiku, 1865"
+],
+[
+55256,
+"Utagawa Yoshitora, 1863"
+],
+[
+45312,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+55236,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+73611,
+"Utagawa Kunisada, 1864"
+],
+[
+56143,
+"Katsushika Hokusai, hacia 1832"
+],
+[
+58256,
+""
+],
+[
+53780,
+"Utagawa Hiroshige, hacia 1853"
+],
+[
+56144,
+"Katsushika Hokusai"
+],
+[
+36484,
+"Katsushika Hokusai, hacia 1827"
+],
+[
+37032,
+"Utagawa Hiroshige, hacia 1842"
+],
+[
+55079,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+55734,
+"Katsushika Hokusai, hacia 1835"
+],
+[
+73497,
+"Utagawa Yoshitora, 1862"
+],
+[
+55285,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+55544,
+"1862"
+],
+[
+73648,
+"Utagawa Sadahide"
+],
+[
+36976,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+55284,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+58237,
+"Utagawa Kunisada"
+],
+[
+73412,
+"Utagawa Sadahide, 1861"
+],
+[
+58227,
+"Utagawa Kunisada"
+],
+[
+55274,
+"Utagawa Hiroshige III, 1881"
+],
+[
+55283,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+73500,
+"Utagawa Yoshitora, 1862"
+],
+[
+55280,
+"Utagawa Hiroshige"
+],
+[
+73559,
+"Utagawa Kunisada, 1860"
+],
+[
+73444,
+"Utagawa Yoshikazu, 1861"
+],
+[
+55442,
+"Yashima Gakutei, 1838"
+],
+[
+73508,
+"Utagawa Yoshitora, 1865"
+],
+[
+57000,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+57997,
+"Utagawa Kunisada"
+],
+[
+55443,
+"Yashima Gakutei, 1838"
+],
+[
+55545,
+"Utagawa Yoshitora, 1870"
+],
+[
+73643,
+"Utagawa Sadahide"
+],
+[
+56386,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+73436,
+"Utagawa Hiroshige III, hacia 1868"
+],
+[
+55161,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+73603,
+"Utagawa Sadahide, 1860"
+],
+[
+73462,
+"Utagawa Yoshikazu, 1862"
+],
+[
+55466,
+"Katsushika Hokusai, 1832"
+],
+[
+73400,
+"Utagawa Sadahide, 1860"
+],
+[
+55574,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+45314,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+45309,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+37194,
+"Utagawa Kuniyoshi, hacia 1840"
+],
+[
+73417,
+"Utagawa Sadahide, 1861"
+],
+[
+55913,
+"Suzuki Hiroshige II, 1861"
+],
+[
+56146,
+"Katsushika Hokusai, hacia 1832"
+],
+[
+73577,
+"Utagawa Yoshitora"
+],
+[
+36486,
+"Katsushika Hokusai, 1839"
+],
+[
+73401,
+"Utagawa Sadahide, 1860"
+],
+[
+57063,
+"Utagawa Hiroshige, hacia 1797"
+],
+[
+55279,
+"Utagawa Hiroshige"
+],
+[
+36536,
+"Utagawa Hiroshige, 1858"
+],
+[
+53786,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+73568,
+"Utagawa Sadahide"
+],
+[
+45305,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+37249,
+"Utagawa Hiroshige, hacia 1847"
+],
+[
+73602,
+"Utagawa Sadahide, 1860"
+],
+[
+73445,
+"Utagawa Yoshikazu, 1861"
+],
+[
+55042,
+"Utagawa Kuniyoshi, 1845"
+],
+[
+58235,
+"Utagawa Kunisada"
+],
+[
+55340,
+"Utagawa Kuniteru, hacia 1873"
+],
+[
+73631,
+"Utagawa Yoshitora"
+],
+[
+55998,
+"Utagawa Hiroshige, hacia 1797"
+],
+[
+37022,
+"Utagawa Hiroshige, hacia 1842"
+],
+[
+55219,
+"Shōsai Ikkei, hacia 1870"
+],
+[
+55232,
+"Adachi Ginkō, 1889"
+],
+[
+45319,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+37387,
+"Inoue Yasuji, 1887"
+],
+[
+55306,
+"Katsushika Hokusai, 1839"
+],
+[
+54366,
+"Yashima Gakutei, hacia 1830"
+],
+[
+36975,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+76559,
+"Jukakudō Masakuni 壽鶴堂政国, hacia 1825"
+],
+[
+49939,
+"Katsushika Hokusai, hacia 1832"
+],
+[
+54339,
+"Yashima Gakutei, hacia 1820"
+],
+[
+55642,
+"Utagawa Hiroshige"
+],
+[
+73606,
+"Utagawa Sadahide, 1860"
+],
+[
+55518,
+"1888"
+],
+[
+55643,
+"Utagawa Hiroshige II"
+],
+[
+56509,
+"Utagawa Toyokuni II"
+],
+[
+55415,
+"Hasegawa Sadanobu"
+],
+[
+54932,
+"Yashima Gakutei"
+],
+[
+54023,
+"Kubo Shunman"
+],
+[
+36625,
+"Kitagawa Utamaro, hacia 1796"
+],
+[
+55616,
+"Torii Kiyonaga, hacia 1788"
+],
+[
+55886,
+"Yōshū Chikanobu, 1897"
+],
+[
+56843,
+"Katsukawa Shunchō, hacia 1786"
+],
+[
+73402,
+"Utagawa Sadahide, 1860"
+],
+[
+54854,
+"Kitagawa Utamaro, hacia 1788"
+],
+[
+55327,
+"Utagawa Hiroshige III, 1881"
+],
+[
+36955,
+"Utagawa Hiroshige, hacia 1834"
+],
+[
+36977,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+56510,
+"Kikugawa Eizan"
+],
+[
+73410,
+"Utagawa Sadahide, 1861"
+],
+[
+37105,
+"Furuyama Moromasa, hacia 1740"
+],
+[
+45317,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+57074,
+"Kubo Shunman, hacia 1757"
+],
+[
+55159,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+57093,
+"Kitao Masanobu, hacia 1761"
+],
+[
+36678,
+"Utagawa Toyokuni I, hacia 1791"
+],
+[
+56828,
+"Chōbunsai Eishi, hacia 1790"
+],
+[
+73534,
+"Utagawa Yoshimori, 1872"
+],
+[
+56840,
+"Katsukawa Shunchō, hacia 1789"
+],
+[
+45259,
+"Utagawa Toyoharu, hacia 1780"
+],
+[
+58048,
+"Utagawa Kunisada"
+],
+[
+55995,
+"Utagawa Hiroshige, hacia 1797"
+],
+[
+58047,
+"Utagawa Kunisada"
+],
+[
+36614,
+"Torii Kiyonaga, hacia 1788"
+],
+[
+45241,
+"Torii Kiyonaga, hacia 1780"
+],
+[
+36670,
+"Kuwagata Keisai, hacia 1790"
+],
+[
+54808,
+"Kitao Masanobu, hacia 1783"
+],
+[
+54852,
+"Kubo Shunman, hacia 1788"
+],
+[
+45260,
+"Katsukawa Shunzan"
+],
+[
+37271,
+"Kitagawa Utamaro, hacia 1788"
+],
+[
+36658,
+"Okumura Masanobu, hacia 1738"
+],
+[
+36663,
+"Chōbunsai Eishi, hacia 1797"
+],
+[
+54878,
+"Utamaro II, hacia 1806"
+]
+]
+}
+]
+},
+{
+"id": "artejapon",
+"nombre": "La vida en Japón",
+"uno": "Estampa",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+44999,
+"Yokogawa Horitake, hacia 1852"
+],
+[
+73539,
+"Ichiryūsai Yoshitoyo, 1861"
+],
+[
+73413,
+"Utagawa Sadahide, 1861"
+],
+[
+73528,
+"Utagawa Yoshimori, 1860"
+],
+[
+55714,
+"Yokogawa Horitake, 1852"
+],
+[
+42651,
+"Ichikawa Danjūrō VII"
+],
+[
+37083,
+"Utagawa Hiroshige, hacia 1843"
+],
+[
+55534,
+"Miyagi Gengyo, 1860"
+],
+[
+55535,
+"Utagawa Yoshitora, 1863"
+],
+[
+73524,
+"Utagawa Yoshiiku, 1863"
+],
+[
+56910,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+55171,
+"Utagawa Yoshitora, 1860"
+],
+[
+73459,
+"Utagawa Yoshikazu, 1861"
+],
+[
+55530,
+"Utagawa Yoshitora, 1860"
+],
+[
+55609,
+"Katsushika Hokusai, 1921"
+],
+[
+56967,
+"Katsushika Hokusai, hacia 1839"
+],
+[
+55437,
+"Utagawa Yoshikazu, 1862"
+],
+[
+55695,
+"Utagawa Hiroshige"
+],
+[
+36957,
+"Utagawa Hiroshige, hacia 1833"
+],
+[
+63342,
+"Toyohara Kunichika, 1896"
+],
+[
+73483,
+"Utagawa Yoshitora, 1861"
+],
+[
+73451,
+"Utagawa Yoshikazu, 1861"
+],
+[
+73647,
+"Utagawa Sadahide"
+],
+[
+55483,
+"Kunihisa, 1861"
+],
+[
+56157,
+"Katsushika Hokusai, hacia 1760"
+],
+[
+56965,
+"Katsushika Hokusai, hacia 1835"
+],
+[
+55473,
+"Utagawa Yoshitora"
+],
+[
+73406,
+"Utagawa Sadahide, 1860"
+],
+[
+63333,
+"Toyohara Kunichika, hacia 1859"
+],
+[
+73530,
+"Utagawa Yoshimori, 1860"
+],
+[
+55475,
+"Utagawa Yoshikazu, 1861"
+],
+[
+55716,
+"Yokogawa Horitake, 1852"
+],
+[
+55180,
+"Tomioka Eisen, hacia 1906"
+],
+[
+55722,
+"Yokogawa Horitake, 1852"
+],
+[
+55345,
+"Adachi Ginkō, 1887"
+],
+[
+73480,
+"Utagawa Yoshitora, 1861"
+],
+[
+73441,
+"Utagawa Yoshikazu, 1860"
+],
+[
+73487,
+"Utagawa Yoshitora, 1861"
+],
+[
+73618,
+"hacia 1870"
+],
+[
+55467,
+"Utagawa  Yoshifuji, 1861"
+],
+[
+73484,
+"Utagawa Yoshitora, 1861"
+],
+[
+55837,
+"Yōshū Chikanobu, 1895"
+],
+[
+55565,
+"Kitagawa Utamaro, hacia 1795"
+],
+[
+53243,
+"Utagawa Yoshiiku, 1861"
+],
+[
+73411,
+"Utagawa Sadahide, 1861"
+],
+[
+73573,
+"hacia 1870"
+],
+[
+56151,
+"Katsushika Hokusai, hacia 1760"
+],
+[
+55929,
+"Isoda Koryūsai"
+],
+[
+73506,
+"Utagawa Yoshitora, 1864"
+],
+[
+56692,
+"Utagawa Hiroshige, 1857"
+],
+[
+55348,
+"Kobayashi Kiyochika, 1895"
+],
+[
+37017,
+"Suzuki Harunobu, 1769"
+],
+[
+37354,
+"Kitagawa Utamaro, 1795"
+],
+[
+55388,
+"Mizuno Toshikata, hacia 1906"
+],
+[
+58008,
+"Utagawa Kuniyoshi"
+],
+[
+56598,
+"Ishikawa Toyonobu, hacia 1728"
+],
+[
+36549,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+51093,
+"Kitagawa Utamaro, hacia 1797"
+],
+[
+54443,
+"Yashima Gakutei"
+],
+[
+54528,
+"Ishikawa Toyomasa, hacia 1767"
+],
+[
+54945,
+"Ishikawa Kazan"
+],
+[
+55857,
+"Yōshū Chikanobu, 1895"
+],
+[
+54555,
+"Ryūryūkyo Shinsai"
+],
+[
+54876,
+"Kitagawa Utamaro"
+],
+[
+58036,
+"Utagawa Sadakage"
+],
+[
+36610,
+"Torii Kiyonaga, hacia 1780"
+],
+[
+45009,
+"Kitagawa Utamaro, hacia 1798"
+],
+[
+53894,
+"Torii Kiyotsune, hacia 1768"
+],
+[
+56183,
+"Katsushika Hokusai, hacia 1820"
+],
+[
+55617,
+"Kobayashi Kiyochika, 1885"
+],
+[
+55841,
+"Yōshū Chikanobu, 1895"
+],
+[
+57095,
+"Kitao Shigemasa, hacia 1739"
+],
+[
+57985,
+"Utagawa Yoshitora, hacia 1858"
+],
+[
+37145,
+"Suzuki Harunobu, hacia 1766"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+73531,
+"Utagawa Yoshimori, 1860"
+],
+[
+55440,
+"Utagawa Yoshiiku, 1860"
+],
+[
+58220,
+"Utagawa Kunisada"
+],
+[
+58013,
+"Utagawa Kunisada"
+],
+[
+73649,
+"Utagawa Sadahide"
+],
+[
+45304,
+"Utagawa Hiroshige, hacia 1835"
+],
+[
+73442,
+"Utagawa Yoshikazu, 1860"
+],
+[
+58226,
+"Utagawa Kunisada"
+],
+[
+55719,
+"Yokogawa Horitake, 1852"
+],
+[
+73542,
+"Ippōsai Yoshifuji, 1861"
+],
+[
+55127,
+"Utagawa Sadahide, 1861"
+],
+[
+58223,
+"Utagawa Kunisada"
+],
+[
+73523,
+"Utagawa Yoshiiku, 1861"
+],
+[
+73514,
+"Utagawa Yoshitora, 1872"
+],
+[
+55061,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+73470,
+"Utagawa Yoshitora, 1860"
+],
+[
+73545,
+"Utagawa  Yoshifuji, 1861"
+],
+[
+56242,
+"Katsushika Hokusai, hacia 1830"
+],
+[
+37052,
+"Utagawa Hiroshige, hacia 1836"
+],
+[
+55480,
+"Utagawa Kuniyoshi, hacia 1840"
+],
+[
+55263,
+"Tsukioka Yoshitoshi, 1879"
+],
+[
+55512,
+"Utagawa Kuniteru, 1872"
+],
+[
+45280,
+"Utagawa Yoshiiku, 1864"
+],
+[
+37176,
+"Torii Kiyonaga, hacia 1790"
+],
+[
+55192,
+"Shōsai Ikkei, hacia 1875"
+],
+[
+73475,
+"Utagawa Yoshitora, 1861"
+],
+[
+73616,
+"hacia 1870"
+],
+[
+55182,
+"Yōshū Chikanobu, hacia 1889"
+],
+[
+55499,
+"Yōshū Chikanobu, 1887"
+],
+[
+73454,
+"Utagawa Yoshikazu, 1861"
+],
+[
+58007,
+"Utagawa Kuniyoshi"
+],
+[
+55059,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+73519,
+"Utagawa Yoshiiku, 1861"
+],
+[
+73621,
+"hacia 1870"
+],
+[
+55502,
+"Yōshū Chikanobu, 1888"
+],
+[
+54331,
+"Yashima Gakutei"
+],
+[
+54575,
+"Isoda Koryūsai, hacia 1760"
+],
+[
+54583,
+"Isoda Koryūsai, hacia 1776"
+],
+[
+54010,
+"Kubo Shunman"
+],
+[
+73430,
+"Utagawa Hiroshige II, 1860"
+],
+[
+54879,
+"Utamaro II, hacia 1806"
+],
+[
+45052,
+"Torii Kiyomasu I, hacia 1712"
+],
+[
+55464,
+"Utagawa  Yoshifuji, 1861"
+],
+[
+54322,
+"Yashima Gakutei, 1835"
+],
+[
+55414,
+"Sensai Eiko"
+],
+[
+56036,
+"Torii Kiyonaga"
+],
+[
+54563,
+"Yashima Gakutei"
+],
+[
+55014,
+"Keisai Eisen, 1824"
+],
+[
+75299,
+"Utagawa Yoshiharu, 1857"
+],
+[
+55832,
+"Yōshū Chikanobu, 1895"
+],
+[
+54666,
+"Torii Kiyonaga, hacia 1785"
+],
+[
+56778,
+"Isoda Koryūsai, hacia 1770"
+],
+[
+55357,
+"Utagawa Yoshitora, 1867"
+],
+[
+36619,
+"Isoda Koryūsai, hacia 1775"
+],
+[
+56833,
+"Kitao Shigemasa, hacia 1778"
+],
+[
+45242,
+"Katsukawa Shun'ei 勝川春英, hacia 1788"
+],
+[
+73628,
+"Tsukioka Yoshitoshi, 1878"
+],
+[
+56741,
+"Torii Kiyonaga, hacia 1778"
+],
+[
+36682,
+"Kikugawa Eizan"
+],
+[
+55613,
+"Torii Kiyonaga, hacia 1785"
+],
+[
+56599,
+"Ishikawa Toyonobu, 1758"
+],
+[
+54137,
+"Yashima Gakutei"
+],
+[
+54877,
+"Utamaro II, hacia 1806"
+],
+[
+53655,
+"Chōbunsai Eishi"
+],
+[
+54401,
+"Totoya Hokkei"
+],
+[
+55016,
+"Keisai Eisen, 1824"
+],
+[
+78628,
+"Totoya Hokkei 魚屋北渓, 1840"
+],
+[
+55979,
+"Suzuki Kason"
+],
+[
+36660,
+"Chōbunsai Eishi, hacia 1794"
+],
+[
+54582,
+"Isoda Koryūsai, hacia 1771"
+],
+[
+51997,
+"Ippitsusai Bunchō, hacia 1770"
+],
+[
+56742,
+"Torii Kiyonaga, hacia 1778"
+],
+[
+73438,
+"Utagawa Yoshikazu, 1860"
+],
+[
+54423,
+"Utagawa Sadakage, hacia 1840"
+],
+[
+45079,
+"Suzuki Harunobu, hacia 1768"
+],
+[
+58037,
+"Utagawa Sadakage"
+],
+[
+78782,
+"Yanagawa Shigenobu 柳川重信"
+],
+[
+55865,
+"Yōshū Chikanobu, 1897"
+],
+[
+54329,
+"Totoya Hokkei, hacia 1820"
+],
+[
+639384,
+"Kitagawa Utamaro"
+],
+[
+56815,
+"Ippitsusai Bunchō, hacia 1769"
+],
+[
+55017,
+"Keisai Eisen, hacia 1825"
+],
+[
+45282,
+"Utagawa Kuniyoshi, hacia 1850"
+],
+[
+54509,
+"Yashima Gakutei, hacia 1827"
+],
+[
+56792,
+"Suzuki Harunobu, hacia 1766"
+],
+[
+37257,
+"Hishikawa Moronobu, hacia 1680"
+],
+[
+54569,
+"Suzuki Harunobu, hacia 1764"
+],
+[
+37317,
+"Chōbunsai Eishi, hacia 1797"
+],
+[
+36622,
+"Kitagawa Utamaro, hacia 1800"
+],
+[
+57089,
+"Torii Kiyonaga, 1782"
+],
+[
+37277,
+"Kitagawa Utamaro, hacia 1797"
+],
+[
+57032,
+"Suzuki Harunobu, hacia 1725"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+73463,
+"Utagawa Yoshikazu, 1862"
+],
+[
+55614,
+"Utagawa Sadahide, 1861"
+],
+[
+55077,
+"Utagawa Hiroshige, hacia 1840"
+],
+[
+58209,
+"Utagawa Kunisada"
+],
+[
+58210,
+"Utagawa Kunisada"
+],
+[
+58200,
+"Utagawa Kunisada"
+],
+[
+55338,
+"Yōshū Chikanobu, 1879"
+],
+[
+37389,
+"Utagawa Sadahide, 1861"
+],
+[
+55257,
+"Utagawa Sadahide, 1861"
+],
+[
+670953,
+"Utagawa Kunisada III, 1879"
+],
+[
+55213,
+"Yōshū Chikanobu, 1877"
+],
+[
+73468,
+"Utagawa Yoshitora, 1860"
+],
+[
+55717,
+"Yokogawa Horitake, 1852"
+],
+[
+73614,
+"Utagawa Kunisada"
+],
+[
+58232,
+"Utagawa Kunisada"
+],
+[
+55723,
+"Utagawa Kunisada"
+],
+[
+58024,
+"Utagawa Kuniyoshi"
+],
+[
+53710,
+"Utagawa Kunisada, 1854"
+],
+[
+73515,
+"Utagawa Yoshiiku, 1860"
+],
+[
+58231,
+"Utagawa Kunisada"
+],
+[
+55511,
+"Utagawa Yoshitora, 1872"
+],
+[
+58199,
+"Utagawa Kunisada"
+],
+[
+55490,
+"Inoue Yasuji, 1887"
+],
+[
+58254,
+"Toyohara Kunichika"
+],
+[
+58229,
+"Utagawa Kunisada"
+],
+[
+73477,
+"Utagawa Yoshitora, 1861"
+],
+[
+73632,
+"Kobayashi Kiyochika, 1882"
+],
+[
+53314,
+"Yōshū Chikanobu, 1889"
+],
+[
+73624,
+"Tsukioka Yoshitoshi, 1875"
+],
+[
+55561,
+"Tsukioka Yoshitoshi, 1877"
+],
+[
+58258,
+"Toyohara Kunichika, hacia 1864"
+],
+[
+55120,
+"Utagawa Hiroshige, hacia 1828"
+],
+[
+58202,
+"Utagawa Kunisada"
+],
+[
+55550,
+"Baiju Kunitoshi, 1889"
+],
+[
+54933,
+"Yashima Gakutei"
+],
+[
+73488,
+"Utagawa Yoshitora, 1861"
+],
+[
+55253,
+"Yōshū Chikanobu, 1889"
+],
+[
+55261,
+"Yōshū Chikanobu, 1877"
+],
+[
+37311,
+"Kitagawa Utamaro, 1801"
+],
+[
+54365,
+"Yashima Gakutei, hacia 1820"
+],
+[
+73525,
+"Utagawa Yoshiiku, 1870"
+],
+[
+58043,
+"Utagawa Kunisada II, 1864"
+],
+[
+54548,
+"Yashima Gakutei"
+],
+[
+55481,
+"Utagawa Yoshikazu, 1860"
+],
+[
+56842,
+"Katsukawa Shunchō, hacia 1789"
+],
+[
+57986,
+"Utagawa Hiroshige"
+],
+[
+37310,
+"Kitagawa Utamaro, 1801"
+],
+[
+54586,
+"Isoda Koryūsai, hacia 1773"
+],
+[
+55251,
+"Yōshū Chikanobu, 1877"
+],
+[
+54549,
+"Yashima Gakutei"
+],
+[
+54545,
+"Yashima Gakutei"
+],
+[
+54371,
+"Totoya Hokkei, 1830"
+],
+[
+54343,
+"Yashima Gakutei, hacia 1820"
+],
+[
+54929,
+"Yashima Gakutei"
+],
+[
+55942,
+"Isoda Koryūsai"
+],
+[
+55510,
+"Torii Kiyonaga, hacia 1779"
+],
+[
+45289,
+"Toyohara Kunichika, 1883"
+],
+[
+54584,
+"Isoda Koryūsai, hacia 1773"
+],
+[
+56077,
+"Katsukawa Shunchō, hacia 1785"
+],
+[
+55930,
+"Isoda Koryūsai"
+],
+[
+54658,
+"Torii Kiyonaga, hacia 1779"
+],
+[
+56804,
+"Utagawa Toyokuni I"
+],
+[
+36654,
+"Katsukawa Shunchō, hacia 1789"
+],
+[
+57082,
+"Katsukawa Shunchō"
+],
+[
+58072,
+"Utagawa Kuniyoshi"
+],
+[
+55352,
+"Torii Kiyonaga, hacia 1788"
+],
+[
+54536,
+"Ishikawa Toyomasa, hacia 1767"
+],
+[
+56119,
+"Katsukawa Shunchō"
+],
+[
+54370,
+"Yashima Gakutei, hacia 1820"
+],
+[
+36668,
+"Kitagawa Kikumaro, hacia 1800"
+],
+[
+54108,
+"Yashima Gakutei"
+],
+[
+54834,
+"Chōbunsai Eishi, hacia 1791"
+],
+[
+55486,
+"Chōbunsai Eishi, hacia 1790"
+],
+[
+54843,
+"Yashima Gakutei"
+],
+[
+55625,
+"Katsukawa Shunchō, hacia 1790"
+],
+[
+55807,
+"Suzuki Harunobu"
+],
+[
+57087,
+"Katsukawa Shunchō, hacia 1780"
+],
+[
+56102,
+"Kikugawa Eizan"
+],
+[
+55013,
+"Keisai Eisen, 1824"
+],
+[
+54846,
+"Chōbunsai Eishi, hacia 1797"
+],
+[
+37263,
+"Nishimura Shigenaga, hacia 1722"
+],
+[
+639381,
+"Chōbunsai Eishi, hacia 1796"
+],
+[
+56748,
+"Torii Kiyonaga, hacia 1785"
+],
+[
+56615,
+"Ishikawa Toyonobu, hacia 1748"
+],
+[
+56752,
+"Torii Kiyonaga, 1782"
+],
+[
+55964,
+"Torii Kiyonaga"
+],
+[
+56511,
+"Nishimura Shigenobu"
+],
+[
+36661,
+"Chōbunsai Eishi, hacia 1793"
+],
+[
+56763,
+"Torii Kiyonaga, hacia 1790"
+],
+[
+57092,
+"Torii Kiyonaga, hacia 1742"
+],
+[
+78814,
+"Sanshōsai, 1814"
+],
+[
+78571,
+"Akatsuki no Kanenari 暁鐘成, 1827"
+],
+[
+37186,
+"Kitagawa Utamaro, hacia 1794"
+],
+[
+56746,
+"Torii Kiyonaga, hacia 1786"
+],
+[
+55747,
+"Utagawa Toyokuni I, hacia 1797"
+],
+[
+54950,
+"Yashima Gakutei"
+],
+[
+37185,
+"Kitagawa Utamaro"
+],
+[
+54591,
+"Katsukawa Shunshō　勝川春章, 1776"
+],
+[
+54839,
+"Chōbunsai Eishi, hacia 1792"
+],
+[
+45077,
+"Suzuki Harunobu, hacia 1768"
+],
+[
+36659,
+"Chōbunsai Eishi, hacia 1790"
+],
+[
+45473,
+"Kitagawa Utamaro, hacia 1788"
+],
+[
+56055,
+"Utagawa Toyokuni I"
+],
+[
+37279,
+"Kitagawa Utamaro, hacia 1805"
+],
+[
+56035,
+"Torii Kiyonaga, 1784"
+],
+[
+54577,
+"Isoda Koryūsai, hacia 1769"
+],
+[
+54538,
+"Ishikawa Toyomasa, hacia 1767"
+],
+[
+57088,
+"Torii Kiyonaga, 1785"
+],
+[
+52001,
+"Kitagawa Utamaro, hacia 1790"
+],
+[
+56536,
+"Katsukawa Shunshō　勝川春章"
+],
+[
+55031,
+"Chōbunsai Eishi"
+]
+]
+}
+]
+},
+{
+"id": "arteteatro",
+"nombre": "Actores de kabuki",
+"uno": "Actor",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+56060,
+"Katsukawa Shunshō　勝川春章"
+],
+[
+638609,
+"Utagawa Kuniaki II, 1862"
+],
+[
+55207,
+"Toyohara Kunichika, 1882"
+],
+[
+76575,
+"Utagawa Kunimasu 歌川国升, 1850"
+],
+[
+55529,
+"Utagawa Kunisada 歌川国貞, 1854"
+],
+[
+55525,
+"Toyohara Kunichika, 1868"
+],
+[
+56980,
+"Katsukawa Shun'ei 勝川春英, hacia 1790"
+],
+[
+36669,
+"Utagawa Toyoharu, hacia 1780"
+],
+[
+55566,
+"Katsukawa Shunkō, hacia 1789"
+],
+[
+37375,
+"Tōshūsai Sharaku, hacia 1794"
+],
+[
+36763,
+"Katsukawa Shunkō, hacia 1778"
+],
+[
+45226,
+"Utagawa Toyokuni I, 1796"
+],
+[
+37329,
+"Tōshūsai Sharaku, hacia 1794"
+],
+[
+55761,
+"Torii Kiyonobu I"
+],
+[
+45044,
+"Okumura Toshinobu, hacia 1728"
+],
+[
+36827,
+"Katsukawa Shunshō, 1782"
+],
+[
+36804,
+"Katsukawa Shun'ei 勝川春英, hacia 1797"
+],
+[
+54225,
+"Utagawa Kuniyoshi, hacia 1797"
+],
+[
+37148,
+"Ippitsusai Bunchō, hacia 1770"
+],
+[
+56106,
+"Tsunegawa Shigenobu"
+],
+[
+45221,
+"Katsukawa Shunkō, 1780"
+],
+[
+55710,
+"Ippitsusai Bunchō, hacia 1770"
+],
+[
+56982,
+"Katsukawa Shun'ei 勝川春英, hacia 1792"
+],
+[
+55420,
+"Utagawa Toyokuni I, 1804"
+],
+[
+56104,
+"Torii Kiyomine, hacia 1804"
+],
+[
+55764,
+"Torii Kiyomasu II"
+],
+[
+63359,
+"Utagawa Toyoshige, hacia 1825"
+],
+[
+56850,
+"Katsukawa Shunkō, hacia 1780"
+],
+[
+55507,
+"Ippitsusai Bunchō, hacia 1772"
+],
+[
+37383,
+"Tōshūsai Sharaku, 1794"
+],
+[
+45047,
+"Okumura Toshinobu, hacia 1730"
+],
+[
+55527,
+"Utagawa Kunisada 歌川国貞, 1854"
+],
+[
+55706,
+"Katsukawa Shunjō, hacia 1785"
+],
+[
+56826,
+"Kinchodo Sekiga, hacia 1780"
+],
+[
+36797,
+"Katsukawa Shun'ei, hacia 1793"
+],
+[
+56863,
+"Katsukawa Shunjō, hacia 1785"
+],
+[
+36479,
+"Katsukawa Shunkō, hacia 1785"
+],
+[
+56991,
+"Utagawa Toyokuni I, hacia 1795"
+],
+[
+36856,
+"Katsukawa Shunshō　勝川春章, hacia 1772"
+],
+[
+36809,
+"Katsukawa Shunshō　勝川春章, 1781"
+],
+[
+36760,
+"Katsukawa Shunkō, hacia 1774"
+],
+[
+56766,
+"Torii Kiyonobu I, hacia 1720"
+],
+[
+56862,
+"Katsukawa Shunjō, hacia 1790"
+],
+[
+37372,
+"Tōshūsai Sharaku, 1794"
+],
+[
+55640,
+"Utagawa Toyokuni I, 1798"
+],
+[
+36764,
+"Katsukawa Shunkō, 1783"
+],
+[
+36747,
+"Katsukawa Shunkō, 1786"
+],
+[
+57026,
+"Torii Kiyohiro, hacia 1737"
+],
+[
+36828,
+"Katsukawa Shunshō　勝川春章, 1777"
+],
+[
+36834,
+"Katsukawa Shunshō　勝川春章, 1783"
+],
+[
+54492,
+"Torii Kiyomitsu, hacia 1761"
+],
+[
+57028,
+"Torii Kiyomitsu, hacia 1735"
+],
+[
+55573,
+"Torii Kiyomasu II"
+],
+[
+54051,
+"Utagawa Kunisada"
+],
+[
+55709,
+"Ippitsusai Bunchō, hacia 1769"
+],
+[
+37358,
+"Tōshūsai Sharaku, 1794"
+],
+[
+56498,
+"Torii Kiyomitsu, hacia 1756"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+73585,
+"Adachi Ginkō, 1879"
+],
+[
+55921,
+"Toyohara Kunichika, 1870"
+],
+[
+633299,
+"Utagawa Kunisada, 1829"
+],
+[
+76572,
+"Hasegawa Sadamasu 長谷川貞升, 1841"
+],
+[
+56953,
+"Katsukawa Shunshō　勝川春章, 1782"
+],
+[
+76574,
+"Utagawa Kunimasu, hacia 1849"
+],
+[
+56556,
+"Torii Kiyotomo, hacia 1720"
+],
+[
+37350,
+"Tōshūsai Sharaku, hacia 1794"
+],
+[
+36714,
+"Ippitsusai Bunchō, 1770"
+],
+[
+638613,
+"Utagawa Kuniaki II, 1862"
+],
+[
+55528,
+"Utagawa Kunisada 歌川国貞, 1854"
+],
+[
+76562,
+"Juyōdō Toshikuni 壽陽堂歳国, 1826"
+],
+[
+76580,
+"Hasegawa Sadanobu 長谷川貞信, 1854"
+],
+[
+73473,
+"Utagawa Yoshitora, 1861"
+],
+[
+37157,
+"Katsukawa Shunshō　勝川春章, hacia 1778"
+],
+[
+45049,
+"Okumura Toshinobu, hacia 1730"
+],
+[
+56754,
+"Torii Kiyonaga, hacia 1783"
+],
+[
+56617,
+"Ishikawa Toyonobu, hacia 1743"
+],
+[
+36773,
+"Katsukawa Shun'ei 勝川春英, hacia 1792"
+],
+[
+56594,
+"Torii Kiyomasu II, 1763"
+],
+[
+76568,
+"Shunbaisai Hokuei 春梅斎北英, 1835"
+],
+[
+36899,
+"Katsukawa Shunshō　勝川春章, 1769"
+],
+[
+36462,
+"Katsukawa Shunshō, hacia 1780"
+],
+[
+76558,
+"Shunkōsai Hokushū 春好斎北洲, 1821"
+],
+[
+56017,
+"Utagawa Toyokuni I, hacia 1769"
+],
+[
+638612,
+"Utagawa Kuniaki II, 1862"
+],
+[
+36786,
+"Katsukawa Shun'ei 勝川春英, hacia 1793"
+],
+[
+55389,
+"Utagawa Toyokuni I, hacia 1798"
+],
+[
+45048,
+"Okumura Toshinobu, hacia 1730"
+],
+[
+56595,
+"Kiyonobu II, 1739"
+],
+[
+36475,
+"Katsukawa Shun'ei 勝川春英, hacia 1793"
+],
+[
+37349,
+"Tōshūsai Sharaku, hacia 1794"
+],
+[
+36775,
+"Katsukawa Shun'ei 勝川春英, hacia 1791"
+],
+[
+37160,
+"Katsukawa Shunkō, hacia 1791"
+],
+[
+57100,
+"Ippitsusai Bunchō, 1770"
+],
+[
+54870,
+"Kitagawa Utamaro, hacia 1795"
+],
+[
+36919,
+"Torii Kiyomitsu, hacia 1760"
+],
+[
+45046,
+"Okumura Toshinobu, hacia 1730"
+],
+[
+37163,
+"Katsukawa Shun'ei 勝川春英, hacia 1788"
+],
+[
+36789,
+"Katsukawa Shun'ei 勝川春英, 1790"
+],
+[
+56836,
+"Nishimura Shigenaga, hacia 1738"
+],
+[
+45060,
+"Torii Kiyonobu I, 1698"
+],
+[
+56555,
+"Torii Kiyotada, hacia 1715"
+],
+[
+36772,
+"Katsukawa Shun'ei 勝川春英, hacia 1793"
+],
+[
+56811,
+"Ippitsusai Bunchō, hacia 1769"
+],
+[
+36816,
+"Katsukawa Shunshō　勝川春章, 1777"
+],
+[
+36860,
+"Katsukawa Shunshō　勝川春章, 1774"
+],
+[
+56817,
+"Ippitsusai Bunchō, hacia 1790"
+],
+[
+36889,
+"Katsukawa Shunshō　勝川春章, 1770"
+],
+[
+55041,
+"Utagawa Toyokuni I, hacia 1798"
+],
+[
+36477,
+"Katsukawa Shunkō, hacia 1789"
+],
+[
+36650,
+"Katsukawa Shunkō, 1785"
+],
+[
+37328,
+"Tōshūsai Sharaku, hacia 1794"
+],
+[
+37162,
+"Katsukawa Shunkō, hacia 1786"
+],
+[
+57029,
+"Torii Kiyomitsu, 1761"
+],
+[
+55598,
+"Okumura Toshinobu"
+],
+[
+56600,
+"Ishikawa Toyonobu, 1761"
+],
+[
+36768,
+"Kinei, hacia 1793"
+],
+[
+36756,
+"Katsukawa Shunkō, 1785"
+],
+[
+55707,
+"Katsukawa Shunkō, hacia 1780"
+],
+[
+37128,
+"Torii Kiyonobu I, hacia 1705"
+],
+[
+36821,
+"Katsukawa Shunshō　勝川春章, hacia 1778"
+],
+[
+56847,
+"Katsukawa Shunkō"
+],
+[
+55589,
+"Katsukawa Shunkō, hacia 1788"
+],
+[
+36810,
+"Katsukawa Shunshō　勝川春章, 1779"
+],
+[
+37127,
+"Torii Kiyonobu I, hacia 1705"
+],
+[
+57025,
+"Torii Kiyoshige, hacia 1716"
+],
+[
+45237,
+"Kitao Shigemasa, hacia 1780"
+],
+[
+55242,
+"Katsukawa Shunjō, hacia 1780"
+],
+[
+56499,
+"Ippitsusai Bunchō"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+58045,
+"Utagawa Kunisada"
+],
+[
+73446,
+"Utagawa Yoshikazu, 1861"
+],
+[
+55523,
+"Toyohara Kunichika, 1875"
+],
+[
+55522,
+"Toyohara Kunichika, 1875"
+],
+[
+73489,
+"Utagawa Yoshitora, 1861"
+],
+[
+54353,
+"Utagawa Kunisada, hacia 1819"
+],
+[
+73390,
+"Adachi Ginkō, 1879"
+],
+[
+55519,
+"Toyohara Kunichika, 1875"
+],
+[
+55205,
+"Hashimoto Naoyoshi, 1882"
+],
+[
+55521,
+"Toyohara Kunichika, 1875"
+],
+[
+56709,
+"Torii Kiyonobu I"
+],
+[
+54176,
+"Utagawa Kunisada, 1819"
+],
+[
+638611,
+"Utagawa Kuniaki II, 1862"
+],
+[
+55524,
+"Toyohara Kunichika, 1875"
+],
+[
+36865,
+"Katsukawa Shunshō　勝川春章, hacia 1771"
+],
+[
+56107,
+"Nishimura Shigenobu"
+],
+[
+56802,
+"Torii Kiyonaga"
+],
+[
+36857,
+"Katsukawa Shunshō　勝川春章, 1775"
+],
+[
+55029,
+"Utagawa Kuniaki II, 1862"
+],
+[
+638610,
+"Utagawa Kuniaki II, 1862"
+],
+[
+36913,
+"Katsukawa Shunshō　勝川春章, 1768"
+],
+[
+56810,
+"Ippitsusai Bunchō, hacia 1770"
+],
+[
+36836,
+"Katsukawa Shunshō　勝川春章, hacia 1777"
+],
+[
+56112,
+"Torii Kiyotomo, hacia 1721"
+],
+[
+55703,
+"Katsukawa Shun'ei 勝川春英, hacia 1790"
+],
+[
+55526,
+"Utagawa Kunisada, 1862"
+],
+[
+36687,
+"Utagawa Kuniyoshi"
+],
+[
+45054,
+"Torii Kiyomasu I, hacia 1716"
+],
+[
+55915,
+"Utagawa Kunisada, 1858"
+],
+[
+56964,
+"Katsukawa Shunshō　勝川春章, hacia 1775"
+],
+[
+37048,
+"Utagawa Hiroshige, hacia 1838"
+],
+[
+36884,
+"Katsukawa Shunshō　勝川春章, 1774"
+],
+[
+56019,
+"Katsushika Hokusai, 1796"
+],
+[
+56538,
+"Utagawa Toyokuni I"
+],
+[
+56610,
+"Torii Kiyonobu I, hacia 1708"
+],
+[
+54589,
+"Katsukawa Shunshō　勝川春章, hacia 1774"
+],
+[
+45257,
+"Torii Kiyonaga, hacia 1785"
+],
+[
+36890,
+"Katsukawa Shunshō　勝川春章, hacia 1771"
+],
+[
+56829,
+"Kitao Shigemasa, hacia 1766"
+],
+[
+55763,
+"Torii Kiyomasu I"
+],
+[
+56768,
+"Torii Kiyonobu II, 1735"
+],
+[
+55311,
+"Katsukawa Shunkō, hacia 1788"
+],
+[
+56736,
+"Torii Kiyomitsu, hacia 1759"
+],
+[
+37312,
+"Kitagawa Utamaro, 1801"
+],
+[
+55768,
+"Utagawa Toyoharu"
+],
+[
+56837,
+"Nishimura Shigenobu, hacia 1738"
+],
+[
+36675,
+"Torii Kiyomasu I, 1736"
+],
+[
+55567,
+"Utagawa Toyokuni I, hacia 1800"
+],
+[
+638607,
+"Utagawa Kuniaki II, 1862"
+],
+[
+63381,
+"Utagawa Kunisada, 1811"
+],
+[
+37104,
+"Torii Kiyomasu I, hacia 1710"
+],
+[
+55329,
+"Katsukawa Shunshō　勝川春章"
+],
+[
+54316,
+"Torii Kiyomine, hacia 1820"
+],
+[
+37015,
+"Torii Kiyonaga, hacia 1790"
+],
+[
+36482,
+"Katsukawa Shunsen, hacia 1785"
+],
+[
+36835,
+"Katsukawa Shunshō　勝川春章, 1775"
+],
+[
+56812,
+"Ippitsusai Bunchō, hacia 1769"
+],
+[
+36705,
+"Torii Kiyohiro, 1746"
+],
+[
+37139,
+"Torii Kiyomitsu, hacia 1755"
+],
+[
+36777,
+"Katsukawa Shun'ei 勝川春英, hacia 1798"
+],
+[
+56760,
+"Torii Kiyonaga, hacia 1788"
+],
+[
+56818,
+"Ippitsusai Bunchō, 1773"
+],
+[
+55312,
+"Katsukawa Shunkō, hacia 1790"
+],
+[
+54465,
+"Utagawa Toyoshige"
+],
+[
+36871,
+"Katsukawa Shunshō　勝川春章, 1771"
+],
+[
+54652,
+"Katsukawa Shun'ei 勝川春英, hacia 1790"
+],
+[
+36759,
+"Katsukawa Shunkō, hacia 1785"
+],
+[
+36851,
+"Katsukawa Shunjō, 1779"
+],
+[
+54488,
+"Torii Kiyotada, hacia 1735"
+],
+[
+55581,
+"Toryusai"
+],
+[
+55410,
+"Katsukawa Shunjō, hacia 1780"
+],
+[
+36795,
+"Katsukawa Shun'ei 勝川春英, hacia 1791"
+],
+[
+57002,
+"Ishikawa Toyonobu, 1744"
+],
+[
+36806,
+"Katsukawa Shunkō, hacia 1790"
+],
+[
+57001,
+"Ishikawa Toyonobu, hacia 1748"
+],
+[
+36845,
+"Katsukawa Shunshō　勝川春章, hacia 1777"
+],
+[
+37382,
+"Tōshūsai Sharaku, 1794"
+],
+[
+54396,
+"Utagawa Toyokuni II, hacia 1834"
+],
+[
+37168,
+"Torii Kiyonaga, hacia 1779"
+],
+[
+36646,
+"Katsukawa Shunkō, 1788"
+],
+[
+37178,
+"Torii Kiyonaga, hacia 1790"
+],
+[
+55606,
+"Torii Kiyomitsu, hacia 1767"
+],
+[
+36752,
+"Katsukawa Shunkō, hacia 1788"
+],
+[
+55705,
+"Katsukawa Shun'ei 勝川春英, hacia 1795"
+],
+[
+56177,
+"Katsushika Hokusai"
+],
+[
+57024,
+"Ishikawa Toyonobu, hacia 1711"
+]
+]
+}
+]
+},
+{
+"id": "arteoriente",
+"nombre": "Miniaturas de Persia y la India",
+"uno": "Miniatura",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+453251,
+""
+],
+[
+451408,
+""
+],
+[
+37948,
+"Manaku, hacia 1725"
+],
+[
+447804,
+""
+],
+[
+448480,
+""
+],
+[
+448468,
+""
+],
+[
+448469,
+""
+],
+[
+455547,
+"hacia 1214"
+],
+[
+448477,
+""
+],
+[
+457781,
+""
+],
+[
+37942,
+"Devidasa of Nurpur, hacia 1694"
+],
+[
+448482,
+"'Ali Quli Jabbadar, hacia 1660"
+],
+[
+446569,
+""
+],
+[
+448472,
+"Abu'l Fazl, hacia 1604"
+],
+[
+448470,
+"Abu'l Fazl, hacia 1604"
+],
+[
+455546,
+"hacia 1214"
+],
+[
+455057,
+"Maulana Azhar, hacia 1430"
+],
+[
+446567,
+"Manohar, hacia 1597"
+],
+[
+446595,
+"Sultan Muhammad Nur, hacia 1524"
+],
+[
+38044,
+"Chotu, hacia 1860"
+],
+[
+451409,
+""
+],
+[
+448488,
+""
+],
+[
+453285,
+""
+],
+[
+448487,
+""
+],
+[
+446892,
+"Bihzad, hacia 1480"
+],
+[
+455059,
+"Maulana Azhar, hacia 1430"
+],
+[
+451959,
+"hacia 1590"
+],
+[
+451313,
+"Payag"
+],
+[
+453142,
+""
+],
+[
+453895,
+""
+],
+[
+448486,
+""
+],
+[
+453336,
+"Habiballah of Sava, hacia 1601"
+],
+[
+37941,
+"Devidasa of Nurpur, hacia 1694"
+],
+[
+452671,
+"Shaikh Zada, hacia 1525"
+],
+[
+451728,
+"Farid al-Din `Attar, hacia 1600"
+],
+[
+451307,
+""
+],
+[
+451961,
+""
+],
+[
+446555,
+"Qasim 'Ali of Shiraz, 1580"
+],
+[
+58450,
+"Nuruddin, 1685"
+],
+[
+446602,
+"Sultan Muhammad Nur, hacia 1524"
+],
+[
+454344,
+"hacia 1605"
+],
+[
+451310,
+""
+],
+[
+451485,
+""
+],
+[
+453084,
+""
+],
+[
+450595,
+""
+],
+[
+455041,
+"Ja'far Baisunghuri, hacia 1431"
+],
+[
+451392,
+"Hafiz-i Abru, hacia 1425"
+],
+[
+38007,
+"Bhima, 1767"
+],
+[
+448015,
+""
+],
+[
+452419,
+"Abu'l Qasim Firdausi, hacia 1450"
+],
+[
+451324,
+"Maulana Muhammad Ibn Husam ad Din, hacia 1476"
+],
+[
+448479,
+""
+],
+[
+37956,
+"Nainsukh, hacia 1780"
+],
+[
+37863,
+"Ruknuddin, hacia 1690"
+],
+[
+457787,
+""
+],
+[
+451403,
+"hacia 1430"
+],
+[
+446546,
+"Shah Muhammad of Sabzavar"
+],
+[
+451391,
+"Hafiz-i Abru, hacia 1425"
+],
+[
+65595,
+"Chokha, hacia 1820"
+],
+[
+72589,
+"Stipple Master, hacia 1712"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+451268,
+"Govardhan, hacia 1630"
+],
+[
+41473,
+""
+],
+[
+451308,
+""
+],
+[
+448485,
+""
+],
+[
+447298,
+"Abu'l Qasim Firdausi"
+],
+[
+451084,
+""
+],
+[
+448484,
+""
+],
+[
+445280,
+""
+],
+[
+451267,
+"Payag, hacia 1630"
+],
+[
+72545,
+"Nainsukh, hacia 1780"
+],
+[
+451960,
+"hacia 1590"
+],
+[
+453334,
+"hacia 1660"
+],
+[
+451406,
+""
+],
+[
+73260,
+"Ghasi, hacia 1825"
+],
+[
+446562,
+"Miskin, hacia 1597"
+],
+[
+455548,
+"hacia 1214"
+],
+[
+447299,
+"Abu'l Qasim Firdausi"
+],
+[
+451311,
+""
+],
+[
+72720,
+"Nihal Chand, hacia 1700"
+],
+[
+451295,
+"Hashim, hacia 1622"
+],
+[
+453131,
+""
+],
+[
+451260,
+"Mansur, hacia 1615"
+],
+[
+447303,
+"Abu'l Qasim Firdausi, hacia 1430"
+],
+[
+448490,
+"hacia 1149"
+],
+[
+447797,
+"Khem Karan"
+],
+[
+453144,
+""
+],
+[
+453183,
+"Kamal Muhammad, hacia 1680"
+],
+[
+451277,
+"La'lchand, hacia 1640"
+],
+[
+451425,
+"Maulana Nur al-Din `Abd al-Rahman Jami"
+],
+[
+446584,
+""
+],
+[
+449020,
+"Abu'l Qasim Firdausi, hacia 1576"
+],
+[
+450599,
+"Zakaria bin Muhammad bin Mahmud Abu Yahya Qazwini"
+],
+[
+450954,
+"Basawan, hacia 1596"
+],
+[
+451016,
+""
+],
+[
+449008,
+"Abu'l Qasim Firdausi, hacia 1576"
+],
+[
+446596,
+""
+],
+[
+453118,
+""
+],
+[
+451413,
+"hacia 1700"
+],
+[
+446564,
+"Basawan, hacia 1597"
+],
+[
+453139,
+""
+],
+[
+446615,
+"Qasim 'Ali of Shiraz, 1580"
+],
+[
+446613,
+""
+],
+[
+446604,
+"Sultan Muhammad Nur, hacia 1524"
+],
+[
+453065,
+""
+],
+[
+450754,
+""
+],
+[
+37988,
+"Nainsukh, hacia 1790"
+],
+[
+447802,
+""
+],
+[
+454054,
+"hacia 1770"
+],
+[
+447071,
+"Muhammad ibn Badr al-Din Jajarmi, hacia 1340"
+],
+[
+453080,
+""
+],
+[
+453145,
+""
+],
+[
+451270,
+"Chitarman, hacia 1627"
+],
+[
+446597,
+""
+],
+[
+453148,
+""
+],
+[
+447800,
+""
+],
+[
+448183,
+"hacia 1590"
+],
+[
+38016,
+"A Master of the Mandi atelier, hacia 1700"
+],
+[
+453125,
+""
+],
+[
+456967,
+"Mir Kalan Khan, hacia 1770"
+],
+[
+450596,
+""
+],
+[
+451328,
+"Maulana Muhammad Ibn Husam ad Din, hacia 1476"
+],
+[
+446600,
+"Sa'di"
+],
+[
+452051,
+""
+],
+[
+452635,
+"Abu'l Qasim Firdausi, hacia 1330"
+],
+[
+446549,
+""
+],
+[
+454115,
+"Abu'l Qasim Firdausi"
+],
+[
+451325,
+"Maulana Muhammad Ibn Husam ad Din, hacia 1476"
+],
+[
+451326,
+"Maulana Muhammad Ibn Husam ad Din, hacia 1476"
+],
+[
+451321,
+"Lami'i Chelebi"
+],
+[
+454668,
+"Sa'di"
+],
+[
+452765,
+"Abu'l Qasim Firdausi, hacia 1077"
+],
+[
+450586,
+""
+],
+[
+452663,
+"Abu'l Qasim Firdausi, hacia 1330"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+37962,
+"Master of the \"Isarda\" Bhagavata Purana, hacia 1560"
+],
+[
+78193,
+"Mikyo Dorje"
+],
+[
+448442,
+"hacia 1217"
+],
+[
+37788,
+"Master of the Jaunpur Kalpasutra, hacia 1465"
+],
+[
+37802,
+""
+],
+[
+65594,
+"the Kota Master, hacia 1720"
+],
+[
+451320,
+"Riza-yi 'Abbasi, hacia 1600"
+],
+[
+37971,
+"hacia 1350"
+],
+[
+447044,
+""
+],
+[
+452418,
+"hacia 1590"
+],
+[
+37906,
+"Manohar, hacia 1655"
+],
+[
+451297,
+"Govardhan"
+],
+[
+447304,
+"Abu'l Qasim Firdausi, hacia 1430"
+],
+[
+78195,
+"hacia 1500"
+],
+[
+454343,
+"hacia 1625"
+],
+[
+451283,
+"Nanha, hacia 1620"
+],
+[
+446592,
+"Qasim 'Ali of Shiraz, 1580"
+],
+[
+448460,
+"Muhammad Zaman, hacia 1664"
+],
+[
+451394,
+"Amir Khusrau Dihlavi"
+],
+[
+74907,
+"Mahavihara Master"
+],
+[
+451423,
+"Maulana Nur al-Din `Abd al-Rahman Jami"
+],
+[
+453683,
+"hacia 1400"
+],
+[
+37846,
+"Sa Nana, hacia 1520"
+],
+[
+37801,
+"hacia 1350"
+],
+[
+451269,
+"Manohar, hacia 1615"
+],
+[
+447743,
+"Kesav Das, hacia 1570"
+],
+[
+455026,
+"Sa'di"
+],
+[
+452745,
+""
+],
+[
+446616,
+"Qasim 'Ali of Shiraz, 1580"
+],
+[
+446591,
+"hacia 1600"
+],
+[
+447752,
+"Dasavanta, hacia 1570"
+],
+[
+452680,
+""
+],
+[
+37966,
+"hacia 1200"
+],
+[
+454625,
+"Mir 'Ali Haravi, hacia 1610"
+],
+[
+453351,
+"Mustafa ibn Vali, hacia 1595"
+],
+[
+74906,
+"Mahavihara Master"
+],
+[
+451264,
+"Balchand, hacia 1630"
+],
+[
+38021,
+"hacia 1100"
+],
+[
+74909,
+"Mahavihara Master"
+],
+[
+451272,
+""
+],
+[
+455250,
+"Farid al-Din `Attar, hacia 1487"
+],
+[
+456956,
+"Zain al-'Abidin, hacia 1260"
+],
+[
+446160,
+"hacia 1525"
+],
+[
+452180,
+"'Abd al-Vahhab, hacia 1530"
+],
+[
+451294,
+"Lalchand, hacia 1630"
+],
+[
+447807,
+"Mahmud 'Abd-al Baqi"
+],
+[
+451725,
+"Farid al-Din `Attar, hacia 1600"
+],
+[
+451421,
+"Maulana Nur al-Din `Abd al-Rahman Jami"
+],
+[
+451266,
+"Aqa Riza, hacia 1610"
+],
+[
+451017,
+""
+],
+[
+37848,
+"Master of the Dispersed Bhagavata Purana, hacia 1520"
+],
+[
+453063,
+""
+],
+[
+446265,
+"Mirza 'Ali, hacia 1570"
+],
+[
+38027,
+"Sahibdin, hacia 1665"
+],
+[
+446603,
+"Sultan Muhammad Nur, hacia 1524"
+],
+[
+451781,
+"Abu'l Qasim Firdausi, hacia 1560"
+],
+[
+446563,
+"Basawan, hacia 1597"
+],
+[
+453180,
+"hacia 1590"
+],
+[
+454673,
+"Maulana Nur al-Din `Abd al-Rahman Jami"
+],
+[
+447309,
+""
+],
+[
+451426,
+"Maulana Nur al-Din `Abd al-Rahman Jami"
+],
+[
+451428,
+"Maulana Nur al-Din `Abd al-Rahman Jami"
+],
+[
+446565,
+"Amir Khusrau Dihlavi, hacia 1597"
+],
+[
+450516,
+""
+],
+[
+451467,
+"Nizami"
+],
+[
+450601,
+""
+],
+[
+453275,
+"Sa'di, 1529"
+],
+[
+452743,
+"An-Nawawi, 1152"
+],
+[
+449000,
+"Abu'l Qasim Firdausi, hacia 1300"
+],
+[
+39894,
+"Stipple Master, hacia 1707"
+],
+[
+448463,
+"'Ali Quli Jabbadar, hacia 1048"
+],
+[
+446561,
+"Mukunda, hacia 1597"
+],
+[
+451312,
+""
+],
+[
+443197,
+"Amir Shahi of Sabzavar"
+],
+[
+453975,
+"hacia 1700"
+],
+[
+446582,
+""
+],
+[
+453673,
+"Muhammad Baha' al-Din al-'Amili, hacia 1690"
+],
+[
+449002,
+"Abu'l Qasim Firdausi, hacia 1300"
+],
+[
+446583,
+""
+],
+[
+449027,
+"Dharam Das, hacia 1600"
+],
+[
+452046,
+"Abu'l Qasim Firdausi, hacia 1300"
+],
+[
+451400,
+"'Abdullah ibn al-Fadl, 1224"
+],
+[
+454619,
+"Bhavanidas, hacia 1705"
+],
+[
+452755,
+""
+],
+[
+446293,
+"Abu'l Qasim Firdausi"
+],
+[
+446290,
+"Abu'l Qasim Firdausi"
+],
+[
+449216,
+"Abu'l Qasim Firdausi"
+],
+[
+451958,
+"hacia 1590"
+],
+[
+451979,
+""
+],
+[
+446295,
+"Shamardan ibn Abi 'l Khayr"
+]
+]
+}
+]
+},
+{
+"id": "artechina",
+"nombre": "Pintura oriental",
+"uno": "Pintura oriental",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+45806,
+"Utagawa Toyohiro"
+],
+[
+48974,
+"Kitagawa Sōsetsu"
+],
+[
+45755,
+""
+],
+[
+45718,
+"Kano Shōun"
+],
+[
+670968,
+"Tosa Mitsuyoshi"
+],
+[
+45805,
+"Utagawa Toyoharu"
+],
+[
+671031,
+"Fuhiken Tokikaze, hacia 1720"
+],
+[
+44863,
+"Okumura Masanobu"
+],
+[
+45595,
+""
+],
+[
+49082,
+"Miwa Zaiei"
+],
+[
+671008,
+"Nishikawa Sukenobu"
+],
+[
+670956,
+"Kengetsudō"
+],
+[
+36029,
+""
+],
+[
+663886,
+"Mu'an Xingtao, 1676"
+],
+[
+53204,
+""
+],
+[
+53401,
+"Hanabusa Itchō, 1709"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+670974,
+"Tosa School"
+],
+[
+60525,
+""
+],
+[
+39883,
+""
+],
+[
+65586,
+"Tawaraya Sōtatsu"
+],
+[
+45768,
+"Nishikawa Sukenobu"
+],
+[
+44602,
+"1668"
+],
+[
+57344,
+"Ogata Kōrin"
+],
+[
+45591,
+""
+],
+[
+45381,
+"Kaigetsudō Dohan"
+],
+[
+45377,
+""
+],
+[
+41472,
+"1593"
+],
+[
+36451,
+"hacia 1340"
+],
+[
+45611,
+""
+],
+[
+45733,
+"Hanabusa Itchō, hacia 1667"
+],
+[
+64381,
+""
+],
+[
+45626,
+""
+],
+[
+57218,
+"Shibata Zeshin"
+],
+[
+73355,
+"Kaseki"
+],
+[
+44849,
+"Sugawara Mitsushige, 1257"
+],
+[
+45811,
+"Katsushika Hokusai 葛飾北斎, 1847"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+44847,
+"1350"
+],
+[
+53245,
+"Tosa Mitsuyoshi 土佐光吉"
+],
+[
+62002,
+"hacia 1700"
+],
+[
+39889,
+""
+],
+[
+44910,
+""
+],
+[
+57172,
+""
+],
+[
+670954,
+"Kakondō"
+],
+[
+670967,
+"Okumura Masanobu"
+],
+[
+45593,
+""
+],
+[
+653246,
+"Studio of Kano Sadanobu"
+],
+[
+45214,
+""
+],
+[
+73167,
+"Kano Takanobu, hacia 1600"
+],
+[
+45375,
+""
+],
+[
+45715,
+"Kano Shōun"
+],
+[
+55450,
+"Kano Yasunobu"
+],
+[
+45695,
+"Kano Eitoku"
+],
+[
+45095,
+""
+],
+[
+73823,
+""
+],
+[
+72769,
+"1353"
+],
+[
+53513,
+""
+],
+[
+45618,
+"Takuma Tametō"
+],
+[
+44851,
+""
+],
+[
+44612,
+"Zhang Lu"
+],
+[
+72825,
+"hacia 1400"
+]
+]
+}
+]
+},
+{
+"id": "arteretratos",
+"nombre": "Retratos y trajes",
+"uno": "Retrato",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+15541,
+"John Singleton Copley, 1758"
+],
+[
+437772,
+""
+],
+[
+459106,
+"Jean Auguste Dominique Ingres, hacia 1851"
+],
+[
+435585,
+"Ulrich Apt the Elder, 1512"
+],
+[
+459027,
+"Jacometto, hacia 1485"
+],
+[
+437435,
+"Auguste Renoir, hacia 1879"
+],
+[
+436912,
+"Lorenzo Monaco, hacia 1408"
+],
+[
+15009,
+"David Boudon"
+],
+[
+408418,
+"Allen & Ginter, 1886"
+],
+[
+437205,
+""
+],
+[
+437332,
+"Marco d'Oggiono, hacia 1491"
+],
+[
+15076,
+"Nathaniel Hancock, hacia 1795"
+],
+[
+460030,
+"Constantin Guys, hacia 1863"
+],
+[
+16684,
+"Pierre Henri, hacia 1800"
+],
+[
+437422,
+"Guido Reni, hacia 1630"
+],
+[
+436796,
+"Joos van Cleve"
+],
+[
+436178,
+"Eugène Delacroix, 1849"
+],
+[
+436985,
+"Quinten Massys"
+],
+[
+436847,
+"Nicolas de Largillierre, 1727"
+],
+[
+437325,
+"Frans Pourbus the Younger"
+],
+[
+437917,
+"Cornelis de Vos"
+],
+[
+435615,
+"Fra Bartolomeo, 1497"
+],
+[
+437092,
+"Sir John Everett Millais, 1886"
+],
+[
+458995,
+"Giovanni di Paolo, hacia 1447"
+],
+[
+435670,
+"Cornelis Bisschop"
+],
+[
+10372,
+"John Carlin, 1847"
+],
+[
+335205,
+"Pierre Louis Dubourcq"
+],
+[
+15183,
+"George Lethbridge Saunders, 1843"
+],
+[
+13385,
+"John Ramage, hacia 1790"
+],
+[
+437182,
+"Jean Marc Nattier, 1753"
+],
+[
+15028,
+"Thomas Seir Cummings, hacia 1840"
+],
+[
+438590,
+"Théodore Chassériau, 1841"
+],
+[
+437991,
+"Camille Corot, hacia 1860"
+],
+[
+410257,
+"Lindner, Eddy & Claus, 1888"
+],
+[
+435976,
+"Camille Corot, hacia 1865"
+],
+[
+436256,
+"Anthony van Dyck, hacia 1632"
+],
+[
+650950,
+"Otto Friedr. Carl Lendecke, 1912"
+],
+[
+436991,
+""
+],
+[
+10929,
+"Robert Fulton, hacia 1813"
+],
+[
+19426,
+"Mary Roberts, hacia 1752"
+],
+[
+16725,
+"Ebenezer Mack, hacia 1794"
+],
+[
+437842,
+"Gaspare Traversi, hacia 1760"
+],
+[
+11840,
+"John Ramage, hacia 1789"
+],
+[
+437275,
+"Baldassarre Tommaso Peruzzi"
+],
+[
+17660,
+"Thomas Seir Cummings, hacia 1827"
+],
+[
+10484,
+"Alvan Clark, hacia 1835"
+],
+[
+459127,
+"George Romney"
+],
+[
+436141,
+"Edgar Degas, hacia 1870"
+],
+[
+436030,
+"Thomas Couture, hacia 1859"
+],
+[
+436850,
+"Sir Thomas Lawrence, 1823"
+],
+[
+437918,
+"Cornelis de Vos"
+],
+[
+11244,
+"John Wesley Jarvis, 1810"
+],
+[
+438817,
+"Edgar Degas, 1874"
+],
+[
+19039,
+"Samuel Broadbent Jr., 1837"
+],
+[
+435870,
+"Paul Cézanne, 1866"
+],
+[
+437596,
+"Jean Claude Richard, Abbé de Saint-Non, 1770"
+],
+[
+418350,
+"Josef Kriehuber, 1847"
+],
+[
+436588,
+"Jean-Baptiste Greuze, 1763"
+],
+[
+436108,
+"Jacques Louis David"
+],
+[
+437974,
+"Théodore Chassériau, 1851"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+459123,
+"Vincent van Gogh, 1888"
+],
+[
+437894,
+"Antoine Vestier, 1785"
+],
+[
+437496,
+"Giovanni Francesco Romanelli"
+],
+[
+459116,
+"Georges Seurat, hacia 1881"
+],
+[
+436660,
+"Hans Holbein the Younger, hacia 1532"
+],
+[
+436333,
+"Francesco Francia, 1510"
+],
+[
+437322,
+"Piero del Pollaiuolo, hacia 1480"
+],
+[
+438001,
+"Paul Gauguin, 1901"
+],
+[
+682875,
+"Pierre-Louis Pierson, hacia 1861"
+],
+[
+436667,
+"Hans Holbein the Younger, hacia 1540"
+],
+[
+438011,
+"Auguste Renoir, 1877"
+],
+[
+410143,
+"Lindner, Eddy & Claus, 1887"
+],
+[
+437759,
+"Bernhard Strigel, hacia 1510"
+],
+[
+459037,
+"Maestro delle Storie del Pane, 1494"
+],
+[
+15106,
+"Edward Dalton Marchant, 1842"
+],
+[
+408374,
+"Allen & Ginter, 1886"
+],
+[
+14357,
+"John Ramage, hacia 1785"
+],
+[
+435708,
+"Léon Bonnat, 1875"
+],
+[
+408377,
+"Allen & Ginter, 1886"
+],
+[
+408408,
+"Allen & Ginter, 1886"
+],
+[
+437945,
+"Willem Wissing, hacia 1687"
+],
+[
+459054,
+"Hans Memling, hacia 1472"
+],
+[
+408409,
+"Allen & Ginter, 1886"
+],
+[
+436489,
+"Domenico Ghirlandaio, hacia 1488"
+],
+[
+408426,
+"Allen & Ginter, 1886"
+],
+[
+489642,
+"Amedeo Modigliani, 1915"
+],
+[
+437424,
+"Auguste Renoir, 1871"
+],
+[
+435754,
+"William Bouguereau, 1871"
+],
+[
+436301,
+"Domenico Fetti, hacia 1619"
+],
+[
+13494,
+"Sarah Goodridge, hacia 1825"
+],
+[
+408402,
+"Allen & Ginter, 1886"
+],
+[
+458996,
+"Giovanni di Paolo, hacia 1447"
+],
+[
+436152,
+"Edgar Degas, hacia 1865"
+],
+[
+422248,
+"Allen & Ginter, 1887"
+],
+[
+437265,
+"Laurent Pécheux, 1765"
+],
+[
+437377,
+"Odilon Redon, 1901"
+],
+[
+437059,
+"Hans Memling, hacia 1485"
+],
+[
+436986,
+"Quinten Massys, hacia 1520"
+],
+[
+436910,
+"Lorenzo di Credi, hacia 1490"
+],
+[
+438546,
+"baron François Gérard, hacia 1804"
+],
+[
+437239,
+"William Owen"
+],
+[
+16777,
+"Thomas Sully, hacia 1805"
+],
+[
+428625,
+"Peder Severin Krøyer, 1890"
+],
+[
+12594,
+"Ruth Whittier Shute, 1832"
+],
+[
+437798,
+"Giovanni Battista Tiepolo, hacia 1750"
+],
+[
+437089,
+"Arnold Boonen, hacia 1720"
+],
+[
+408427,
+"Allen & Ginter, 1886"
+],
+[
+437439,
+"Auguste Renoir, 1889"
+],
+[
+21209,
+"hacia 1800"
+],
+[
+11506,
+"hacia 1805"
+],
+[
+15918,
+"1834"
+],
+[
+436657,
+"Hans Holbein the Younger, 1517"
+],
+[
+410260,
+"Lindner, Eddy & Claus, 1888"
+],
+[
+436078,
+"Cesare Dandini, hacia 1630"
+],
+[
+438740,
+"Nicolaes Maes, 1657"
+],
+[
+436046,
+"Lucas Cranach the Elder, hacia 1532"
+],
+[
+436664,
+"Hans Holbein the Younger"
+],
+[
+10927,
+"Robert Fulton, hacia 1810"
+],
+[
+436288,
+"Barent Fabritius, 1658"
+],
+[
+376659,
+"Friedrich Olivier, 1846"
+],
+[
+15056,
+"Joseph Siffred Duplessis, 1794"
+],
+[
+17901,
+"John Wood Dodge, 1836"
+],
+[
+436015,
+"Gustave Courbet, 1857"
+],
+[
+437990,
+"Paul Cézanne, hacia 1892"
+],
+[
+436236,
+"Joseph Siffred Duplessis, 1778"
+],
+[
+436896,
+"Fra Filippo Lippi, hacia 1440"
+],
+[
+437964,
+"Anders Zorn, 1894"
+],
+[
+15058,
+"Robert Field, hacia 1800"
+],
+[
+436155,
+"Edgar Degas, hacia 1874"
+],
+[
+436153,
+"Edgar Degas, hacia 1885"
+],
+[
+436246,
+""
+],
+[
+17544,
+"John Henry Brown, 1847"
+],
+[
+399214,
+"Jules David, 1848"
+],
+[
+209288,
+"Jacques Charles Denis Chartier, hacia 1770"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+10528,
+"John Singleton Copley, hacia 1767"
+],
+[
+435875,
+"Paul Cézanne, 1891"
+],
+[
+436914,
+"Lorenzo Monaco, hacia 1408"
+],
+[
+436969,
+"Andrea Mantegna"
+],
+[
+436140,
+"Edgar Degas, hacia 1890"
+],
+[
+16859,
+"Thomas Seir Cummings, hacia 1825"
+],
+[
+10532,
+"John Singleton Copley, 1765"
+],
+[
+436911,
+"Lorenzo Monaco, hacia 1408"
+],
+[
+437835,
+"Henri de Toulouse-Lautrec, 1892"
+],
+[
+206421,
+"Jean Ducrollay, hacia 1749"
+],
+[
+435876,
+"Paul Cézanne, hacia 1888"
+],
+[
+459112,
+"Auguste Renoir, 1892"
+],
+[
+436885,
+"Liberale da Verona"
+],
+[
+13384,
+"Sarah Goodridge, hacia 1820"
+],
+[
+408412,
+"Allen & Ginter, 1886"
+],
+[
+438002,
+"Edouard Manet, 1880"
+],
+[
+156573,
+"hacia 1750"
+],
+[
+437217,
+"Master of the Dinteville Allegory, 1537"
+],
+[
+437303,
+"Camille Pissarro, 1880"
+],
+[
+156805,
+"hacia 1870"
+],
+[
+437430,
+"Auguste Renoir, 1883"
+],
+[
+459097,
+"Edgar Degas, 1899"
+],
+[
+156804,
+"hacia 1870"
+],
+[
+156575,
+"hacia 1840"
+],
+[
+156425,
+""
+],
+[
+436532,
+"Vincent van Gogh, 1887"
+],
+[
+200413,
+"Joseph Etienne Blerzy, hacia 1783"
+],
+[
+459970,
+"Auguste Renoir, hacia 1890"
+],
+[
+436573,
+"El Greco, hacia 1600"
+],
+[
+156808,
+"hacia 1860"
+],
+[
+438014,
+"Auguste Renoir, 1888"
+],
+[
+437464,
+"Hyacinthe Rigaud, hacia 1716"
+],
+[
+436884,
+"Liberale da Verona, hacia 1475"
+],
+[
+436449,
+"Paul Gauguin, hacia 1892"
+],
+[
+438727,
+"Nicolas Lancret, hacia 1736"
+],
+[
+459072,
+"Jean Hey, hacia 1490"
+],
+[
+437837,
+"Henri de Toulouse-Lautrec, hacia 1894"
+],
+[
+436453,
+"Artemisia Gentileschi"
+],
+[
+437942,
+"Franz Xaver Winterhalter, 1854"
+],
+[
+399217,
+"Laure Noël, 1869"
+],
+[
+437654,
+"Georges Seurat, hacia 1887"
+],
+[
+459108,
+"Camille Pissarro, 1881"
+],
+[
+438726,
+"Nicolas Lancret, hacia 1740"
+],
+[
+436150,
+"Edgar Degas, hacia 1867"
+],
+[
+384762,
+""
+],
+[
+436519,
+"Pierre-Paul-Léon Glaize, 1873"
+],
+[
+436989,
+"Master of 1416, hacia 1410"
+],
+[
+459124,
+"Raimundo de Madrazo y Garreta, hacia 1875"
+],
+[
+441111,
+"Michele Gordigiani, 1864"
+],
+[
+431111,
+"Virgil Solis"
+],
+[
+437792,
+"Giovanni Battista Tiepolo"
+],
+[
+189432,
+"Jacques Charles Denis Chartier, hacia 1770"
+],
+[
+189712,
+"Jean -Siméon Rousseau de la Rottière, 1781"
+],
+[
+435832,
+"Alexandre Cabanel, 1861"
+],
+[
+247011,
+""
+],
+[
+435603,
+"Charles Bargue, 1871"
+],
+[
+485551,
+"Umberto Boccioni, 1905"
+],
+[
+156264,
+"hacia 1745"
+],
+[
+437147,
+"Adolphe Monticelli"
+],
+[
+408413,
+"Allen & Ginter, 1886"
+],
+[
+437432,
+"Auguste Renoir, 1914"
+],
+[
+435774,
+"Jules Breton, hacia 1870"
+],
+[
+436930,
+"Nicolaes Maes, 1676"
+],
+[
+450749,
+""
+],
+[
+436157,
+"Edgar Degas, 1899"
+],
+[
+13130,
+"Henry Walton, hacia 1839"
+],
+[
+436838,
+"Georges de La Tour"
+],
+[
+417614,
+"Franz Skarbina, 1888"
+],
+[
+436120,
+"Edgar Degas, 1857"
+],
+[
+436531,
+"Vincent van Gogh, 1885"
+],
+[
+438016,
+"Henri de Toulouse-Lautrec, hacia 1890"
+],
+[
+15044,
+"John Wood Dodge, 1835"
+],
+[
+436118,
+"Léonard Defrance"
+],
+[
+437159,
+"Berthe Morisot, hacia 1883"
+],
+[
+436861,
+"Andreas Altomonte, hacia 1748"
+],
+[
+437779,
+"David Teniers the Younger, hacia 1660"
+],
+[
+494772,
+"Georges Lemmen, 1901"
+],
+[
+437434,
+"Auguste Renoir, hacia 1888"
+],
+[
+436819,
+"Gustav Klimt, hacia 1912"
+],
+[
+437349,
+"Pierre Puvis de Chavannes, hacia 1867"
+],
+[
+17072,
+"Thomas Seir Cummings, 1842"
+],
+[
+334889,
+"Wolfgang Huber, 1522"
+],
+[
+438098,
+"James Tissot, 1872"
+],
+[
+436840,
+"Adélaïde Labille-Guiard, 1785"
+],
+[
+343302,
+"Adèle-Anaïs Toudouze, hacia 1860"
+],
+[
+437304,
+"Camille Pissarro, hacia 1891"
+],
+[
+350842,
+""
+],
+[
+366341,
+"Louis de Carmontelle, 1760"
+],
+[
+437838,
+"Henri de Toulouse-Lautrec, hacia 1889"
+],
+[
+438417,
+"Caspar David Friedrich, hacia 1825"
+]
+]
+}
+]
+},
+{
+"id": "artecuadros",
+"nombre": "Cuadros y escenas",
+"uno": "Cuadro",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+384824,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+387397,
+"hacia 1840"
+],
+[
+339102,
+"Harvey Ellis, 1898"
+],
+[
+386446,
+"hacia 1840"
+],
+[
+436134,
+"Edgar Degas, hacia 1877"
+],
+[
+385991,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+392420,
+""
+],
+[
+11147,
+"Winslow Homer, 1898"
+],
+[
+438415,
+"Ambrogio Bevilacqua"
+],
+[
+422249,
+"Allen & Ginter, 1887"
+],
+[
+422230,
+"Allen & Ginter, 1887"
+],
+[
+355643,
+""
+],
+[
+341201,
+"Walter Crane, hacia 1865"
+],
+[
+422244,
+"Allen & Ginter, 1887"
+],
+[
+407981,
+"George S. Harris & Sons, 1889"
+],
+[
+409849,
+"Allen & Ginter, 1888"
+],
+[
+440888,
+"Anton Dieffenbach, 1856"
+],
+[
+409851,
+"Allen & Ginter, 1888"
+],
+[
+438953,
+"Carl Rottmann, hacia 1841"
+],
+[
+387496,
+""
+],
+[
+392419,
+""
+],
+[
+409153,
+"Allen & Ginter, 1890"
+],
+[
+407074,
+"Allen & Ginter, 1889"
+],
+[
+411306,
+"Allen & Ginter, 1888"
+],
+[
+409889,
+"Allen & Ginter, 1888"
+],
+[
+10732,
+"Joseph H. Davis, 1834"
+],
+[
+385001,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+388313,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+345671,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+345666,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+371356,
+"Jean-Baptiste Regnault, 1798"
+],
+[
+384859,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+384785,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+380390,
+""
+],
+[
+459967,
+"Auguste Renoir, hacia 1880"
+],
+[
+12033,
+"John Singer Sargent, 1879"
+],
+[
+387395,
+"hacia 1840"
+],
+[
+387485,
+""
+],
+[
+339929,
+""
+],
+[
+506073,
+""
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+406916,
+"Allen & Ginter, 1887"
+],
+[
+386015,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+355504,
+""
+],
+[
+688472,
+"hacia 1878"
+],
+[
+406718,
+"Allen & Ginter, 1889"
+],
+[
+436913,
+"Lorenzo Monaco, hacia 1408"
+],
+[
+436448,
+"Paul Gauguin, hacia 1894"
+],
+[
+386448,
+"hacia 1840"
+],
+[
+406658,
+"Allen & Ginter, 1888"
+],
+[
+384819,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+409140,
+"Allen & Ginter, 1890"
+],
+[
+422257,
+"Allen & Ginter, 1887"
+],
+[
+422241,
+"Allen & Ginter, 1887"
+],
+[
+422260,
+"Allen & Ginter, 1887"
+],
+[
+387399,
+"hacia 1840"
+],
+[
+411315,
+"Allen & Ginter, 1888"
+],
+[
+247014,
+""
+],
+[
+409758,
+"George S. Harris & Sons, 1889"
+],
+[
+409128,
+"Allen & Ginter, 1890"
+],
+[
+409846,
+"Allen & Ginter, 1888"
+],
+[
+211316,
+""
+],
+[
+409837,
+"George S. Harris & Sons, 1888"
+],
+[
+12031,
+"John Singer Sargent, hacia 1905"
+],
+[
+422243,
+"Allen & Ginter, 1887"
+],
+[
+386451,
+"hacia 1840"
+],
+[
+358627,
+""
+],
+[
+12170,
+"John Singer Sargent, hacia 1901"
+],
+[
+409854,
+"Allen & Ginter, 1888"
+],
+[
+57022,
+"Nishimura Shigenobu"
+],
+[
+407066,
+"Allen & Ginter, 1889"
+],
+[
+409864,
+"Allen & Ginter, 1888"
+],
+[
+357871,
+"Eugène Cicéri, hacia 1830"
+],
+[
+411308,
+"Allen & Ginter, 1888"
+],
+[
+12066,
+"John Singer Sargent, 1917"
+],
+[
+437993,
+"Edgar Degas, 1881"
+],
+[
+406646,
+"Allen & Ginter, 1888"
+],
+[
+735375,
+"Thomas Rowlandson, 1784"
+],
+[
+11375,
+"John La Farge, 1887"
+],
+[
+355574,
+"William James Müller, 1844"
+],
+[
+12468,
+"John Singer Sargent, 1918"
+],
+[
+462872,
+"Alfred A. Bradbury"
+],
+[
+690954,
+"Adrien Emmanuel Marie, 1885"
+],
+[
+340794,
+"Tommaso Minardi, 1823"
+],
+[
+337864,
+"Berthe Morisot, 1885"
+],
+[
+739392,
+"Thomas Rowlandson, 1799"
+],
+[
+409844,
+"Allen & Ginter, 1888"
+],
+[
+211320,
+""
+],
+[
+362176,
+""
+],
+[
+355632,
+""
+],
+[
+365327,
+"William Wellings, hacia 1780"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+385500,
+"Jules-Edmond-Charles Lachaise, 1871"
+],
+[
+406879,
+"Allen & Ginter, 1887"
+],
+[
+406871,
+"Allen & Ginter, 1887"
+],
+[
+356530,
+"hacia 1880"
+],
+[
+355638,
+""
+],
+[
+406895,
+"Allen & Ginter, 1887"
+],
+[
+406905,
+"Allen & Ginter, 1887"
+],
+[
+406873,
+"Allen & Ginter, 1887"
+],
+[
+12078,
+"John Singer Sargent, 1917"
+],
+[
+406924,
+"Allen & Ginter, 1887"
+],
+[
+406894,
+"Allen & Ginter, 1887"
+],
+[
+406898,
+"Allen & Ginter, 1887"
+],
+[
+406625,
+"Allen & Ginter, 1888"
+],
+[
+436159,
+"Edgar Degas, hacia 1884"
+],
+[
+459728,
+"Henri-Edmond Cross, 1903"
+],
+[
+409154,
+"Allen & Ginter, 1890"
+],
+[
+78252,
+"1886"
+],
+[
+406886,
+"Allen & Ginter, 1887"
+],
+[
+384879,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+409174,
+"Allen & Ginter, 1890"
+],
+[
+406893,
+"Allen & Ginter, 1887"
+],
+[
+385995,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+409156,
+"Allen & Ginter, 1890"
+],
+[
+12041,
+"John Singer Sargent, hacia 1905"
+],
+[
+247015,
+""
+],
+[
+384829,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+384899,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+409138,
+"Allen & Ginter, 1890"
+],
+[
+436136,
+"Edgar Degas, hacia 1890"
+],
+[
+409127,
+"Allen & Ginter, 1890"
+],
+[
+384907,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+10042,
+"Edwin Austin Abbey, 1895"
+],
+[
+339935,
+""
+],
+[
+409137,
+"Allen & Ginter, 1890"
+],
+[
+503904,
+"Franz Casppar Hofer"
+],
+[
+385086,
+"Jules-Edmond-Charles Lachaise, 1867"
+],
+[
+436137,
+"Edgar Degas"
+],
+[
+461196,
+""
+],
+[
+409136,
+"Allen & Ginter, 1890"
+],
+[
+392421,
+""
+],
+[
+409896,
+"Allen & Ginter, 1888"
+],
+[
+409125,
+"Allen & Ginter, 1890"
+],
+[
+409151,
+"Allen & Ginter, 1890"
+],
+[
+345673,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+409092,
+"Allen & Ginter, 1890"
+],
+[
+406648,
+"Allen & Ginter, 1888"
+],
+[
+459117,
+"Georges Seurat, 1884"
+],
+[
+409877,
+"Allen & Ginter, 1888"
+],
+[
+341446,
+"Attilio Simonetti, hacia 1863"
+],
+[
+436151,
+"Edgar Degas, hacia 1882"
+],
+[
+12080,
+"John Singer Sargent, 1917"
+],
+[
+12726,
+"John Lewis Krimmel, hacia 1811"
+],
+[
+409838,
+"George S. Harris & Sons, 1888"
+],
+[
+321291,
+"Teotihuacan artist"
+],
+[
+392357,
+""
+],
+[
+385498,
+"Jules-Edmond-Charles Lachaise, hacia 1840"
+],
+[
+387495,
+"William Stephen Coleman, hacia 1904"
+],
+[
+362178,
+""
+],
+[
+388259,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+392117,
+"1808"
+],
+[
+385044,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+]
+]
+}
+]
+},
+{
+"id": "arteciudades",
+"nombre": "Ciudades y edificios",
+"uno": "Edificio",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+436553,
+"Goya"
+],
+[
+438949,
+"Constantin Hansen, 1838"
+],
+[
+341207,
+"Thomas Hartley Cromek, 1834"
+],
+[
+45427,
+"Tosa Mitsusada"
+],
+[
+12617,
+"John Rubens Smith, hacia 1817"
+],
+[
+421663,
+"John Sell Cotman, hacia 1824"
+],
+[
+385278,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+436579,
+"Jean-Baptiste Greuze, 1756"
+],
+[
+376884,
+"Henri Somm, hacia 1844"
+],
+[
+435872,
+"Paul Cézanne, hacia 1885"
+],
+[
+384794,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+385012,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+385034,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+436569,
+"François Marius Granet, hacia 1814"
+],
+[
+12308,
+"John Singer Sargent, 1895"
+],
+[
+459031,
+"Luca Carlevaris, hacia 1709"
+],
+[
+386014,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+392399,
+""
+],
+[
+390400,
+"hacia 1800"
+],
+[
+436936,
+"Alessandro Magnasco"
+],
+[
+385053,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+45211,
+""
+],
+[
+671066,
+"James Holland, hacia 1840"
+],
+[
+345645,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+353489,
+"Nicolas Pérignon the Elder"
+],
+[
+437352,
+"Pieter Jansz. Quast, hacia 1635"
+],
+[
+349451,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+364294,
+"hacia 1825"
+],
+[
+10868,
+"Sarah Fairchild, hacia 1845"
+],
+[
+385285,
+"Jules-Edmond-Charles Lachaise, hacia 1840"
+],
+[
+436221,
+"Jacob Duck, hacia 1632"
+],
+[
+341086,
+"John Sell Cotman, hacia 1808"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+385983,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+384814,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+357960,
+""
+],
+[
+50811,
+""
+],
+[
+386016,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+385003,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+384999,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+395499,
+"William Wyld, hacia 1840"
+],
+[
+345465,
+"Jules-Edmond-Charles Lachaise, 1867"
+],
+[
+437755,
+"Alfred Stevens, 1888"
+],
+[
+345446,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+436224,
+"Robert Charles Dudley, hacia 1866"
+],
+[
+72619,
+"hacia 1800"
+],
+[
+436149,
+"Edgar Degas, 1869"
+],
+[
+385026,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+390388,
+"hacia 1800"
+],
+[
+12167,
+"John Singer Sargent, 1918"
+],
+[
+345485,
+"Jules-Edmond-Charles Lachaise, 1867"
+],
+[
+12460,
+"John Singer Sargent, hacia 1903"
+],
+[
+384818,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+385984,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+436162,
+"Edgar Degas, hacia 1870"
+],
+[
+382499,
+"Fritz Meyer, 1856"
+],
+[
+393911,
+""
+],
+[
+12118,
+"John Singer Sargent, hacia 1907"
+],
+[
+362734,
+"Theodore Lebrun, 1819"
+],
+[
+386268,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+12435,
+"John Singer Sargent, hacia 1898"
+],
+[
+39669,
+""
+],
+[
+385007,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+390399,
+"hacia 1800"
+],
+[
+12854,
+"hacia 1817"
+],
+[
+387492,
+"W. Henry Pierson, 1865"
+],
+[
+11021,
+"William Stanley Haseltine, hacia 1882"
+],
+[
+345651,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+384939,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+45210,
+""
+],
+[
+337525,
+"Eugène-Louis Lami, 1851"
+],
+[
+345653,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+349408,
+"Jules-Edmond-Charles Lachaise, hacia 1880"
+],
+[
+438023,
+"Francesco Guardi, hacia 1765"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+385283,
+"Jules-Edmond-Charles Lachaise, hacia 1840"
+],
+[
+384880,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+385501,
+"Jules-Edmond-Charles Lachaise, hacia 1840"
+],
+[
+385281,
+"Jules-Edmond-Charles Lachaise, hacia 1840"
+],
+[
+385289,
+"Jules-Edmond-Charles Lachaise, hacia 1840"
+],
+[
+385282,
+"Jules-Edmond-Charles Lachaise, hacia 1840"
+],
+[
+387080,
+""
+],
+[
+459052,
+"Petrus Christus, 1449"
+],
+[
+345506,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+385048,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+485555,
+"Umberto Boccioni, 1914"
+],
+[
+384782,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+384948,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+406872,
+"Allen & Ginter, 1887"
+],
+[
+45594,
+"1750"
+],
+[
+384820,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+12059,
+"John Singer Sargent, 1912"
+],
+[
+384791,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+156269,
+""
+],
+[
+436482,
+"Jean-Léon Gérôme, 1874"
+],
+[
+384902,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+345014,
+"Carlo Ferrario, 1869"
+],
+[
+53428,
+""
+],
+[
+649703,
+"Gustav Kalhammer, 1911"
+],
+[
+385998,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+247016,
+""
+],
+[
+384878,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+384900,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+439065,
+"Eduard Gaertner, 1836"
+],
+[
+385284,
+"Jules-Edmond-Charles Lachaise, hacia 1840"
+],
+[
+343059,
+"Jules-Edmond-Charles Lachaise, 1870"
+],
+[
+386000,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+385038,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+345431,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+385499,
+"Jules-Edmond-Charles Lachaise, hacia 1840"
+],
+[
+435871,
+"Paul Cézanne, hacia 1885"
+],
+[
+435691,
+"Giovanni Boldini, 1873"
+],
+[
+345444,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+392390,
+""
+],
+[
+384997,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+384875,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+384941,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+671027,
+""
+],
+[
+385269,
+"Jules-Edmond-Charles Lachaise, hacia 1830"
+],
+[
+53551,
+""
+],
+[
+362106,
+"1857"
+],
+[
+385288,
+"Jules-Edmond-Charles Lachaise, hacia 1840"
+],
+[
+13399,
+"Henry Roderick Newman, 1905"
+],
+[
+390391,
+"hacia 1825"
+]
+]
+}
+]
+},
+{
+"id": "artesalones",
+"nombre": "Abanicos y salones",
+"uno": "Adorno",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+344027,
+"hacia 1770"
+],
+[
+386573,
+""
+],
+[
+386625,
+""
+],
+[
+640398,
+"Alexander Jackson Davis, 1865"
+],
+[
+386969,
+""
+],
+[
+386576,
+""
+],
+[
+386507,
+""
+],
+[
+387009,
+""
+],
+[
+363718,
+"Christopher Dresser, hacia 1883"
+],
+[
+345561,
+"Jules-Edmond-Charles Lachaise, hacia 1875"
+],
+[
+363553,
+"Freeman Gage Delamotte, hacia 1830"
+],
+[
+338692,
+"Alexander Jackson Davis, hacia 1838"
+],
+[
+392351,
+""
+],
+[
+386597,
+""
+],
+[
+169204,
+"hacia 1880"
+],
+[
+363521,
+"John Gregory Crace"
+],
+[
+339854,
+"Alexander Jackson Davis, hacia 1831"
+],
+[
+377640,
+"Eugène-Emmanuel Viollet-le-Duc, 1843"
+],
+[
+697501,
+"Alexander Jackson Davis, 1839"
+],
+[
+349093,
+"1898"
+],
+[
+107567,
+"Darlington, Runk & Co., 1886"
+],
+[
+387066,
+"hacia 1840"
+],
+[
+370118,
+"Alexander Jackson Davis, 1838"
+],
+[
+364345,
+""
+],
+[
+386881,
+""
+],
+[
+157985,
+"hacia 1865"
+],
+[
+386883,
+""
+],
+[
+363398,
+""
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+363725,
+"Christopher Dresser, hacia 1883"
+],
+[
+209670,
+"A. Rodien, hacia 1870"
+],
+[
+363730,
+"Christopher Dresser, hacia 1883"
+],
+[
+168290,
+""
+],
+[
+363719,
+"Christopher Dresser, hacia 1883"
+],
+[
+386577,
+""
+],
+[
+209515,
+"hacia 1782"
+],
+[
+363723,
+"Christopher Dresser, hacia 1883"
+],
+[
+156211,
+""
+],
+[
+345367,
+"Jules-Edmond-Charles Lachaise, hacia 1867"
+],
+[
+363345,
+"Sir Charles Barry"
+],
+[
+168287,
+"hacia 1820"
+],
+[
+386596,
+""
+],
+[
+394823,
+"Samuel Alcock & Company, hacia 1845"
+],
+[
+387008,
+""
+],
+[
+386749,
+"Richardson Ellson & Co., hacia 1880"
+],
+[
+386583,
+""
+],
+[
+386565,
+"hacia 1840"
+],
+[
+386972,
+""
+],
+[
+387007,
+""
+],
+[
+392380,
+""
+],
+[
+394825,
+"Samuel Alcock & Company, hacia 1845"
+],
+[
+363275,
+""
+],
+[
+386603,
+""
+],
+[
+386571,
+""
+],
+[
+394827,
+"Samuel Alcock & Company, hacia 1845"
+],
+[
+345678,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+386623,
+""
+],
+[
+386578,
+""
+],
+[
+363559,
+"Freeman Gage Delamotte, hacia 1830"
+],
+[
+343512,
+"Charles Percier, hacia 1783"
+],
+[
+386538,
+"1860"
+],
+[
+355635,
+""
+],
+[
+387015,
+""
+],
+[
+388730,
+""
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+363714,
+"Christopher Dresser, hacia 1883"
+],
+[
+395676,
+"Aimé Chenavard, hacia 1818"
+],
+[
+156572,
+""
+],
+[
+363558,
+"Freeman Gage Delamotte, hacia 1830"
+],
+[
+384763,
+""
+],
+[
+382723,
+"Joseph Ignaz Gurk"
+],
+[
+363729,
+"Christopher Dresser, hacia 1883"
+],
+[
+168784,
+"hacia 1830"
+],
+[
+156571,
+"hacia 1850"
+],
+[
+387258,
+"Freeman Gage Delamotte, hacia 1830"
+],
+[
+209552,
+"Fernando Coustellier y Vital, 1816"
+],
+[
+168776,
+"Eugene André, hacia 1840"
+],
+[
+168783,
+"hacia 1855"
+],
+[
+169604,
+"hacia 1790"
+],
+[
+363555,
+"Freeman Gage Delamotte, hacia 1830"
+],
+[
+345574,
+"Jules-Edmond-Charles Lachaise, hacia 1875"
+],
+[
+156565,
+"hacia 1855"
+],
+[
+168778,
+"hacia 1855"
+],
+[
+363529,
+"John Gregory Crace, hacia 1850"
+],
+[
+345564,
+"Jules-Edmond-Charles Lachaise, 1875"
+],
+[
+156568,
+"hacia 1855"
+],
+[
+168289,
+"hacia 1860"
+],
+[
+386929,
+""
+],
+[
+386586,
+""
+],
+[
+156806,
+"Robert Delamotte, hacia 1790"
+],
+[
+349473,
+"Jules-Edmond-Charles Lachaise, hacia 1875"
+],
+[
+343352,
+"Jean François Bony, hacia 1780"
+],
+[
+363567,
+"Freeman Gage Delamotte, hacia 1830"
+],
+[
+343453,
+"Jean Jacques Lagrenée, hacia 1780"
+],
+[
+386726,
+"hacia 1870"
+],
+[
+170565,
+""
+],
+[
+363727,
+"Christopher Dresser, hacia 1883"
+],
+[
+157041,
+"Donaldson Brothers, 1880"
+],
+[
+387259,
+"Freeman Gage Delamotte, hacia 1830"
+],
+[
+392385,
+""
+],
+[
+209867,
+"hacia 1779"
+],
+[
+651671,
+"Martin Engelbrecht, hacia 1730"
+],
+[
+349446,
+"Jules-Edmond-Charles Lachaise, hacia 1875"
+],
+[
+363346,
+"Sir Charles Barry"
+],
+[
+363556,
+"Freeman Gage Delamotte, hacia 1830"
+],
+[
+386728,
+""
+],
+[
+168723,
+"hacia 1800"
+],
+[
+412807,
+"Jörg Rurfinger"
+]
+]
+}
+]
+},
+{
+"id": "artesacro",
+"nombre": "Arte religioso",
+"uno": "Pintura religiosa",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+435706,
+"Bonifacio de' Pitati"
+],
+[
+436506,
+"Giovanni da Milano, hacia 1365"
+],
+[
+435727,
+"Giuseppe Bottani"
+],
+[
+437824,
+"Titian, hacia 1508"
+],
+[
+459001,
+"Botticelli, hacia 1490"
+],
+[
+437423,
+"Guido Reni, 1627"
+],
+[
+438434,
+"Jean Auguste Dominique Ingres, 1852"
+],
+[
+422594,
+"Allen & Ginter, 1886"
+],
+[
+437061,
+"Hans Memling, hacia 1480"
+],
+[
+435682,
+"Boccaccio Boccaccino, hacia 1506"
+],
+[
+436510,
+"Giovanni di Paolo, hacia 1445"
+],
+[
+422607,
+"Allen & Ginter, 1886"
+],
+[
+459065,
+"Master of the Female Half-Lengths, hacia 1525"
+],
+[
+459136,
+"Simone Martini, hacia 1326"
+],
+[
+436751,
+""
+],
+[
+437612,
+"Sassetta, hacia 1445"
+],
+[
+436503,
+"Luca Giordano, 1701"
+],
+[
+702752,
+"Benedetto Luti, hacia 1715"
+],
+[
+435576,
+"Fra Angelico, hacia 1425"
+],
+[
+435763,
+"Dieric Bouts"
+],
+[
+435602,
+"Donato de' Bardi, hacia 1425"
+],
+[
+437249,
+"Paolo Veneziano, hacia 1350"
+],
+[
+435641,
+"Giovanni Bellini"
+],
+[
+437004,
+"Master of Eggenburg, hacia 1490"
+],
+[
+470875,
+"Domingo Ram"
+],
+[
+435917,
+"Marcellus Coffermans, hacia 1550"
+],
+[
+437674,
+"Luca Signorelli, hacia 1505"
+],
+[
+437815,
+"Giovanni Domenico Tiepolo"
+],
+[
+437011,
+"Master of the Lanckoronski Annunciation"
+],
+[
+435859,
+"Catena, 1520"
+],
+[
+438387,
+"Scarsellino, hacia 1609"
+],
+[
+437542,
+"Peter Paul Rubens"
+],
+[
+437231,
+"L'Ortolano"
+],
+[
+437819,
+"Jacopo Tintoretto, 1577"
+],
+[
+436494,
+"Ridolfo Ghirlandaio"
+],
+[
+458994,
+"Benvenuto di Giovanni, hacia 1475"
+],
+[
+459046,
+"Master of Saint Francis, hacia 1272"
+],
+[
+435765,
+"Dieric Bouts, hacia 1475"
+],
+[
+436101,
+"Gerard David, hacia 1512"
+],
+[
+437490,
+"Hans Memling, hacia 1465"
+],
+[
+436504,
+"Giotto di Bondone, hacia 1320"
+],
+[
+437455,
+"Jusepe de Ribera, 1648"
+],
+[
+436892,
+"Filippino Lippi, hacia 1483"
+],
+[
+459088,
+"El Greco, hacia 1610"
+],
+[
+437609,
+"Andrea del Sarto, hacia 1528"
+],
+[
+459016,
+"Botticelli, hacia 1490"
+],
+[
+459007,
+"Lorenzo Monaco, hacia 1406"
+],
+[
+470600,
+"Bartolo di Fredi, 1374"
+],
+[
+437971,
+"Francisco de Zurbarán, hacia 1632"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+435644,
+"Giovanni Bellini, hacia 1510"
+],
+[
+437023,
+"Master of Varlungo"
+],
+[
+459023,
+"Giovanni Bellini, hacia 1465"
+],
+[
+436984,
+"Quinten Massys, 1526"
+],
+[
+479791,
+"hacia 1340"
+],
+[
+437033,
+"hacia 1480"
+],
+[
+436895,
+"Fra Filippo Lippi, hacia 1440"
+],
+[
+437646,
+"Sebastiano del Piombo"
+],
+[
+458955,
+"Lippo Memmi"
+],
+[
+437372,
+"Raphael, hacia 1504"
+],
+[
+437276,
+"Pesellino"
+],
+[
+437724,
+""
+],
+[
+436100,
+"Gerard David"
+],
+[
+435730,
+"Botticelli"
+],
+[
+435668,
+"Bicci di Lorenzo, hacia 1433"
+],
+[
+470921,
+"Domingo Ram, hacia 1464"
+],
+[
+459076,
+"hacia 1470"
+],
+[
+436908,
+"Pietro Lorenzetti, hacia 1342"
+],
+[
+422622,
+"Allen & Ginter, 1886"
+],
+[
+437509,
+"Cosimo Rosselli"
+],
+[
+436966,
+"Andrea Mantegna, 1450"
+],
+[
+435638,
+"Jean Bellegambe, hacia 1511"
+],
+[
+435733,
+"Francesco Botticini, hacia 1493"
+],
+[
+470873,
+"Domingo Ram, hacia 1464"
+],
+[
+437199,
+""
+],
+[
+436781,
+"Jan Joest of Kalkar"
+],
+[
+437607,
+"Carlo Saraceni, hacia 1598"
+],
+[
+459056,
+"Master of the Saint Ursula Legend, hacia 1479"
+],
+[
+437014,
+"Master G.Z., hacia 1420"
+],
+[
+436567,
+"Francesco Granacci, hacia 1506"
+],
+[
+435764,
+"Hans Traut"
+],
+[
+459009,
+"Bicci di Lorenzo, hacia 1433"
+],
+[
+435600,
+"Hans Baldung, hacia 1511"
+],
+[
+437368,
+"Raffaellino del Garbo, hacia 1490"
+],
+[
+436300,
+"Defendente Ferrari"
+],
+[
+436797,
+"Joos van Cleve, hacia 1525"
+],
+[
+437337,
+"hacia 1495"
+],
+[
+436791,
+"Joos van Cleve, hacia 1525"
+],
+[
+435578,
+"Zanobi Strozzi, hacia 1433"
+],
+[
+422629,
+"Allen & Ginter, 1886"
+],
+[
+422589,
+"Allen & Ginter, 1886"
+],
+[
+460151,
+"Segna di Buonaventura, hacia 1315"
+],
+[
+458976,
+"Giovanni di Paolo, hacia 1455"
+],
+[
+435863,
+"Cenni di Francesco di Ser Cenni, hacia 1380"
+],
+[
+437298,
+"Alvaro Pirez, hacia 1405"
+],
+[
+435572,
+"Miguel Alcañiz, hacia 1408"
+],
+[
+435619,
+"Bartolomeo di Tommaso, hacia 1445"
+],
+[
+471924,
+"Friedrich Walther, hacia 1430"
+],
+[
+422628,
+"Allen & Ginter, 1886"
+],
+[
+436523,
+"Hugo van der Goes"
+],
+[
+436801,
+"Juan de Flandes, hacia 1497"
+],
+[
+439120,
+"Pierre Hubert Subleyras, 1746"
+],
+[
+436835,
+"Hans Süss von Kulmbach, 1513"
+],
+[
+436514,
+"Giovanni di Paolo, hacia 1470"
+],
+[
+437229,
+"Bernard van Orley, hacia 1518"
+],
+[
+435853,
+"Annibale Carracci, 1595"
+],
+[
+459025,
+"Nicola di Maestro Antonio d'Ancona, hacia 1485"
+],
+[
+459055,
+"Hans Memling, hacia 1480"
+],
+[
+458978,
+"Giovanni di Paolo, hacia 1455"
+],
+[
+436051,
+"Carlo Crivelli, 1472"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+435878,
+"Paul Cézanne, hacia 1902"
+],
+[
+438821,
+"Paul Gauguin, 1891"
+],
+[
+437214,
+""
+],
+[
+436099,
+"Gerard David, hacia 1510"
+],
+[
+459053,
+"Hans Memling"
+],
+[
+437578,
+""
+],
+[
+436487,
+"Davide Ghirlandaio, hacia 1479"
+],
+[
+435828,
+""
+],
+[
+463551,
+""
+],
+[
+334087,
+"Henri-Edmond Cross, hacia 1904"
+],
+[
+470874,
+"Domingo Ram, hacia 1464"
+],
+[
+363560,
+"Freeman Gage Delamotte, hacia 1830"
+],
+[
+437202,
+""
+],
+[
+470878,
+"Domingo Ram"
+],
+[
+458971,
+"Giovanni di Paolo, 1445"
+],
+[
+384828,
+"Jules-Edmond-Charles Lachaise"
+],
+[
+436572,
+"El Greco, hacia 1570"
+],
+[
+459733,
+"Henri-Edmond Cross, 1908"
+],
+[
+380405,
+"Felix Meyer"
+],
+[
+458956,
+"Bartolo di Fredi, hacia 1390"
+],
+[
+436509,
+"Giovanni di Paolo, hacia 1460"
+],
+[
+437213,
+"hacia 1515"
+],
+[
+436056,
+"Vittore Crivelli, hacia 1481"
+],
+[
+437602,
+"Sano di Pietro, hacia 1470"
+],
+[
+437489,
+"Juan de Flandes, hacia 1496"
+],
+[
+470304,
+"Robert Campin, hacia 1427"
+],
+[
+470877,
+"Domingo Ram"
+],
+[
+469892,
+"hacia 1360"
+],
+[
+436723,
+"Adriaen Isenbrant, 1521"
+],
+[
+422625,
+"Allen & Ginter, 1886"
+],
+[
+459058,
+"Master of Frankfurt, hacia 1496"
+],
+[
+458961,
+"Niccolò di Buonaccorso, hacia 1380"
+],
+[
+436568,
+"Francesco Granacci, hacia 1506"
+],
+[
+471455,
+"Master of the Burg Weiler Altarpiece, hacia 1470"
+],
+[
+459131,
+"Ugolino da Siena, hacia 1325"
+],
+[
+459133,
+"hacia 1340"
+],
+[
+436512,
+"Giovanni di Paolo, 1445"
+],
+[
+435656,
+"Bergognone, hacia 1510"
+],
+[
+437018,
+"Master of Monte Oliveto, hacia 1320"
+],
+[
+436035,
+"hacia 1545"
+],
+[
+416710,
+"Hans Baldung, 1511"
+],
+[
+459020,
+"Lorenzo Veneziano, hacia 1360"
+],
+[
+437722,
+""
+],
+[
+471425,
+""
+],
+[
+337751,
+"Wolfgang, hacia 1470"
+],
+[
+437021,
+"Master of the Orcagnesque Misericordia"
+],
+[
+459000,
+"Maestro Daddesco, hacia 1320"
+],
+[
+459004,
+"Spinello Aretino, hacia 1384"
+],
+[
+438761,
+"hacia 1440"
+],
+[
+471903,
+"Master of Saint Augustine, hacia 1490"
+],
+[
+319625,
+"Northern Highlands artist"
+],
+[
+459006,
+"Jacopo di Cione, hacia 1365"
+],
+[
+20495,
+"Anna Matilda Curtis, 1820"
+],
+[
+416719,
+"Hans Baldung, 1512"
+],
+[
+436513,
+"Giovanni di Paolo, hacia 1435"
+],
+[
+436299,
+"Giovanni di Tano Fei, 1394"
+],
+[
+458977,
+"Giovanni di Paolo, hacia 1455"
+],
+[
+437029,
+"Master of the Saint Godelieve Legend"
+],
+[
+436767,
+"Franceschino Zavattari"
+],
+[
+436511,
+"Giovanni di Paolo"
+],
+[
+437054,
+"Hans Memling"
+],
+[
+463180,
+"hacia 1450"
+],
+[
+437743,
+""
+],
+[
+437675,
+"Simone Martini, hacia 1326"
+],
+[
+382435,
+""
+],
+[
+363572,
+"Freeman Gage Delamotte, hacia 1830"
+],
+[
+435848,
+"Fra Carnevale, 1467"
+],
+[
+343345,
+"Emile-Charles Wattier"
+],
+[
+458963,
+"Paolo di Giovanni Fei"
+],
+[
+435607,
+"Giovanni Baronzio"
+],
+[
+437821,
+"Jacopo Tintoretto, hacia 1545"
+],
+[
+436515,
+"Giovanni di Paolo, hacia 1435"
+],
+[
+459257,
+"Pietro di Giovanni d'Ambrogio"
+],
+[
+416721,
+"Hans Baldung, 1512"
+]
+]
+}
+]
+},
+{
+"id": "artevidriera",
+"nombre": "Vidrieras",
+"uno": "Vidriera",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+466065,
+""
+],
+[
+478774,
+"hacia 1517"
+],
+[
+476524,
+"hacia 1505"
+],
+[
+472146,
+"hacia 1325"
+],
+[
+469848,
+"hacia 1500"
+],
+[
+471184,
+""
+],
+[
+469938,
+"hacia 1320"
+],
+[
+471875,
+"hacia 1340"
+],
+[
+193345,
+"Valentin Bousch, 1533"
+],
+[
+471181,
+"hacia 1235"
+],
+[
+471870,
+"hacia 1340"
+],
+[
+473277,
+"hacia 1260"
+],
+[
+471123,
+"hacia 1520"
+],
+[
+469899,
+"hacia 1480"
+],
+[
+469853,
+"hacia 1500"
+],
+[
+191738,
+"hacia 1525"
+],
+[
+469850,
+"hacia 1520"
+],
+[
+190617,
+"hacia 1510"
+],
+[
+466592,
+"hacia 1190"
+],
+[
+463494,
+"hacia 1490"
+],
+[
+189182,
+"hacia 1520"
+],
+[
+466268,
+"hacia 1264"
+],
+[
+190556,
+"1552"
+],
+[
+466352,
+"Jan van Diependale"
+],
+[
+472180,
+"hacia 1490"
+],
+[
+199493,
+"Jan Rombouts, hacia 1525"
+],
+[
+198995,
+"Jan Rombouts, hacia 1505"
+],
+[
+198993,
+"hacia 1525"
+],
+[
+471102,
+"hacia 1515"
+],
+[
+471213,
+"hacia 1504"
+],
+[
+463646,
+"hacia 1260"
+],
+[
+469878,
+"hacia 1510"
+],
+[
+467633,
+"hacia 1440"
+],
+[
+191950,
+"Dirck Vellert, hacia 1520"
+],
+[
+466355,
+"hacia 1320"
+],
+[
+193343,
+"Valentin Bousch, 1532"
+],
+[
+466354,
+""
+],
+[
+206901,
+"hacia 1520"
+],
+[
+471211,
+"hacia 1510"
+],
+[
+471094,
+"hacia 1520"
+],
+[
+469852,
+"hacia 1515"
+],
+[
+196340,
+"1538"
+],
+[
+471107,
+"hacia 1500"
+],
+[
+471125,
+"hacia 1525"
+],
+[
+471097,
+"Albrecht Dürer, hacia 1505"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+471988,
+"hacia 1245"
+],
+[
+471218,
+"hacia 1245"
+],
+[
+477363,
+"hacia 1290"
+],
+[
+471987,
+"hacia 1245"
+],
+[
+471220,
+"hacia 1245"
+],
+[
+471219,
+"hacia 1245"
+],
+[
+471881,
+"hacia 1340"
+],
+[
+476318,
+"hacia 1290"
+],
+[
+472167,
+"hacia 1390"
+],
+[
+477362,
+"hacia 1290"
+],
+[
+472161,
+"hacia 1390"
+],
+[
+470136,
+"Circle of Peter Hemmel von Andlau, hacia 1480"
+],
+[
+471217,
+"hacia 1245"
+],
+[
+471933,
+"hacia 1340"
+],
+[
+463648,
+"1444"
+],
+[
+471054,
+"hacia 1410"
+],
+[
+195778,
+"hacia 1530"
+],
+[
+199489,
+"Jan Rombouts, hacia 1525"
+],
+[
+463582,
+""
+],
+[
+471058,
+"1518"
+],
+[
+476434,
+"hacia 1510"
+],
+[
+466593,
+"hacia 1190"
+],
+[
+197196,
+"Muller"
+],
+[
+471216,
+"hacia 1504"
+],
+[
+209292,
+"Sir Edward Burne-Jones, 1863"
+],
+[
+463965,
+"Jacob Cornelisz van Oostsanen"
+],
+[
+466634,
+"hacia 1245"
+],
+[
+193429,
+"Jan Rombouts, hacia 1520"
+],
+[
+472388,
+"1390"
+],
+[
+199490,
+"Jan Rombouts, hacia 1525"
+],
+[
+468037,
+"hacia 1500"
+],
+[
+193424,
+""
+],
+[
+198990,
+"Hans Wertinger, 1528"
+],
+[
+478972,
+"Friedrich Brunner, hacia 1497"
+],
+[
+467909,
+"hacia 1500"
+],
+[
+467920,
+"hacia 1500"
+],
+[
+210190,
+"Hans Wertinger, 1528"
+],
+[
+471962,
+"hacia 1500"
+],
+[
+201407,
+"Pieter Coecke van Aelst, hacia 1535"
+],
+[
+463649,
+""
+],
+[
+190557,
+"1552"
+],
+[
+191953,
+"Jan Swart van Groningen, hacia 1535"
+],
+[
+471182,
+"hacia 1235"
+],
+[
+210197,
+"1532"
+],
+[
+199486,
+"Jan Rombouts, hacia 1525"
+],
+[
+471118,
+"hacia 1530"
+],
+[
+471896,
+"hacia 1450"
+],
+[
+210199,
+"1532"
+],
+[
+471960,
+"hacia 1510"
+],
+[
+198986,
+"1532"
+],
+[
+471083,
+"hacia 1475"
+],
+[
+467632,
+"hacia 1440"
+],
+[
+199483,
+"Jan Rombouts, hacia 1520"
+],
+[
+467921,
+"hacia 1500"
+],
+[
+467922,
+"hacia 1500"
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+469947,
+"hacia 1290"
+],
+[
+472164,
+"hacia 1390"
+],
+[
+471880,
+"hacia 1340"
+],
+[
+471938,
+"hacia 1340"
+],
+[
+471954,
+"hacia 1340"
+],
+[
+472158,
+"hacia 1390"
+],
+[
+471941,
+"hacia 1340"
+],
+[
+471879,
+"hacia 1340"
+],
+[
+465991,
+"hacia 1170"
+],
+[
+472163,
+"hacia 1390"
+],
+[
+469857,
+"hacia 1200"
+],
+[
+471932,
+"hacia 1340"
+],
+[
+471931,
+"hacia 1340"
+],
+[
+471940,
+"hacia 1340"
+],
+[
+479734,
+"Leonhard Beck, 1519"
+],
+[
+471190,
+"hacia 1390"
+],
+[
+472162,
+"hacia 1390"
+],
+[
+472166,
+"hacia 1390"
+],
+[
+472156,
+"hacia 1390"
+],
+[
+195341,
+"1560"
+],
+[
+471939,
+"hacia 1340"
+],
+[
+471891,
+"hacia 1265"
+],
+[
+469959,
+"hacia 1390"
+],
+[
+471886,
+"hacia 1320"
+],
+[
+472165,
+"hacia 1390"
+],
+[
+463974,
+""
+],
+[
+202331,
+"Master of Saint Severin, 1535"
+],
+[
+471878,
+"hacia 1340"
+],
+[
+471937,
+"hacia 1340"
+],
+[
+463689,
+"hacia 1195"
+],
+[
+472155,
+"hacia 1390"
+],
+[
+469986,
+"Circle of Peter Hemmel von Andlau, hacia 1480"
+],
+[
+466292,
+"Circle of Peter Hemmel von Andlau, 1507"
+],
+[
+472854,
+"Lukas Zeiner, hacia 1500"
+],
+[
+467938,
+""
+],
+[
+475385,
+"hacia 1460"
+],
+[
+466635,
+"hacia 1245"
+],
+[
+466841,
+"hacia 1315"
+],
+[
+471060,
+"hacia 1350"
+],
+[
+467933,
+"hacia 1430"
+],
+[
+472159,
+"hacia 1390"
+],
+[
+478997,
+"Friedrich Brunner, hacia 1497"
+],
+[
+471030,
+"hacia 1325"
+],
+[
+471887,
+"hacia 1265"
+],
+[
+469856,
+"hacia 1200"
+],
+[
+209418,
+"1529"
+],
+[
+199491,
+"hacia 1525"
+],
+[
+198996,
+"hacia 1525"
+],
+[
+479000,
+"Rémois Atelier, hacia 1175"
+],
+[
+467939,
+""
+],
+[
+468036,
+"hacia 1500"
+],
+[
+471893,
+"hacia 1265"
+],
+[
+202330,
+"1535"
+],
+[
+466633,
+"hacia 1180"
+],
+[
+463966,
+"Jacob Cornelisz van Oostsanen"
+],
+[
+471029,
+"hacia 1325"
+],
+[
+471324,
+""
+],
+[
+467838,
+"hacia 1505"
+],
+[
+471197,
+"hacia 1265"
+],
+[
+197197,
+"Muller"
+],
+[
+466282,
+"hacia 1390"
+],
+[
+470299,
+"hacia 1320"
+],
+[
+469957,
+"hacia 1240"
+],
+[
+201377,
+"1618"
+],
+[
+469999,
+"hacia 1270"
+],
+[
+469865,
+"hacia 1320"
+],
+[
+471055,
+"hacia 1410"
+]
+]
+}
+]
+},
+{
+"id": "arteazulejo",
+"nombre": "Azulejos",
+"uno": "Azulejo",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+452792,
+""
+],
+[
+452817,
+""
+],
+[
+551606,
+"hacia 1386"
+],
+[
+445272,
+""
+],
+[
+14943,
+"hacia 1725"
+],
+[
+194426,
+"Masséot Abaquesne, hacia 1557"
+],
+[
+14207,
+"J. and J. G. Low Art Tile Works, hacia 1882"
+],
+[
+447256,
+""
+],
+[
+39583,
+"hacia 1412"
+],
+[
+446971,
+"hacia 1442"
+],
+[
+668678,
+""
+],
+[
+194421,
+"Pierre Chapelle I, hacia 1706"
+],
+[
+187938,
+""
+],
+[
+469936,
+""
+],
+[
+477238,
+"hacia 1450"
+],
+[
+13798,
+"hacia 1725"
+],
+[
+187913,
+""
+],
+[
+453997,
+""
+],
+[
+551607,
+"hacia 1386"
+],
+[
+469982,
+""
+],
+[
+451859,
+""
+],
+[
+463184,
+""
+],
+[
+445274,
+""
+],
+[
+452705,
+""
+],
+[
+452854,
+"hacia 1545"
+],
+[
+187943,
+""
+],
+[
+448198,
+""
+],
+[
+453211,
+"hacia 1322"
+],
+[
+467572,
+"hacia 1475"
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+551605,
+"hacia 1386"
+],
+[
+558335,
+"hacia 1550"
+],
+[
+238925,
+"hacia 1617"
+],
+[
+447248,
+""
+],
+[
+451746,
+""
+],
+[
+451739,
+""
+],
+[
+14326,
+"hacia 1891"
+],
+[
+469966,
+""
+],
+[
+453400,
+""
+],
+[
+187932,
+""
+],
+[
+668681,
+""
+],
+[
+668683,
+""
+],
+[
+44111,
+""
+],
+[
+187939,
+""
+],
+[
+187907,
+""
+],
+[
+452774,
+""
+],
+[
+469872,
+""
+],
+[
+187900,
+""
+],
+[
+8523,
+"J. and J. G. Low Art Tile Works, hacia 1882"
+],
+[
+444897,
+"hacia 1578"
+],
+[
+447142,
+""
+],
+[
+453196,
+""
+],
+[
+469873,
+""
+],
+[
+197345,
+""
+],
+[
+13735,
+"hacia 1725"
+],
+[
+668680,
+""
+],
+[
+8524,
+"J. and J. G. Low Art Tile Works, hacia 1882"
+],
+[
+8535,
+"J. and J. G. Low Art Tile Works, hacia 1882"
+],
+[
+194425,
+"Masséot Abaquesne, hacia 1549"
+],
+[
+237752,
+"Castelli"
+],
+[
+450360,
+""
+],
+[
+469967,
+""
+],
+[
+469876,
+""
+],
+[
+469875,
+""
+],
+[
+450445,
+""
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+238924,
+"hacia 1617"
+],
+[
+453346,
+""
+],
+[
+445953,
+"Hasan ibn `Ali ibn Ahmad  Babavaih"
+],
+[
+453563,
+"1421"
+],
+[
+445001,
+""
+],
+[
+455081,
+""
+],
+[
+187926,
+""
+],
+[
+448445,
+""
+],
+[
+448392,
+"Nusrat al-Din  Muhammad, hacia 1455"
+],
+[
+457791,
+"Osman Ibn Mehmed, hacia 1720"
+],
+[
+447604,
+""
+],
+[
+451476,
+""
+],
+[
+467581,
+""
+],
+[
+444997,
+""
+],
+[
+187925,
+""
+],
+[
+444949,
+""
+],
+[
+187935,
+""
+],
+[
+187919,
+""
+],
+[
+187942,
+""
+],
+[
+8529,
+"J. and J. G. Low Art Tile Works, hacia 1882"
+],
+[
+469981,
+""
+],
+[
+187940,
+""
+],
+[
+187936,
+""
+],
+[
+451475,
+""
+],
+[
+444998,
+""
+],
+[
+469965,
+""
+],
+[
+455082,
+"hacia 1640"
+],
+[
+447608,
+""
+],
+[
+189290,
+""
+],
+[
+469937,
+""
+],
+[
+452379,
+""
+],
+[
+237753,
+"Castelli"
+],
+[
+194424,
+"hacia 1660"
+],
+[
+237755,
+"Castelli"
+],
+[
+444901,
+""
+],
+[
+447623,
+""
+],
+[
+8526,
+"J. and J. G. Low Art Tile Works, hacia 1882"
+],
+[
+444462,
+""
+],
+[
+237754,
+"Castelli"
+],
+[
+469874,
+""
+],
+[
+445002,
+""
+],
+[
+448428,
+""
+],
+[
+467361,
+""
+],
+[
+469935,
+""
+]
+]
+}
+]
+},
+{
+"id": "artetelas",
+"nombre": "Telas, tapices y bordados",
+"uno": "Tela",
+"lotes": [
+{
+"q": 0,
+"obras": [
+[
+461388,
+""
+],
+[
+158136,
+""
+],
+[
+158396,
+""
+],
+[
+213475,
+""
+],
+[
+229953,
+""
+],
+[
+229451,
+""
+],
+[
+223635,
+""
+],
+[
+229859,
+""
+],
+[
+460796,
+""
+],
+[
+228740,
+""
+],
+[
+229584,
+"Beauvais, hacia 1786"
+],
+[
+461515,
+""
+],
+[
+463041,
+""
+],
+[
+230684,
+"Beauvais, hacia 1735"
+],
+[
+228742,
+""
+],
+[
+227385,
+""
+],
+[
+461582,
+""
+],
+[
+227919,
+""
+],
+[
+229381,
+"William Morris, hacia 1875"
+],
+[
+13737,
+"hacia 1845"
+],
+[
+44079,
+""
+],
+[
+468566,
+""
+],
+[
+157931,
+""
+],
+[
+466694,
+""
+],
+[
+445817,
+""
+],
+[
+468474,
+""
+],
+[
+461580,
+""
+],
+[
+68542,
+""
+],
+[
+228292,
+""
+],
+[
+460792,
+"hacia 1430"
+],
+[
+228312,
+"L. Matthews, 1853"
+],
+[
+226349,
+"Philippe de Lasalle, hacia 1770"
+],
+[
+42122,
+""
+],
+[
+450482,
+""
+],
+[
+466120,
+""
+],
+[
+468239,
+"hacia 1430"
+],
+[
+39595,
+""
+],
+[
+229095,
+"Beauvais, hacia 1734"
+],
+[
+229586,
+"Beauvais, hacia 1786"
+],
+[
+227442,
+"hacia 1860"
+],
+[
+222111,
+"hacia 1725"
+],
+[
+448216,
+""
+],
+[
+320605,
+"1861"
+],
+[
+70098,
+""
+],
+[
+228077,
+"Diaconieweeshuis, Amsterdam, 1797"
+],
+[
+227540,
+""
+],
+[
+448373,
+""
+],
+[
+229054,
+""
+],
+[
+232288,
+"Jean-Baptiste Oudry, hacia 1754"
+],
+[
+229498,
+""
+]
+]
+},
+{
+"q": 1,
+"obras": [
+[
+466187,
+"hacia 1465"
+],
+[
+226509,
+"hacia 1735"
+],
+[
+69551,
+""
+],
+[
+72039,
+""
+],
+[
+76612,
+""
+],
+[
+62477,
+""
+],
+[
+58896,
+""
+],
+[
+229008,
+"hacia 1700"
+],
+[
+468433,
+"hacia 1540"
+],
+[
+76592,
+""
+],
+[
+229494,
+"1788"
+],
+[
+468375,
+"hacia 1550"
+],
+[
+468079,
+"hacia 1400"
+],
+[
+227441,
+""
+],
+[
+222201,
+"1816"
+],
+[
+68313,
+""
+],
+[
+42116,
+""
+],
+[
+229497,
+"hacia 1820"
+],
+[
+227559,
+""
+],
+[
+230686,
+"Beauvais, hacia 1735"
+],
+[
+229492,
+"hacia 1830"
+],
+[
+468565,
+""
+],
+[
+463187,
+"hacia 1440"
+],
+[
+229777,
+""
+],
+[
+468564,
+""
+],
+[
+69082,
+""
+],
+[
+459205,
+"Bernard van Orley, hacia 1525"
+],
+[
+203903,
+"1601"
+],
+[
+307975,
+""
+],
+[
+463189,
+"hacia 1440"
+],
+[
+158365,
+""
+],
+[
+468106,
+"hacia 1410"
+],
+[
+213099,
+""
+],
+[
+227520,
+""
+],
+[
+452598,
+""
+],
+[
+466660,
+"hacia 1330"
+],
+[
+158374,
+""
+],
+[
+53703,
+""
+],
+[
+227026,
+"Manufacture Nationale des Gobelins, hacia 1535"
+],
+[
+444303,
+""
+],
+[
+226516,
+""
+],
+[
+229763,
+"hacia 1550"
+],
+[
+39730,
+""
+],
+[
+226933,
+"Manufacture Nationale des Gobelins, hacia 1788"
+],
+[
+229691,
+""
+],
+[
+468626,
+""
+],
+[
+461406,
+""
+],
+[
+221533,
+"hacia 1785"
+],
+[
+158382,
+""
+],
+[
+467528,
+"hacia 1400"
+],
+[
+227208,
+""
+],
+[
+219367,
+"Albrecht Dürer, 1592"
+],
+[
+468233,
+"hacia 1400"
+],
+[
+229018,
+""
+],
+[
+226800,
+"Urbanus Leyniers, hacia 1712"
+],
+[
+219525,
+"hacia 1825"
+],
+[
+229298,
+"Bromley Hall Printworks, hacia 1765"
+],
+[
+173424,
+"hacia 1840"
+],
+[
+461510,
+""
+],
+[
+224465,
+"Oberkampf Manufactory, hacia 1785"
+],
+[
+229248,
+""
+],
+[
+158381,
+""
+]
+]
+},
+{
+"q": 2,
+"obras": [
+[
+68891,
+""
+],
+[
+70080,
+""
+],
+[
+44102,
+""
+],
+[
+460810,
+""
+],
+[
+467768,
+"hacia 1500"
+],
+[
+230011,
+"hacia 1502"
+],
+[
+60513,
+""
+],
+[
+479495,
+"hacia 1400"
+],
+[
+227058,
+""
+],
+[
+227290,
+"hacia 1850"
+],
+[
+461561,
+""
+],
+[
+212627,
+"San Michele, hacia 1689"
+],
+[
+467828,
+"hacia 1500"
+],
+[
+448207,
+""
+],
+[
+467767,
+"hacia 1500"
+],
+[
+446646,
+"hacia 1650"
+],
+[
+65017,
+""
+],
+[
+227300,
+""
+],
+[
+229569,
+"Beauvais, hacia 1688"
+],
+[
+50490,
+""
+],
+[
+465950,
+"hacia 1460"
+],
+[
+214318,
+""
+],
+[
+210785,
+"hacia 1885"
+],
+[
+229150,
+""
+],
+[
+229491,
+"hacia 1820"
+],
+[
+468533,
+"hacia 1500"
+],
+[
+463188,
+"hacia 1440"
+],
+[
+468694,
+"hacia 1500"
+],
+[
+213188,
+""
+],
+[
+468153,
+"hacia 1350"
+],
+[
+173430,
+"hacia 1840"
+],
+[
+226339,
+"Oberkampf Manufactory"
+],
+[
+216445,
+""
+],
+[
+467642,
+"hacia 1495"
+],
+[
+226598,
+"hacia 1600"
+],
+[
+219975,
+"hacia 1710"
+],
+[
+445994,
+""
+],
+[
+229025,
+""
+],
+[
+223107,
+""
+],
+[
+466096,
+""
+],
+[
+222291,
+"hacia 1820"
+],
+[
+229490,
+"hacia 1725"
+],
+[
+468578,
+""
+],
+[
+468692,
+"hacia 1500"
+],
+[
+208528,
+"Barberini Manufactory, hacia 1635"
+],
+[
+222883,
+""
+],
+[
+229015,
+"1647"
+],
+[
+227436,
+"hacia 1815"
+],
+[
+192746,
+"Bernard van Orley, hacia 1525"
+],
+[
+228752,
+"1564"
+],
+[
+229463,
+""
+],
+[
+461244,
+""
+],
+[
+229156,
+"Seger Bombeck, 1550"
+],
+[
+227221,
+""
+],
+[
+226424,
+""
+],
+[
+228792,
+"1651"
+],
+[
+219376,
+"Aubusson, hacia 1725"
+],
+[
+634105,
+"hacia 1480"
+],
+[
+229046,
+"1662"
+],
+[
+460393,
+""
+],
+[
+221732,
+""
+],
+[
+222069,
+"Oberkampf Manufactory, hacia 1789"
+],
+[
+468155,
+"hacia 1400"
+],
+[
+466182,
+""
+],
+[
+646830,
+"hacia 1674"
+],
+[
+229411,
+""
+],
+[
+229016,
+""
+],
+[
+229000,
+""
+],
+[
+446950,
+"hacia 1600"
+],
+[
+229764,
+"hacia 1550"
+],
+[
+228788,
+""
+],
+[
+228061,
+"1792"
+],
+[
+450724,
+"Nizami"
+],
+[
+210784,
+"Tassinari & Chatel, 1866"
+],
+[
+229036,
+""
+]
+]
+}
+]
+}
+]
