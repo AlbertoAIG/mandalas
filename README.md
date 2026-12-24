@@ -1,6 +1,6 @@
 # Colorines
 
-Web instalable (PWA) para colorear por números, pensada para iPad y Apple Pencil. Más de 5000 dibujos, también sin conexión.
+Web instalable (PWA) para colorear por números, pensada para iPad y Apple Pencil. Más de 8000 dibujos, también sin conexión.
 
 - `docs/`: la web completa, lista para GitHub Pages (HTML, CSS y JS sin dependencias).
   - `catalogo.json`: colecciones y lotes. `lotes/*.bin` y `*.webp`: 24 dibujos y sus miniaturas. `sw.js`: generado.

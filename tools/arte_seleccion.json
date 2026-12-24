@@ -8,10 +8,6 @@
 "q": 0,
 "obras": [
 [
-385045,
-"Jules-Edmond-Charles Lachaise, hacia 1830"
-],
-[
 73561,
 "Utagawa Hiroshige"
 ],
@@ -216,10 +212,6 @@
 "Kosetsu, hacia 1820"
 ],
 [
-384812,
-"Jules-Edmond-Charles Lachaise"
-],
-[
 54585,
 "Isoda Koryūsai, hacia 1770"
 ],
@@ -327,10 +319,6 @@
 [
 55583,
 "Utagawa Hiroshige, hacia 1850"
-],
-[
-395244,
-"Jules-Edmond-Charles Lachaise"
 ],
 [
 53241,
@@ -854,10 +842,6 @@
 "Ichirakutei Eisui"
 ],
 [
-45217,
-"Kano Chikanobu"
-],
-[
 390394,
 "hacia 1800"
 ],
@@ -871,7 +855,8 @@
 ]
 ]
 }
-]
+],
+"portada": 436525
 },
 {
 "id": "artepajaros",
@@ -1476,10 +1461,6 @@
 "Allen & Ginter, 1890"
 ],
 [
-407967,
-"Allen & Ginter, 1889"
-],
-[
 407923,
 "Allen & Ginter, 1889"
 ],
@@ -1573,7 +1554,8 @@
 ]
 ]
 }
-]
+],
+"portada": 406790
 },
 {
 "id": "arteanimales",
@@ -2506,10 +2488,6 @@
 "Thomas Rowlandson, 1802"
 ],
 [
-45509,
-""
-],
-[
 437170,
 "Mihály Munkácsy, 1878"
 ],
@@ -2562,10 +2540,6 @@
 "Aoigaoka Keisei, 1832"
 ],
 [
-437780,
-"David Teniers the Younger"
-],
-[
 49102,
 ""
 ],
@@ -2599,7 +2573,8 @@
 ]
 ]
 }
-]
+],
+"portada": 409161
 },
 {
 "id": "artemar",
@@ -2620,10 +2595,6 @@
 [
 437973,
 "François Marius Granet, hacia 1810"
-],
-[
-10983,
-"James Hamilton, hacia 1865"
 ],
 [
 459032,
@@ -2877,7 +2848,8 @@
 ]
 ]
 }
-]
+],
+"portada": 459731
 },
 {
 "id": "artepaisajes",
@@ -3327,7 +3299,8 @@
 ]
 ]
 }
-]
+],
+"portada": 437980
 },
 {
 "id": "artejaponpaisaje",
@@ -3943,10 +3916,6 @@
 "Utagawa Hiroshige, hacia 1838"
 ],
 [
-56973,
-"Katsushika Hokusai, 1839"
-],
-[
 37063,
 "Utagawa Hiroshige, hacia 1840"
 ],
@@ -4041,10 +4010,6 @@
 [
 55282,
 "Katsushika Hokusai, hacia 1830"
-],
-[
-55672,
-"Utagawa Hiroshige"
 ],
 [
 37029,
@@ -4616,10 +4581,6 @@
 "Utagawa Sadahide, 1860"
 ],
 [
-55518,
-"1888"
-],
-[
 55643,
 "Utagawa Hiroshige II"
 ],
@@ -4662,10 +4623,6 @@
 [
 54854,
 "Kitagawa Utamaro, hacia 1788"
-],
-[
-55327,
-"Utagawa Hiroshige III, 1881"
 ],
 [
 36955,
@@ -4777,7 +4734,8 @@
 ]
 ]
 }
-]
+],
+"portada": 39799
 },
 {
 "id": "artejapon",
@@ -4848,10 +4806,6 @@
 "Katsushika Hokusai, 1921"
 ],
 [
-56967,
-"Katsushika Hokusai, hacia 1839"
-],
-[
 55437,
 "Utagawa Yoshikazu, 1862"
 ],
@@ -4882,10 +4836,6 @@
 [
 55483,
 "Kunihisa, 1861"
-],
-[
-56157,
-"Katsushika Hokusai, hacia 1760"
 ],
 [
 56965,
@@ -4922,10 +4872,6 @@
 [
 55722,
 "Yokogawa Horitake, 1852"
-],
-[
-55345,
-"Adachi Ginkō, 1887"
 ],
 [
 73480,
@@ -4972,10 +4918,6 @@
 "hacia 1870"
 ],
 [
-56151,
-"Katsushika Hokusai, hacia 1760"
-],
-[
 55929,
 "Isoda Koryūsai"
 ],
@@ -4990,10 +4932,6 @@
 [
 55348,
 "Kobayashi Kiyochika, 1895"
-],
-[
-37017,
-"Suzuki Harunobu, 1769"
 ],
 [
 37354,
@@ -5101,10 +5039,6 @@
 "Utagawa Kunisada"
 ],
 [
-58013,
-"Utagawa Kunisada"
-],
-[
 73649,
 "Utagawa Sadahide"
 ],
@@ -5171,10 +5105,6 @@
 [
 55263,
 "Tsukioka Yoshitoshi, 1879"
-],
-[
-55512,
-"Utagawa Kuniteru, 1872"
 ],
 [
 45280,
@@ -5441,10 +5371,6 @@
 "Chōbunsai Eishi, hacia 1797"
 ],
 [
-36622,
-"Kitagawa Utamaro, hacia 1800"
-],
-[
 57089,
 "Torii Kiyonaga, 1782"
 ],
@@ -5606,10 +5532,6 @@
 "Utagawa Yoshitora, 1861"
 ],
 [
-55253,
-"Yōshū Chikanobu, 1889"
-],
-[
 55261,
 "Yōshū Chikanobu, 1877"
 ],
@@ -5656,14 +5578,6 @@
 [
 55251,
 "Yōshū Chikanobu, 1877"
-],
-[
-54549,
-"Yashima Gakutei"
-],
-[
-54545,
-"Yashima Gakutei"
 ],
 [
 54371,
@@ -5806,10 +5720,6 @@
 "Torii Kiyonaga"
 ],
 [
-56511,
-"Nishimura Shigenobu"
-],
-[
 36661,
 "Chōbunsai Eishi, hacia 1793"
 ],
@@ -5907,7 +5817,8 @@
 ]
 ]
 }
-]
+],
+"portada": 73614
 },
 {
 "id": "arteteatro",
@@ -6094,10 +6005,6 @@
 "Tōshūsai Sharaku, 1794"
 ],
 [
-55640,
-"Utagawa Toyokuni I, 1798"
-],
-[
 36764,
 "Katsukawa Shunkō, 1783"
 ],
@@ -6253,10 +6160,6 @@
 [
 638612,
 "Utagawa Kuniaki II, 1862"
-],
-[
-36786,
-"Katsukawa Shun'ei 勝川春英, hacia 1793"
 ],
 [
 55389,
@@ -6464,10 +6367,6 @@
 "Adachi Ginkō, 1879"
 ],
 [
-55519,
-"Toyohara Kunichika, 1875"
-],
-[
 55205,
 "Hashimoto Naoyoshi, 1882"
 ],
@@ -6546,10 +6445,6 @@
 [
 45054,
 "Torii Kiyomasu I, hacia 1716"
-],
-[
-55915,
-"Utagawa Kunisada, 1858"
 ],
 [
 56964,
@@ -6646,10 +6541,6 @@
 [
 54316,
 "Torii Kiyomine, hacia 1820"
-],
-[
-37015,
-"Torii Kiyonaga, hacia 1790"
 ],
 [
 36482,
@@ -6781,7 +6672,8 @@
 ]
 ]
 }
-]
+],
+"portada": 45226
 },
 {
 "id": "arteoriente",
@@ -6908,10 +6800,6 @@
 ""
 ],
 [
-453895,
-""
-],
-[
 448486,
 ""
 ],
@@ -6976,10 +6864,6 @@
 "Ja'far Baisunghuri, hacia 1431"
 ],
 [
-451392,
-"Hafiz-i Abru, hacia 1425"
-],
-[
 38007,
 "Bhima, 1767"
 ],
@@ -6994,10 +6878,6 @@
 [
 451324,
 "Maulana Muhammad Ibn Husam ad Din, hacia 1476"
-],
-[
-448479,
-""
 ],
 [
 37956,
@@ -7079,10 +6959,6 @@
 [
 451960,
 "hacia 1590"
-],
-[
-453334,
-"hacia 1660"
 ],
 [
 451406,
@@ -7233,10 +7109,6 @@
 "Muhammad ibn Badr al-Din Jajarmi, hacia 1340"
 ],
 [
-453080,
-""
-],
-[
 453145,
 ""
 ],
@@ -7289,10 +7161,6 @@
 ""
 ],
 [
-452635,
-"Abu'l Qasim Firdausi, hacia 1330"
-],
-[
 446549,
 ""
 ],
@@ -7323,10 +7191,6 @@
 [
 450586,
 ""
-],
-[
-452663,
-"Abu'l Qasim Firdausi, hacia 1330"
 ]
 ]
 },
@@ -7344,10 +7208,6 @@
 [
 448442,
 "hacia 1217"
-],
-[
-37788,
-"Master of the Jaunpur Kalpasutra, hacia 1465"
 ],
 [
 37802,
@@ -7386,10 +7246,6 @@
 "Abu'l Qasim Firdausi, hacia 1430"
 ],
 [
-78195,
-"hacia 1500"
-],
-[
 454343,
 "hacia 1625"
 ],
@@ -7416,10 +7272,6 @@
 [
 451423,
 "Maulana Nur al-Din `Abd al-Rahman Jami"
-],
-[
-453683,
-"hacia 1400"
 ],
 [
 37846,
@@ -7606,10 +7458,6 @@
 "An-Nawawi, 1152"
 ],
 [
-449000,
-"Abu'l Qasim Firdausi, hacia 1300"
-],
-[
 39894,
 "Stipple Master, hacia 1707"
 ],
@@ -7642,24 +7490,12 @@
 "Muhammad Baha' al-Din al-'Amili, hacia 1690"
 ],
 [
-449002,
-"Abu'l Qasim Firdausi, hacia 1300"
-],
-[
 446583,
 ""
 ],
 [
 449027,
 "Dharam Das, hacia 1600"
-],
-[
-452046,
-"Abu'l Qasim Firdausi, hacia 1300"
-],
-[
-451400,
-"'Abdullah ibn al-Fadl, 1224"
 ],
 [
 454619,
@@ -7695,7 +7531,8 @@
 ]
 ]
 }
-]
+],
+"portada": 451017
 },
 {
 "id": "artechina",
@@ -7744,10 +7581,6 @@
 [
 49082,
 "Miwa Zaiei"
-],
-[
-671008,
-"Nishikawa Sukenobu"
 ],
 [
 670956,
@@ -7832,10 +7665,6 @@
 ],
 [
 64381,
-""
-],
-[
-45626,
 ""
 ],
 [
@@ -7957,7 +7786,8 @@
 ]
 ]
 }
-]
+],
+"portada": 48974
 },
 {
 "id": "arteretratos",
@@ -7988,10 +7818,6 @@
 "Jacometto, hacia 1485"
 ],
 [
-437435,
-"Auguste Renoir, hacia 1879"
-],
-[
 436912,
 "Lorenzo Monaco, hacia 1408"
 ],
@@ -8020,14 +7846,6 @@
 "Constantin Guys, hacia 1863"
 ],
 [
-16684,
-"Pierre Henri, hacia 1800"
-],
-[
-437422,
-"Guido Reni, hacia 1630"
-],
-[
 436796,
 "Joos van Cleve"
 ],
@@ -8052,10 +7870,6 @@
 "Cornelis de Vos"
 ],
 [
-435615,
-"Fra Bartolomeo, 1497"
-],
-[
 437092,
 "Sir John Everett Millais, 1886"
 ],
@@ -8074,10 +7888,6 @@
 [
 335205,
 "Pierre Louis Dubourcq"
-],
-[
-15183,
-"George Lethbridge Saunders, 1843"
 ],
 [
 13385,
@@ -8373,10 +8183,6 @@
 "baron François Gérard, hacia 1804"
 ],
 [
-437239,
-"William Owen"
-],
-[
 16777,
 "Thomas Sully, hacia 1805"
 ],
@@ -8487,10 +8293,6 @@
 [
 436155,
 "Edgar Degas, hacia 1874"
-],
-[
-436153,
-"Edgar Degas, hacia 1885"
 ],
 [
 436246,
@@ -8642,10 +8444,6 @@
 "Hyacinthe Rigaud, hacia 1716"
 ],
 [
-436884,
-"Liberale da Verona, hacia 1475"
-],
-[
 436449,
 "Paul Gauguin, hacia 1892"
 ],
@@ -8732,10 +8530,6 @@
 [
 247011,
 ""
-],
-[
-435603,
-"Charles Bargue, 1871"
 ],
 [
 485551,
@@ -8838,10 +8632,6 @@
 "Thomas Seir Cummings, 1842"
 ],
 [
-334889,
-"Wolfgang Huber, 1522"
-],
-[
 438098,
 "James Tissot, 1872"
 ],
@@ -8875,7 +8665,8 @@
 ]
 ]
 }
-]
+],
+"portada": 436532
 },
 {
 "id": "artecuadros",
@@ -8885,14 +8676,6 @@
 {
 "q": 0,
 "obras": [
-[
-384824,
-"Jules-Edmond-Charles Lachaise"
-],
-[
-387397,
-"hacia 1840"
-],
 [
 339102,
 "Harvey Ellis, 1898"
@@ -8904,10 +8687,6 @@
 [
 436134,
 "Edgar Degas, hacia 1877"
-],
-[
-385991,
-"Jules-Edmond-Charles Lachaise"
 ],
 [
 392420,
@@ -8962,16 +8741,8 @@
 "Carl Rottmann, hacia 1841"
 ],
 [
-387496,
-""
-],
-[
 392419,
 ""
-],
-[
-409153,
-"Allen & Ginter, 1890"
 ],
 [
 407074,
@@ -8998,10 +8769,6 @@
 "Jules-Edmond-Charles Lachaise"
 ],
 [
-345671,
-"Jules-Edmond-Charles Lachaise"
-],
-[
 345666,
 "Jules-Edmond-Charles Lachaise"
 ],
@@ -9020,14 +8787,6 @@
 [
 380390,
 ""
-],
-[
-459967,
-"Auguste Renoir, hacia 1880"
-],
-[
-12033,
-"John Singer Sargent, 1879"
 ],
 [
 387395,
@@ -9115,10 +8874,6 @@
 "Allen & Ginter, 1888"
 ],
 [
-247014,
-""
-],
-[
 409758,
 "George S. Harris & Sons, 1889"
 ],
@@ -9149,10 +8904,6 @@
 [
 386451,
 "hacia 1840"
-],
-[
-358627,
-""
 ],
 [
 12170,
@@ -9352,10 +9103,6 @@
 "John Singer Sargent, hacia 1905"
 ],
 [
-247015,
-""
-],
-[
 384829,
 "Jules-Edmond-Charles Lachaise"
 ],
@@ -9428,10 +9175,6 @@
 "Allen & Ginter, 1890"
 ],
 [
-345673,
-"Jules-Edmond-Charles Lachaise"
-],
-[
 409092,
 "Allen & Ginter, 1890"
 ],
@@ -9484,10 +9227,6 @@
 "William Stephen Coleman, hacia 1904"
 ],
 [
-362178,
-""
-],
-[
 388259,
 "Jules-Edmond-Charles Lachaise"
 ],
@@ -9501,7 +9240,8 @@
 ]
 ]
 }
-]
+],
+"portada": 436448
 },
 {
 "id": "arteciudades",
@@ -9536,10 +9276,6 @@
 "John Sell Cotman, hacia 1824"
 ],
 [
-385278,
-"Jules-Edmond-Charles Lachaise, hacia 1830"
-],
-[
 436579,
 "Jean-Baptiste Greuze, 1756"
 ],
@@ -9556,14 +9292,6 @@
 "Jules-Edmond-Charles Lachaise"
 ],
 [
-385012,
-"Jules-Edmond-Charles Lachaise, hacia 1830"
-],
-[
-385034,
-"Jules-Edmond-Charles Lachaise, hacia 1830"
-],
-[
 436569,
 "François Marius Granet, hacia 1814"
 ],
@@ -9576,24 +9304,12 @@
 "Luca Carlevaris, hacia 1709"
 ],
 [
-386014,
-"Jules-Edmond-Charles Lachaise"
-],
-[
 392399,
 ""
 ],
 [
-390400,
-"hacia 1800"
-],
-[
 436936,
 "Alessandro Magnasco"
-],
-[
-385053,
-"Jules-Edmond-Charles Lachaise, hacia 1830"
 ],
 [
 45211,
@@ -9604,10 +9320,6 @@
 "James Holland, hacia 1840"
 ],
 [
-345645,
-"Jules-Edmond-Charles Lachaise"
-],
-[
 353489,
 "Nicolas Pérignon the Elder"
 ],
@@ -9616,20 +9328,8 @@
 "Pieter Jansz. Quast, hacia 1635"
 ],
 [
-349451,
-"Jules-Edmond-Charles Lachaise"
-],
-[
 364294,
 "hacia 1825"
-],
-[
-10868,
-"Sarah Fairchild, hacia 1845"
-],
-[
-385285,
-"Jules-Edmond-Charles Lachaise, hacia 1840"
 ],
 [
 436221,
@@ -9649,44 +9349,16 @@
 "Jules-Edmond-Charles Lachaise"
 ],
 [
-384814,
-"Jules-Edmond-Charles Lachaise"
-],
-[
-357960,
-""
-],
-[
 50811,
 ""
-],
-[
-386016,
-"Jules-Edmond-Charles Lachaise"
-],
-[
-385003,
-"Jules-Edmond-Charles Lachaise, hacia 1830"
-],
-[
-384999,
-"Jules-Edmond-Charles Lachaise, hacia 1830"
 ],
 [
 395499,
 "William Wyld, hacia 1840"
 ],
 [
-345465,
-"Jules-Edmond-Charles Lachaise, 1867"
-],
-[
 437755,
 "Alfred Stevens, 1888"
-],
-[
-345446,
-"Jules-Edmond-Charles Lachaise"
 ],
 [
 436224,
@@ -9701,10 +9373,6 @@
 "Edgar Degas, 1869"
 ],
 [
-385026,
-"Jules-Edmond-Charles Lachaise, hacia 1830"
-],
-[
 390388,
 "hacia 1800"
 ],
@@ -9713,20 +9381,8 @@
 "John Singer Sargent, 1918"
 ],
 [
-345485,
-"Jules-Edmond-Charles Lachaise, 1867"
-],
-[
 12460,
 "John Singer Sargent, hacia 1903"
-],
-[
-384818,
-"Jules-Edmond-Charles Lachaise"
-],
-[
-385984,
-"Jules-Edmond-Charles Lachaise"
 ],
 [
 436162,
@@ -9757,14 +9413,6 @@
 "John Singer Sargent, hacia 1898"
 ],
 [
-39669,
-""
-],
-[
-385007,
-"Jules-Edmond-Charles Lachaise, hacia 1830"
-],
-[
 390399,
 "hacia 1800"
 ],
@@ -9783,10 +9431,6 @@
 [
 345651,
 "Jules-Edmond-Charles Lachaise"
-],
-[
-384939,
-"Jules-Edmond-Charles Lachaise, hacia 1830"
 ],
 [
 45210,
@@ -9813,10 +9457,6 @@
 {
 "q": 2,
 "obras": [
-[
-385283,
-"Jules-Edmond-Charles Lachaise, hacia 1840"
-],
 [
 384880,
 "Jules-Edmond-Charles Lachaise, hacia 1830"
@@ -9874,10 +9514,6 @@
 "1750"
 ],
 [
-384820,
-"Jules-Edmond-Charles Lachaise"
-],
-[
 12059,
 "John Singer Sargent, 1912"
 ],
@@ -9910,10 +9546,6 @@
 "Gustav Kalhammer, 1911"
 ],
 [
-385998,
-"Jules-Edmond-Charles Lachaise"
-],
-[
 247016,
 ""
 ],
@@ -9930,24 +9562,12 @@
 "Eduard Gaertner, 1836"
 ],
 [
-385284,
-"Jules-Edmond-Charles Lachaise, hacia 1840"
-],
-[
-343059,
-"Jules-Edmond-Charles Lachaise, 1870"
-],
-[
 386000,
 "Jules-Edmond-Charles Lachaise"
 ],
 [
 385038,
 "Jules-Edmond-Charles Lachaise, hacia 1830"
-],
-[
-345431,
-"Jules-Edmond-Charles Lachaise"
 ],
 [
 385499,
@@ -9960,10 +9580,6 @@
 [
 435691,
 "Giovanni Boldini, 1873"
-],
-[
-345444,
-"Jules-Edmond-Charles Lachaise"
 ],
 [
 392390,
@@ -9998,10 +9614,6 @@
 "1857"
 ],
 [
-385288,
-"Jules-Edmond-Charles Lachaise, hacia 1840"
-],
-[
 13399,
 "Henry Roderick Newman, 1905"
 ],
@@ -10011,7 +9623,8 @@
 ]
 ]
 }
-]
+],
+"portada": 435871
 },
 {
 "id": "artesalones",
@@ -10034,23 +9647,11 @@
 ""
 ],
 [
-640398,
-"Alexander Jackson Davis, 1865"
-],
-[
-386969,
-""
-],
-[
 386576,
 ""
 ],
 [
 386507,
-""
-],
-[
-387009,
 ""
 ],
 [
@@ -10074,10 +9675,6 @@
 ""
 ],
 [
-386597,
-""
-],
-[
 169204,
 "hacia 1880"
 ],
@@ -10090,14 +9687,6 @@
 "Alexander Jackson Davis, hacia 1831"
 ],
 [
-377640,
-"Eugène-Emmanuel Viollet-le-Duc, 1843"
-],
-[
-697501,
-"Alexander Jackson Davis, 1839"
-],
-[
 349093,
 "1898"
 ],
@@ -10106,28 +9695,12 @@
 "Darlington, Runk & Co., 1886"
 ],
 [
-387066,
-"hacia 1840"
-],
-[
 370118,
 "Alexander Jackson Davis, 1838"
 ],
 [
-364345,
-""
-],
-[
-386881,
-""
-],
-[
 157985,
 "hacia 1865"
-],
-[
-386883,
-""
 ],
 [
 363398,
@@ -10175,48 +9748,20 @@
 ""
 ],
 [
-345367,
-"Jules-Edmond-Charles Lachaise, hacia 1867"
-],
-[
-363345,
-"Sir Charles Barry"
-],
-[
 168287,
 "hacia 1820"
-],
-[
-386596,
-""
 ],
 [
 394823,
 "Samuel Alcock & Company, hacia 1845"
 ],
 [
-387008,
-""
-],
-[
 386749,
 "Richardson Ellson & Co., hacia 1880"
 ],
 [
-386583,
-""
-],
-[
 386565,
 "hacia 1840"
-],
-[
-386972,
-""
-],
-[
-387007,
-""
 ],
 [
 392380,
@@ -10225,10 +9770,6 @@
 [
 394825,
 "Samuel Alcock & Company, hacia 1845"
-],
-[
-363275,
-""
 ],
 [
 386603,
@@ -10243,14 +9784,6 @@
 "Samuel Alcock & Company, hacia 1845"
 ],
 [
-345678,
-"Jules-Edmond-Charles Lachaise"
-],
-[
-386623,
-""
-],
-[
 386578,
 ""
 ],
@@ -10259,19 +9792,11 @@
 "Freeman Gage Delamotte, hacia 1830"
 ],
 [
-343512,
-"Charles Percier, hacia 1783"
-],
-[
 386538,
 "1860"
 ],
 [
 355635,
-""
-],
-[
-387015,
 ""
 ],
 [
@@ -10318,10 +9843,6 @@
 [
 156571,
 "hacia 1850"
-],
-[
-387258,
-"Freeman Gage Delamotte, hacia 1830"
 ],
 [
 209552,
@@ -10372,14 +9893,6 @@
 "hacia 1860"
 ],
 [
-386929,
-""
-],
-[
-386586,
-""
-],
-[
 156806,
 "Robert Delamotte, hacia 1790"
 ],
@@ -10420,10 +9933,6 @@
 "Freeman Gage Delamotte, hacia 1830"
 ],
 [
-392385,
-""
-],
-[
 209867,
 "hacia 1779"
 ],
@@ -10432,20 +9941,12 @@
 "Martin Engelbrecht, hacia 1730"
 ],
 [
-349446,
-"Jules-Edmond-Charles Lachaise, hacia 1875"
-],
-[
 363346,
 "Sir Charles Barry"
 ],
 [
 363556,
 "Freeman Gage Delamotte, hacia 1830"
-],
-[
-386728,
-""
 ],
 [
 168723,
@@ -10457,7 +9958,8 @@
 ]
 ]
 }
-]
+],
+"portada": 168290
 },
 {
 "id": "artesacro",
@@ -10640,10 +10142,6 @@
 "Filippino Lippi, hacia 1483"
 ],
 [
-459088,
-"El Greco, hacia 1610"
-],
-[
 437609,
 "Andrea del Sarto, hacia 1528"
 ],
@@ -10759,10 +10257,6 @@
 [
 435733,
 "Francesco Botticini, hacia 1493"
-],
-[
-470873,
-"Domingo Ram, hacia 1464"
 ],
 [
 437199,
@@ -11118,10 +10612,6 @@
 "Northern Highlands artist"
 ],
 [
-459006,
-"Jacopo di Cione, hacia 1365"
-],
-[
 20495,
 "Anna Matilda Curtis, 1820"
 ],
@@ -11211,7 +10701,8 @@
 ]
 ]
 }
-]
+],
+"portada": 437423
 },
 {
 "id": "artevidriera",
@@ -11248,10 +10739,6 @@
 [
 469938,
 "hacia 1320"
-],
-[
-471875,
-"hacia 1340"
 ],
 [
 193345,
@@ -11872,10 +11359,6 @@
 "Muller"
 ],
 [
-466282,
-"hacia 1390"
-],
-[
 470299,
 "hacia 1320"
 ],
@@ -11901,7 +11384,8 @@
 ]
 ]
 }
-]
+],
+"portada": 471181
 },
 {
 "id": "arteazulejo",
@@ -11920,14 +11404,6 @@
 ""
 ],
 [
-551606,
-"hacia 1386"
-],
-[
-445272,
-""
-],
-[
 14943,
 "hacia 1725"
 ],
@@ -11938,14 +11414,6 @@
 [
 14207,
 "J. and J. G. Low Art Tile Works, hacia 1882"
-],
-[
-447256,
-""
-],
-[
-39583,
-"hacia 1412"
 ],
 [
 446971,
@@ -11981,14 +11449,6 @@
 ],
 [
 453997,
-""
-],
-[
-551607,
-"hacia 1386"
-],
-[
-469982,
 ""
 ],
 [
@@ -12035,10 +11495,6 @@
 [
 551605,
 "hacia 1386"
-],
-[
-558335,
-"hacia 1550"
 ],
 [
 238925,
@@ -12137,10 +11593,6 @@
 ""
 ],
 [
-8524,
-"J. and J. G. Low Art Tile Works, hacia 1882"
-],
-[
 8535,
 "J. and J. G. Low Art Tile Works, hacia 1882"
 ],
@@ -12151,10 +11603,6 @@
 [
 237752,
 "Castelli"
-],
-[
-450360,
-""
 ],
 [
 469967,
@@ -12203,10 +11651,6 @@
 ],
 [
 187926,
-""
-],
-[
-448445,
 ""
 ],
 [
@@ -12270,10 +11714,6 @@
 ""
 ],
 [
-451475,
-""
-],
-[
 444998,
 ""
 ],
@@ -12287,14 +11727,6 @@
 ],
 [
 447608,
-""
-],
-[
-189290,
-""
-],
-[
-469937,
 ""
 ],
 [
@@ -12355,7 +11787,8 @@
 ]
 ]
 }
-]
+],
+"portada": 446971
 },
 {
 "id": "artetelas",
@@ -12371,10 +11804,6 @@
 ],
 [
 158136,
-""
-],
-[
-158396,
 ""
 ],
 [
@@ -12395,10 +11824,6 @@
 ],
 [
 229859,
-""
-],
-[
-460796,
 ""
 ],
 [
@@ -12466,19 +11891,11 @@
 ""
 ],
 [
-468474,
-""
-],
-[
 461580,
 ""
 ],
 [
 68542,
-""
-],
-[
-228292,
 ""
 ],
 [
@@ -12498,20 +11915,12 @@
 ""
 ],
 [
-450482,
-""
-],
-[
 466120,
 ""
 ],
 [
 468239,
 "hacia 1430"
-],
-[
-39595,
-""
 ],
 [
 229095,
@@ -12560,10 +11969,6 @@
 [
 232288,
 "Jean-Baptiste Oudry, hacia 1754"
-],
-[
-229498,
-""
 ]
 ]
 },
@@ -12643,10 +12048,6 @@
 "hacia 1820"
 ],
 [
-227559,
-""
-],
-[
 230686,
 "Beauvais, hacia 1735"
 ],
@@ -12707,10 +12108,6 @@
 ""
 ],
 [
-452598,
-""
-],
-[
 466660,
 "hacia 1330"
 ],
@@ -12763,10 +12160,6 @@
 "hacia 1785"
 ],
 [
-158382,
-""
-],
-[
 467528,
 "hacia 1400"
 ],
@@ -12805,10 +12198,6 @@
 [
 461510,
 ""
-],
-[
-224465,
-"Oberkampf Manufactory, hacia 1785"
 ],
 [
 229248,
@@ -12908,10 +12297,6 @@
 "hacia 1460"
 ],
 [
-214318,
-""
-],
-[
 210785,
 "hacia 1885"
 ],
@@ -12934,10 +12319,6 @@
 [
 468694,
 "hacia 1500"
-],
-[
-213188,
-""
 ],
 [
 468153,
@@ -13028,10 +12409,6 @@
 ""
 ],
 [
-461244,
-""
-],
-[
 229156,
 "Seger Bombeck, 1550"
 ],
@@ -13112,10 +12489,6 @@
 "1792"
 ],
 [
-450724,
-"Nizami"
-],
-[
 210784,
 "Tassinari & Chatel, 1866"
 ],
@@ -13125,6 +12498,7 @@
 ]
 ]
 }
-]
+],
+"portada": 467642
 }
 ]
