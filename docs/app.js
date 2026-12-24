@@ -10,14 +10,26 @@ const opciones = Object.assign({ resaltar: true, arrastrar: false }, leer('opcio
 /* ---------- datos ---------- */
 const NIVELES = ['Menos complejos', 'Complejos', 'Muy complejos'], POR_LOTE = 24;
 let cat = null, especiales, familias;
+const ESPERA = 12000; // sin recibir nada durante este tiempo, la red se da por perdida
+/** Descarga completa o error: nunca devuelve un archivo a medias, ni la página de bienvenida de una wifi pública */
+async function bajarEntero(url) {
+  const corte = new AbortController(); let reloj; const seguir = () => { clearTimeout(reloj); reloj = setTimeout(() => corte.abort(), ESPERA); };
+  try {
+    seguir(); const r = await fetch(url, { signal: corte.signal }), tipo = r.headers.get('content-type') || '';
+    if (!r.ok || tipo.includes('html')) throw new Error('respuesta inesperada ' + r.status);
+    const trozos = [], l = r.body.getReader(); for (;;) { seguir(); const { done, value } = await l.read(); if (done) break; trozos.push(value); }
+    const b = new Blob(trozos, { type: tipo }), n = +r.headers.get('content-length'); if (!b.size || (n && !r.headers.get('content-encoding') && n !== b.size)) throw new Error('incompleto');
+    return b;
+  } finally { clearTimeout(reloj); }
+}
 /** Lee un archivo grande guardándolo en el dispositivo la primera vez */
 async function archivo(url, soloSiFalta) {
   let c = null; try { c = await caches.open('colorines-lotes'); } catch { /* navegación privada o sin https */ }
   const g = c && await caches.match(url);
   if (g) return soloSiFalta ? null : g;
-  const r = await fetch(url); if (!r.ok) throw new Error(r.status);
-  if (c) { try { await c.put(url, soloSiFalta ? r : r.clone()); } catch (e) { if (soloSiFalta) throw Object.assign(e, { lleno: true }); } }
-  return r;
+  let b; try { b = await bajarEntero(url); } catch (e) { if (!navigator.onLine || e.name === 'AbortError') throw e; await new Promise(r => setTimeout(r, 800)); b = await bajarEntero(url); }
+  if (c) { try { await c.put(url, new Response(b)); } catch (e) { if (soloSiFalta) throw Object.assign(new Error('sin espacio'), { lleno: true }); } }
+  return new Response(b);
 }
 const rutaLote = l => `lotes/${l.f}`;
 /** Dónde está un dibujo: colección, lote, posición, nombre y número de zonas */
@@ -36,7 +48,12 @@ async function bytes(m) {
 const cargados = new Map();
 async function cargar(id) {
   if (cargados.has(id)) return cargados.get(id);
-  const b = await bytes(buscar(id)); let i = 0;
+  const m = buscar(id); let b;
+  try { b = await bytes(m); } catch (e) {
+    // Si lo guardado estaba dañado, se borra y se vuelve a descargar
+    ultimoLote = {}; const c = await caches.open('colorines-lotes').catch(() => null); if (!c || !await c.delete(rutaLote(m.lote) + '.bin')) throw e; b = await bytes(m);
+  }
+  let i = 0;
   const u = () => { let n = 0, s = 0, c; do { c = b[i++]; n |= (c & 127) << s; s += 7; } while (c > 127); return n; }, z = () => { const n = u(); return n & 1 ? -(n + 1 >> 1) : n >> 1; };
   // Un trazo: puntos en quintos de unidad, cada uno como diferencia con el anterior
   let X = 0, Y = 0;
@@ -300,10 +317,11 @@ function viajar(b, ms = 600) { viaje = { a: { ...vista }, b: limitar(b), t: perf
 
 /* ---------- partida ---------- */
 async function abrir(id) {
-  const t = ++turno; let q;
-  try { q = await cargar(id); } catch { if (t !== turno) return; volver(); setTimeout(() => { const p = nuevo('p', 'vacio', window.DecompressionStream ? 'Ese dibujo no está guardado en el iPad. Conéctate a internet para abrirlo.' : 'Para abrir los dibujos hay que actualizar el iPad (Ajustes, General, Actualización de software).'); $('vista').prepend(p); p.scrollIntoView({ block: 'center' }); }, 50); return; }
-  if (t !== turno) return;
-  d = q; $('galeria').hidden = true; $('lienzo').hidden = false; $('fin').hidden = true; $('pista').hidden = false; $('fiesta').hidden = true; $('paleta').hidden = false; document.title = d.nombre + ' · Colorines';
+  const t = ++turno, lento = setTimeout(() => { if (t === turno) { $('abriendo').hidden = false; } }, 350); let q;
+  try { q = await cargar(id); } catch {
+    clearTimeout(lento); if (t === turno) $('abriendo').hidden = true; if (t !== turno) return; volver(); setTimeout(() => { const p = nuevo('p', 'vacio', window.DecompressionStream ? 'Ese dibujo aún no está guardado en el iPad y no se ha podido descargar. Comprueba la conexión y vuelve a tocarlo.' : 'Para abrir los dibujos hay que actualizar el iPad (Ajustes, General, Actualización de software).'); $('vista').prepend(p); p.scrollIntoView({ block: 'center' }); }, 50); return; }
+  clearTimeout(lento); if (t !== turno) return;
+  $('abriendo').hidden = true; d = q; $('galeria').hidden = true; $('lienzo').hidden = false; $('fin').hidden = true; $('pista').hidden = false; $('fiesta').hidden = true; $('paleta').hidden = false; document.title = d.nombre + ' · Colorines';
   manchas = []; pulso = viaje = null; vf = null; W = 0;
   contar(); hacerPaleta();
   sel = -1; const s = leer('sel:' + id, 0); const lib = quedan.findIndex(n => n > 0);
@@ -456,7 +474,7 @@ $('cerrarInstalar').onclick = () => { $('instalar').hidden = true; escribir('vis
 const alturas = {};
 function ruta() {
   for (const q of ['menu', 'confirmar']) if ($(q).open) $(q).close();
-  suelta(); lapiz = null; const h = decodeURIComponent(location.hash.slice(1));
+  $('abriendo').hidden = true; suelta(); lapiz = null; const h = decodeURIComponent(location.hash.slice(1));
   if (!$('galeria').hidden) alturas[ultimaVista] = scrollY;
   if (buscar(h)) return abrir(h);
   const antes = d; if (antes) guardando = { id: antes.id, p: guardarMini(antes) };
@@ -465,6 +483,9 @@ function ruta() {
   scrollTo(0, antes ? alturas[ultimaVista] || 0 : 0);
 }
 addEventListener('hashchange', ruta);
+$('dejar').onclick = () => { volver(); };
+// Al volver la conexión, lo que no se pudo mostrar se completa solo
+addEventListener('online', () => setTimeout(() => { if (!d && document.querySelector('.vacio')) ruta(); }, 500));
 
 /* ---------- arranque ---------- */
 (async () => {
