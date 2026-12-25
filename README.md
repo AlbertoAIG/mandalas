@@ -4,6 +4,7 @@ Web instalable (PWA) para colorear por números, pensada para iPad y Apple Penci
 
 - `docs/`: la web completa, lista para GitHub Pages (HTML, CSS y JS sin dependencias).
   - `catalogo.json`: colecciones y lotes. `lotes/*.bin` y `*.webp`: 24 dibujos y sus miniaturas. `sw.js`: generado.
+- `docs/trasvase/`: Trasvase, juego de ordenar líquidos por colores, independiente de Colorines. Al cambiarlo, sube el número de `CACHE` en su `sw.js`.
 - `tools/`: generador de los dibujos (Python 3, `shapely`, `numpy`, `Pillow`; las obras de arte piden además `opencv-python-headless`, `scikit-image` y `scipy`).
   - `pruebas/`: simulación de cortes de conexión (`node tools/pruebas/cortes.js`).
 
