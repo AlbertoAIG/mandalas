@@ -26,7 +26,7 @@ def titular(b, id, nombre):
     h = json.dumps({**json.loads(b[i:i+n]), 'id': id, 'name': nombre}, ensure_ascii=False, separators=(',', ':')).encode(); m = len(h); o = bytearray()
     while m > 127: o.append(m & 127 | 128); m >>= 7
     o.append(m); k = zlib.compressobj(9, zlib.DEFLATED, -15, 9); return k.compress(bytes(o)+h+b[i+n:])+k.flush()
-def arte(G):
+def arte(G, sub='col'):
     """Cada obra que salió bien, en su lote. Las que fallaron se saltan antes de numerar."""
     import tempfile; from PIL import Image; from generar import POR_LOTE
     sel = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'arte_seleccion.json'))); cat = json.load(open(f'{D}/catalogo.json')); viejo = [c for c in cat if not c.get('arte')]; T = []; N = []; P = []
@@ -34,16 +34,16 @@ def arte(G):
         for c in sel:
             col = dict(id=c['id'], nombre=c['nombre'], uno=c['uno'], arte=1, lotes=[]); k = 0
             for q in (0, 1, 2):
-                L = [o for l in c['lotes'] for o in l['obras'] if os.path.exists(f'{G}/dib/{o[0]}.json') and json.load(open(f'{G}/dib/{o[0]}.json'))[1] == q]
+                L = [o for l in c['lotes'] for o in l['obras'] if os.path.exists(f'{G}/{sub}/{o[0]}.json') and json.load(open(f'{G}/{sub}/{o[0]}.json'))[1] == q]
                 for a in range(0, len(L), POR_LOTE):
                     ids = []
                     for x, o in enumerate(L[a:a+POR_LOTE]):
-                        i = f"{c['id']}-{k*POR_LOTE+x+1}"; nom = f"{c['uno']} {k*POR_LOTE+x+1}"; ids.append(i); d = f'{G}/dib/{o[0]}'
+                        i = f"{c['id']}-{k*POR_LOTE+x+1}"; nom = f"{c['uno']} {k*POR_LOTE+x+1}"; ids.append(i); d = f'{G}/{sub}/{o[0]}'
                         open(f'{W}/{i}.bin', 'wb').write(titular(open(d+'.bin', 'rb').read(), i, nom+(f'. {o[1]}' if o[1] else ''))); json.dump([i, nom, json.load(open(d+'.json'))[2]], open(f'{W}/{i}.json', 'w')); os.symlink(os.path.abspath(d+'.png'), f'{W}/{i}.png')
                     k += 1; T.append((W, f"{c['id']}-{k}", ids, q)); N.append(col)
-            viejo.append(col); P.append(c.get('portada') or [o for l in c['lotes'] for o in l['obras'] if os.path.exists(f'{G}/dib/{o[0]}.bin')][-1][0])
+            viejo.append(col); P.append(c.get('portada') or [o for l in c['lotes'] for o in l['obras'] if os.path.exists(f'{G}/{sub}/{o[0]}.bin')][-1][0])
         for col, r in zip(N, p.map(lote, T, 1)): col['lotes'].append(r[0])
-        P = p.map(portada_arte, [f'{G}/dib/{i}.bin' for i in P], 1)
+        P = p.map(portada_arte, [f'{G}/{sub}/{i}.bin' for i in P], 1)
     im = Image.new('RGB', (280*6, 350*-(-len(P)//6)), 'white')
     for i, x in enumerate(P): im.paste(x, (280*(i % 6), 350*(i//6)))
     im.save(f'{D}/portadas-arte.webp', quality=72, method=6); guardar(viejo)

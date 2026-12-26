@@ -20,6 +20,7 @@ Regenerar los dibujos (alrededor de hora y media con 4 núcleos; se puede interr
 Colecciones de obras de arte (la lista está en `tools/arte_seleccion.json`; alrededor de una hora, no toca las demás):
 
     python3 tools/arte_generar.py trabajo-arte 4
+    python3 tools/arte_color.py trabajo-arte 4      # menos marrones y más color, sin tocar las zonas
     python3 tools/empaquetar.py --arte trabajo-arte
 
 Las imágenes son del programa Open Access del Metropolitan Museum of Art (Nueva York), publicadas con licencia CC0: obras de dominio público, de uso libre. Cada dibujo lleva el autor y el año cuando se conocen.

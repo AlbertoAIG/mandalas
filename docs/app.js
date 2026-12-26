@@ -22,14 +22,36 @@ async function bajarEntero(url) {
     return b;
   } finally { clearTimeout(reloj); }
 }
+/** 'lotes/faro-3.1a2b3c4d.bin' -> 'faro-3.bin': lo que no cambia de una versión a otra */
+const pieza = url => String(url).split('/').pop().replace(/\.[0-9a-f]{8}\./, '.');
+/** Copia guardada de una versión anterior del mismo lote (mismos dibujos, otros colores) */
+async function anterior(c, url) { const k = c && (await c.keys()).find(q => pieza(q.url) === pieza(url)); return k && c.match(k); }
 /** Lee un archivo grande guardándolo en el dispositivo la primera vez */
 async function archivo(url, soloSiFalta) {
   let c = null; try { c = await caches.open('colorines-lotes'); } catch { /* navegación privada o sin https */ }
   const g = c && await caches.match(url);
   if (g) return soloSiFalta ? null : g;
-  let b; try { b = await bajarEntero(url); } catch (e) { if (!navigator.onLine || e.name === 'AbortError') throw e; await new Promise(r => setTimeout(r, 800)); b = await bajarEntero(url); }
+  let b; try { try { b = await bajarEntero(url); } catch (e) { if (!navigator.onLine || e.name === 'AbortError') throw e; await new Promise(r => setTimeout(r, 800)); b = await bajarEntero(url); } } catch (e) { const v = !soloSiFalta && await anterior(c, url).catch(() => null); if (v) return v; throw e; }
   if (c) { try { await c.put(url, new Response(b)); } catch (e) { if (soloSiFalta) throw Object.assign(new Error('sin espacio'), { lleno: true }); } }
   return new Response(b);
+}
+/** Cambia los lotes guardados de versiones anteriores por los actuales; hasta tener el nuevo no se borra el viejo */
+let renovando = false;
+async function renovar() {
+  if (renovando || !('caches' in window)) return; renovando = true;
+  try {
+    const c = await caches.open('colorines-lotes'), hoy = new Map(cat.flatMap(q => q.lotes.map((l, a) => [q, l, a])).flatMap(([q, l, a]) => ['.bin', '.webp'].map(x => [pieza(rutaLote(l) + x), { u: rutaLote(l) + x, q, l, a }])));
+    for (const k of await c.keys()) {
+      const n = hoy.get(pieza(k.url)); if (n && k.url === new URL(n.u, location.href).href) continue;
+      if (n) { await archivo(n.u, true); if (n.u.endsWith('.bin')) await repintar(n); }
+      await c.delete(k);
+    }
+  } catch { /* sin conexión o sin espacio: se intenta otra vez al volver la red o al abrir */ } finally { renovando = false; }
+}
+/** Rehace con los colores nuevos las miniaturas de los dibujos empezados de un lote */
+async function repintar({ q, l, a }) {
+  if (ultimoLote.f === l.f) ultimoLote = {};
+  for (let i = 0; i < l.n.length; i++) { const id = q.ids ? q.ids[i] : `${q.id}-${a * POR_LOTE + i + 1}`; if (d && d.id === id) continue; cargados.delete(id); if (leer('p:' + id, {}).n) try { const x = await cargar(id); x.cambiado = true; await guardarMini(x); } catch { /* se rehará al abrirlo */ } }
 }
 const rutaLote = l => `lotes/${l.f}`;
 /** Dónde está un dibujo: colección, lote, posición, nombre y número de zonas */
@@ -255,7 +277,7 @@ function descarga(cs, texto) {
   if (!('caches' in window)) return null;
   const caja = nuevo('div', 'descarga'), b = nuevo('button'), p = nuevo('p'); p.setAttribute('role', 'status'); caja.append(b, p); b.hidden = true;
   const todos = cs.flatMap(c => c.lotes).flatMap(l => [[rutaLote(l) + '.webp', l.kw], [rutaLote(l) + '.bin', l.kb]]), mb = L => Math.max(1, Math.round(L.reduce((a, q) => a + q[1], 0) / 1000));
-  const faltan = async () => { const h = new Set((await (await caches.open('colorines-lotes')).keys()).map(r => r.url)); return todos.filter(q => !h.has(new URL(q[0], location.href).href)); };
+  const faltan = async () => { const h = new Set((await (await caches.open('colorines-lotes')).keys()).map(r => pieza(r.url))); return todos.filter(q => !h.has(pieza(q[0]))); };
   const ver = async nota => { const F = await faltan().catch(() => todos); b.hidden = !F.length; b.textContent = `${texto} (${num(mb(F))} MB)`; b.onclick = () => bajar(F); p.textContent = nota || (F.length ? 'Los dibujos que abres se guardan solos. Con este botón los tienes todos sin internet.' : 'Todo guardado. Se puede usar sin internet.'); };
   async function bajar(F) {
     bajando?.parar(); let hechos = 0, parado = false, fallo = null; const total = mb(F), yo = bajando = { parar: () => { parado = true; } }; b.textContent = 'Parar'; b.onclick = yo.parar;
@@ -508,15 +530,14 @@ function ruta() {
 addEventListener('hashchange', ruta);
 $('dejar').onclick = () => { volver(); };
 // Al volver la conexión, lo que no se pudo mostrar se completa solo
-addEventListener('online', () => setTimeout(() => { if (!d && document.querySelector('.vacio')) ruta(); }, 500));
+addEventListener('online', () => setTimeout(() => { if (!d && document.querySelector('.vacio')) ruta(); if (cat) renovar(); }, 500));
 
 /* ---------- arranque ---------- */
 (async () => {
   try { cat = await (await fetch('catalogo.json')).json(); [especiales, ...familias] = cat; } catch { $('offline').textContent = 'No se han podido cargar los dibujos. Comprueba la conexión y vuelve a abrir la app.'; return; }
   navigator.storage?.persist?.().catch(() => { });
   ruta();
-  // Lotes de versiones anteriores que ya no se usan
-  try { const c = await caches.open('colorines-lotes'), v = new Set(cat.flatMap(q => q.lotes).flatMap(l => ['.bin', '.webp'].map(x => new URL(rutaLote(l) + x, location.href).href))); for (const r of await c.keys()) if (!v.has(r.url)) c.delete(r); } catch { }
+  setTimeout(renovar, 1500);
   if ('serviceWorker' in navigator && window.isSecureContext) {
     const txt = t => { $('offline').textContent = t; };
     try {
